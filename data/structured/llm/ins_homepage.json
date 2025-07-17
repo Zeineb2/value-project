@@ -1,0 +1,30 @@
+[
+  {
+    "Indicator": "Inflation (Consumer Price Index)",
+    "Year": 2025,
+    "Value": 5.4,
+    "Unit": "%",
+    "RawText": "In May 2025, the inflation rate reached 5.4%"
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2025,
+    "Value": null,
+    "Unit": "%",
+    "RawText": "During the first five months of the year 2025, GDP reached a level of 1.6% on an annual basis in the first quarter"
+  },
+  {
+    "Indicator": "Unemployment Rate",
+    "Year": 2025,
+    "Value": 15.7,
+    "Unit": "%",
+    "RawText": "In the first quarter of 2025, the unemployment rate decreased to 15.7%"
+  },
+  {
+    "Indicator": "Not found",
+    "Year": null,
+    "Value": null,
+    "Unit": null,
+    "RawText": "No relevant data found in the provided text"
+  }
+]

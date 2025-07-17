@@ -1,0 +1,26 @@
+[
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2024,
+    "Value": null,
+    "Unit": null,
+    "RawText": "National accounts",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2024,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Households and living conditions",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "National accounts (2015)",
+    "Confidence": 80.0
+  }
+]

@@ -1,0 +1,1435 @@
+TUNISIA ECONOMIC
+MONITOR
+Reforming energy
+subsidies for a more
+sustainable Tunisia
+Spring 2023
+Middle East and North Africa Region
+dezirohtuA
+erusolcsiD
+cilbuP
+dezirohtuA
+erusolcsiD
+cilbuP
+dezirohtuA
+erusolcsiD
+cilbuP
+dezirohtuA
+erusolcsiD
+cilbuP
+
+Tunisia
+Economic Monitor
+Reforming energy subsidies for
+a more sustainable Tunisia
+Spring 2023
+Middle East and North Africa Region
+© 2023 International Bank for Reconstruction and Development / The World Bank
+1818 H Street NW
+Washington DC 20433
+Telephone: 202-473-1000
+Internet: www.worldbank.org
+This work is a product of the staff of The World Bank with external contributions. The findings, interpretations, and conclusions
+expressed in this work do not necessarily reflect the views of The World Bank, its Board of Executive Directors, or the
+governments they represent.
+The World Bank does not guarantee the accuracy, completeness, or currency of the data included in this work and does not
+assume responsibility for any errors, omissions, or discrepancies in the information, or liability with respect to the use of or
+failure to use the information, methods, processes, or conclusions set forth. The boundaries, colors, denominations, and other
+information shown on any map in this work do not imply any judgment on the part of The World Bank concerning the legal
+status of any territory or the endorsement or acceptance of such boundaries.
+Nothing herein shall constitute or be construed or considered to be a limitation upon or waiver of the privileges and immunities
+of The World Bank, all of which are specifically reserved.
+Rights and Permissions
+The material in this work is subject to copyright. Because The World Bank encourages dissemination of its knowledge, this
+work may be reproduced, in whole or in part, for noncommercial purposes as long as full attribution to this work is given.
+Any queries on rights and licenses, including subsidiary rights, should be addressed to World Bank Publications, The World
+Bank Group, 1818 H Street NW, Washington, DC 20433, USA; fax: 202-522-2625; e-mail: pubrights@worldbank.org.
+Cover photos courtesy of: (top) Proxima Studio/Shutterstock, (center left) Anton Watman/Shutterstock, (center right) Bermix
+Studio/Shutterstock, and (bottom) Nguyen Quang Ngoc Tonkin/Shutterstock.
+Further permission required for reuse.
+Publication design and layout by The Word Express, Inc.
+TABLE OF CONTENTS
+Acknowledgements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . v
+List of Acronyms . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .vii
+Executive Summary. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ix
+Résumé Analytique . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . xiii
+يذيفنت صخلم. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .xvii
+Part A: Recent Economic Development . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
+1. The moderate economic recovery is further slowing down........................................1
+2. The global price rally caused a widening of the current account deficit in 2022......................3
+3. Securing external financing is increasingly difficult and has led to shortages of basic products . . . . . . . .5
+4. Inflation has reached record levels pushing the Central Bank to intervene . . . . . . . . . . . . . . . . . . . . . . . . . .6
+5. The budget deficit continues to be high under the pressure of subsidies . . . . . . . . . . . . . . . . . . . . . . . . . . .8
+6. Public debt is rising further, complicating debt servicing..........................................9
+7. Growth prospects remain uncertain...........................................................10
+Part B: Reforming Energy Subsidies for a More Sustainable Tunisia . . . . . . . . . . . . . . . . . . . . . . .15
+iii
+List of Figures
+Figure 1 Tunisia’s Bumpy Economic Recovery....................................................2
+Figure 2 Tunisia has One of the Weakest Economic Recoveries in the Region.........................2
+Figure 3 GDP Growth was Slow in 2022 .........................................................3
+Figure 4 Unemployment Returns to Pre-Crisis Levels and the Participation Rate Falls . . . . . . . . . . . . . . . . . .3
+Figure 5 The Deterioration of the Trade Deficit is Mainly Due to the Increase in Prices of Energy
+and Agricultural Products on the International Markets.....................................4
+Figure 6 The Trade Balance of the Offshore Sector has Become More Positive While That of
+the Rest of the Economy has Become More Negative......................................4
+Figure 7 Tunisia’s Widening Current Account Deficit Due to Trade Deficit.............................5
+Figure 8 FDI and Portfolio are Unable to Cover the Widening External Financing Needs . . . . . . . . . . . . . . . .5
+Figure 9 The Rising External Financial Needs were Associated with a Fall in Reserves Only
+in the Second Half of 2022.............................................................6
+Figure 10 Intensity of Google Search of the Word ‘Penurie’ (i.e., Scarcity) [scale 0–100], Quarterly
+Moving Average . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .6
+Figure 11 The Dinar has Slightly Depreciated Against the US Dollar but Less so than other
+Countries in the region ................................................................7
+Figure 12 Tunisian Inflation has Increased as in other Countries in the Region .........................7
+Figure 13 Despite of the Interest Rate Increases Real Rates Remain Negative as in Most of
+the Region and High-Income Countries . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .7
+Figure 14 Subsidies Drove the Recent Growth in Expenditures.......................................8
+Figure 15 Taxes—Particularly Indirect—have Continued to Grow Significantly . . . . . . . . . . . . . . . . . . . . . . . . . . .8
+Figure 16 Tunisia’s Public Debt has Grown over the Past Years, Particularly its Domestic Part . . . . . . . . . . . .9
+Figure 17 Rising Debt Repayment and Interest Payments have Driven Up Debt Service .................9
+Figure 18 Claims on the State are Increasing Faster than Loans to the Economy . . . . . . . . . . . . . . . . . . . . . .10
+Figure 19 Financing Needs are on the Rise Particularly on the External Side..........................11
+Figure 20 Heavy External Debt Reimbursement Will Come Due in Q3-Q4 2023........................11
+Figure 21 Evolution of Subsidy for Different Energy Products . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .16
+Figure 22 Energy Subsidies are Closely Linked to Oil Price and the Exchange Rate....................16
+Figure 23 The Mounting Debt of the SOEs Absorbing Energy Subsidies..............................17
+Figure 24 The Slow Race of Tunisia towards Renewable Energy.....................................18
+Figure 25 Fuel and Gas Subsidies are Mainly Captured by Richer Households........................19
+List of Boxes
+Box 1 The Results of the Latest Household Budget Survey.......................................2
+Box 2 The Beneficial Offshore Regime in Tunisia . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .4
+Box 3 Recent and Perspective Government Measures to Accelerate the Recovery..................12
+List of Tables
+Table 1 Key Macroeconomic Indicators . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .13
+iv TUNISIA ECONOMIC MONITOR – REFORMING ENERGY SUBSIDIES FOR A MORE SUSTAINABLE TUNISIA
+ACKNOWLEDGEMENTS
+T he Tunisia Economic Monitor (TEM) is a report - for part B: Amira Klibi (Energy Specialist, Energy),
+that provides information on recent economic Tu Chi Nguyen (Senior Energy Economist, Energy),
+developments and policies in Tunisia, as well Ezzedine Khalfallah (Consultant, Energy), and Moez
+as the country’s economic outlook and challenges Cherif (Lead Energy Economist, Energy). The report
+to its development. The report is aimed at a diverse was prepared under the direction of Jesko Hentschel
+audience, including policy makers, business (Country Director, Maghreb), Eric Le Borgne (Practice
+leaders, financial market actors, and analysts and Manager, MTI), Alexandre Arrobbio (Resident
+professionals working on or in Tunisia. It is produced Representative, Tunisia), and Abdoulaye Sy (Lead
+by the North Africa and Middle East department of Economist, MTI), with administrative support from
+the World Bank Group’s Macroeconomics, Trade and Jawhar Abidi (Consultant, MTI).
+Investment (MTI) global practice. The opinions and conclusions expressed in
+Each issue of the TEM contains a section on this report are those of the World Bank staff and do
+recent economic developments and a discussion on not necessarily represent the views of members of the
+the economic outlook, followed by a special section World Bank Board of Directors or the countries they
+based on the World Bank’s analysis of Tunisia. The represent.
+report was originally published in English with the title For information on the World Bank and its
+“Reforming Energy Subsidies for a More Sustainable activities in Tunisia, please visit: https://www.worldbank.
+Tunisia” and was first published in 2023. In case org/en/country/tunisia or https://www.albankaldawli.
+of any discrepancy, the original English language org/ar/country/tunisia (Arabic). For questions or
+version prevails. comments on the content of this publication, please
+The report is authored by a team led by contact Massimiliano Cali (mcali@worldbank.org) or
+Massimiliano Calì (Senior Economist, MTI) and Eric Le Borgne (eleborgne@worldbank.org).
+Mohamed Habib Zitouna (Consultant, MTI). The team The deadline for input and forecast preparation
+also includes Federica Alfani (Economist, Poverty) is March 17, 2023.
+and Fatma Marrakchi Charfi (Consultant, MTI), and
+v
+
+LIST OF ACRONYMS
+AFD Agence Française du Développement INS National Institute of Statistics
+BCT Bank Central de la Tunisie kWh Kilowatt hour
+CAD Current Account Deficit LPG Liquefied Petroleum Gas
+CIT Corporate Income Tax MENA Middle East and North Africa
+EBCNV National Survey on Household Budget, SOE State-Owned Enterprise
+Consumption, and Standard of Living STIR Tunisian Company of Refining Industry
+EFF Extended Fund Facility STEG Tunisian Company of Electricity and Gas
+ELMED Euro-Mediterranean Interconnection TEM Tunisian Economic Monitor
+Project (ELMED) TND Tunisian Dinar
+ETAP Entreprise Tunisienne d’Activités TND/bbl Tunisian Dinar per barrel of oil
+Pétrolières TSP Tunisian Solar Plan
+GDP Gross Domestic Product UGTT Tunisian General Labor Union
+GOT Government of Tunisia US United States
+IMF International Monetary Fund VAT Value Added Tax
+vii
+
+EXECUTIVE SUMMARY
+The economic recovery has been The energy and food balances account for 69 percent
+slowing in 2022 of this increase and for 53 percent of the deficit itself.
+Exports have not kept up with the strong increase of
+After the moderate rebound in 2021 (4.4 percent) commodity imports only exports in the more business-
+following a sharp contraction in 2020 (–8.8 percent), friendly regulatory ‘offshore’ regime grew significantly in
+Tunisia’s economy slowed down with real GDP growing 2022. The stronger performance of the offshore sector
+by 2.5 percent in 2022. As the pace of economic is consistent with less burdensome regulatory regime
+reforms has not picked up in 2022, many regulatory than the rest of the economy, including exemptions
+barriers to growth have remained in place and the from burdensome trade procedures on imported inputs
+global commodity price rally has taken a toll on an and unhindered access to foreign exchange. The trade
+economy reliant on energy and food imports. Tunisia deficit has pushed up the current account deficit (CAD),
+has recorded an average growth rate of –0.6% since from 6.0 percent of GDP in 2021 to 8.5 percent of GDP
+the pandemic (2019–22), one of weakest economic in 2022, in spite of the resilience of labor remittances
+performances in the Middle East and North African and tourism receipts.
+(MENA) region. The weak recovery has led to more
+working-age people to exit the labor market, as they
+Given Tunisia’s limited access to
+are increasingly discouraged about job prospects (the
+foreign capital, the rising CAD led
+labor participation rate dropped to 46.5 percent in
+to shortages of some basic imported
+2022 from 47.1 percent in 2019). While the labor market
+products
+participation rate remains low for women relatively to men,
+gender employment disparities are slowly declining.
+Given Tunisia’s limited ability to tap into foreign capital
+markets, the rising CAD and debt repayments translated
+Higher global energy and food prices into higher external financing needs. Tunisia’s
+increased pressures on the current constraints in accessing international financing have
+account made it increasingly difficult to secure the funds to cover
+these needs. In the absence of alternative financing,
+The adverse terms of trade shock induced by the war on the rising external financing needs led to some
+Ukraine have raised the merchandise trade deficit to the withdrawal of foreign exchange reserves in the second
+highest level in decades. The deficit jumped from 10.2 half of 2022. With thinning reserves and increasing
+percent of GDP in 2021 to 15 percent of GDP in 2022. SOE debt, the rising CAD has translated into shortages
+ix
+of basic products, including fuels, cereals, sugar, to finance public debt continues to crowd out the
+dairy products, coffee and pharmaceutical products. credit to the rest of the economy.
+The increasing external financing needs along with
+the strength of the US Dollar have also translated into
+Growth prospects remain subdued
+greater pressure on the Dinar.
+with significant downside risks
+Inflation is rising driven by higher The World Bank forecasts a 2.3 percent GDP growth
+global prices pushing up interest rates in 2023, with large potential deviations depending on
+the evolution of financing conditions and structural
+Inflation is on the rise, propped up mainly by higher reforms. The relatively more benign course of
+global prices, and reaching its highest level in more commodity prices along with some expenditure
+than three decades. Rising inflation led the Central reforms are expected to reduce the current account
+Bank to raise its key interest rate by a cumulative 175 deficit, which would remain difficult to finance without
+basis points throughout 2022. The effectiveness of reforms. The government plans a fiscal consolidation
+this policy will depend on accompanying measures in 2023, mainly by reducing energy subsidies and the
+to pursue macroeconomic stabilization and adopt wage bill in real term and by continuing to increase
+the structural reforms needed to resume a sustain- revenues. Financing the deficit will continue to be
+able growth trajectory. As real interest rates remain challenging. The agreement on extended financial
+negative, the Central Bank remains with maneuver- facility (EFF) program with the IMF, along with the
+ing space. implementation of an ambitious reform agenda, would
+help cover the external financing needs. Continued
+pressure on global commodity prices and the
+Pressure on the budget increased
+sustained uncertainty around external financing pose
+as subsidies grew amid rising global
+significant downside risks to the Tunisian economy.
+prices, and financing the debt has
+become more challenging
+Reforming energy subsidies would
+The generous consumer subsidy policy and the global help reduce fiscal and import costs,
+commodity price rally have been putting pressure on improve SOEs’ financial viability and
+the fiscal deficit and financing needs. In particular stimulate the green transition
+energy subsidies more than doubled from 2.6 to
+5.3 percent of GDP in 2021–22. Despite this increase, The global energy price spike has put Tunisia’s
+the budget deficit slightly declined as a share of GDP energy subsidies in the spotlight as most prices
+(from 7.6 percent in 2021 to 6.6 percent in 2022). This of fuels, electricity, gas and liquefied petroleum
+is due to the sustained increase in tax revenues—as gas (LPG) continue to be below cost. This subsidy
+a result of new taxes and tighter enforcement—and scheme has become increasingly costly for Tunisia to
+to the reduction in capital expenditures in real terms, maintain, undermining macro-fiscal sustainability and
+which does not bode well for future growth and for the trade deficit, particularly at a time of high interna-
+the quality of public services. The sustained budget tional energy prices. The subsidy averaged 2.1 per-
+deficits of the past years have maintained public debt cent of GDP over the period 2011–21 and jumped to
+to one of the highest levels in decades (79.3 percent 5.3 percent of GDP in 2022. The subsidy system has
+of GDP in 2022), raising also Tunisia’s debt service also created major financial challenges for the state
+burden. Given the limited access to international owned energy companies STIR and STEG as the
+financing, the Central Bank (BCT) continues to state is increasingly unable to secure the resources to
+refinance the domestic banking sector for treasury cover their losses. This has impaired the SOEs’ abil-
+bond purchases. The sustained use of local funding ity to plan and invest so as to ensure the security of
+x TUNISIA ECONOMIC MONITOR – REFORMING ENERGY SUBSIDIES FOR A MORE SUSTAINABLE TUNISIA
+energy supply. By disrupting the financial viability of better-off population groups.. A mix of tariff and trans-
+STEG and by keeping energy prices artificially low, fers could help neutralize the transition costs for low
+subsidies also undermine the green transition. Phas- income households. In addition, accompanying sub-
+ing out energy subsidies can help address the macro- sidy reforms with programs to help businesses and
+fiscal crisis, improve SOEs’ financial viability and stim- households invest in energy efficiency and self-gen-
+ulate the green transition. However, it will be key to eration can help tame inflationary pressure on house-
+protect the most vulnerable households from such holds and firms, maintain firm competitiveness and
+price increases. This is especially the case for subsi- support the green transition. Financial restructuring
+dies of bottled gas and electricity—for these subsidies and modernization of SOEs would be key comple-
+benefit also lower-income households. Fuel subsidies ments to subsidy reforms to enable energy SOEs to
+and natural gas,on the other hand, go in large part to restore their financial viability.
+xi
+
+RÉSUMÉ ANALYTIQUE
+La reprise économique a été lente La hausse des prix mondiaux de
+en 2022 l’énergie et des denrées alimentaires
+a accru les pressions sur la balance
+Après un modeste rebond en 2021 (4,4 pour cent) qui courante
+a suivi la forte contraction de 2020 (–8,8 pour cent), le
+PIB réel de la Tunisie a augmenté de 2,5 pour cent en Le choc défavorable sur les termes de l’échange
+2022. La lenteur dans le rythme de l’implémentation des induit par la guerre sur l’Ukraine a porté le déficit
+réformes économiques, la persistance des obstacles commercial de 10,2 pour cent du PIB en 2021 à 15
+réglementaires à la croissance conjugués avec la pour cent en 2022 à son niveau le plus élevé depuis
+hausse mondiale des prix des produits de base, a eu des décennies. La balance énergétique et alimentaire
+des répercussions sur une économie dépendante des a été responsable respectivement de 69 pour cent
+importations de l’énergie et des denrées alimentaires. de cette augmentation et de 53 pour cent de ce
+La Tunisie a enregistré un taux de croissance moyen même déficit. Les exportations n’ont pas suivi le
+de –0,6 pour cent depuis la pandémie (2019–22), rythme de croissance des importations de produits
+l’une des plus faibles performances économiques de de base. Seules les exportations dans le cadre du
+la région Moyen-Orient et Afrique du Nord (MENA). régime réglementaire «offshore», plus favorable aux
+Le faible rebond s’est traduit par un plus grand taux affaires, ont connu une croissance significative en
+de sortie du marché du travail, car les demandeurs 2022. La meilleure performance du secteur offshore
+d’emplois sont de plus en plus découragés par les est cohérente avec son régime réglementaire moins
+perspectives d’emploi (le taux de participation au contraignant que celui du reste de l’économie, y
+marché du travail est tombé de 47,1 pour cent en 2019 compris les exemptions de procédures commerciales
+à 46,5 pour cent en 202). Si le taux de participation sur les intrants importés et l’accès sans entrave
+des femmes au marché du travail reste plus faible que aux devises étrangères. Le déficit commercial a
+celui des hommes, les disparités entre les genres sont fait grimper le déficit de la balance courante (DBC)
+en train de diminuer lentement en termes de taux de malgré l’accroissement des transferts de fonds des
+participation et d’emploi. émigrés et des recettes du tourisme.
+xiii
+Compte tenu de l’accès limité de La pression sur le budget s’est
+la Tunisie aux capitaux étrangers, accrue avec l’augmentation des
+la hausse du déficit de la balance subventions dans un contexte de
+courante a entraîné une pénurie de hausse des prix mondiaux, et le
+certains produits de base importés financement de la dette est devenu
+plus difficile
+L’accès limité de la Tunisie aux capitaux étrangers,
+la hausse du DBC ainsi que l’augmentation des La politique généreuse des subventions à la consom-
+remboursements de la dette se sont traduits par mation et la hausse mondiale des prix des produits
+une augmentation des besoins de financement de base ont exercé une pression sur le déficit budgé-
+exteux-memes de plus en plus difficiles à couvrir. En taire et les besoins de financement. En particulier, les
+l’absence de financement alternatif, l’augmentation subventions à l’énergie sont passés de 2,6 à 5,3 pour
+des besoins de financement extérieur a entraîné une cent du PIB en 2021–22. Malgré cette augmentation,
+réduction relative des réserves de change au cours du le déficit budgétaire a légèrement diminué en pour-
+second semestre 2022. La diminution des réserves de centage du PIB (de 7,6 pourcents en 2021 à 6,6 pour
+change ainsi que la hausse du DBC accompagnées cent en 2022. L’amélioration du déficit budgétaire
+d’une augmentation concomitante de la dette des est due à l’augmentation soutenue des recettes fis-
+entreprises publiques ont généré des pénuries cales —du fait de nouvelles taxes et d’une application
+des pénuries de produits de base, notamment de plus rigoureuse de la réglementation et à la réduc-
+carburants, de céréales, de sucre, de produits laitiers, tion des dépenses d’investissement en termes réels,
+de café et de produits pharmaceutiques. Par ailleurs, ce qui risque d’affecter la croissance future et pour
+l’augmentation des besoins de financement externe et la qualité des services publics. Les déficits budgé-
+l’appréciation du dollar américain se sont également taires soutenus de ces dernières années ont porté
+traduites par une pression accrue sur le dinar. la dette publique à près de 80 pour cent du PIB en
+2022, ce qui a également augmenté le service de la
+dette. Compte tenu de l’accès limité au financement
+L’inflation augmente en raison de la
+international, la BCT continue de refinancer le secteur
+hausse des prix mondiaux qui pousse
+bancaire national afin de permettre l’achat des bons
+les taux d’intérêt à la hausse
+du Trésor. Le recours soutenu au financement domes-
+tique pour financer la dette publique continue d’évin-
+L’inflation est également en hausse, due principale-
+cer le crédit aux dépens du reste de l’économie.
+ment due à l’augmentation des prix mondiaux, qui
+ont atteints les niveaux les plus élevés depuis plus
+de trois décennies. La hausse de l’inflation a poussé Les perspectives de croissance
+la Banque Centrale (BCT) à relever son taux d’intérêt restent modérées et les risques de
+directeur de 175 points de base en 2022. L’efficacité baisse sont importants
+de cette politique dépendra des mesures d’accompa-
+gnement visant à poursuivre la stabilisation macroé- La Banque mondiale prévoit une croissance du PIB
+conomique et à adopter les réformes structurelles de 2,3 pour cent en 2023, avec des écarts potentiels
+nécessaires pour retrouver une trajectoire de crois- importants en fonction de l’évolution des conditions
+sance durable. Comme les taux d’intérêt réels restent de financement et du rythme de mise en œuvre des
+négatifs, cela laisse une marge de manœuvre supplé- réformes structurelles. L’évolution relativement plus
+mentaire à la Banque Centrale. favorable des prix des produits de base ainsi que
+xiv TUNISIA ECONOMIC MONITOR – REFORMING ENERGY SUBSIDIES FOR A MORE SUSTAINABLE TUNISIA
+certaines réformes relatives aux dépenses publiques 2011–21 et a bondi à 5,3 du PIB en 2022. Le système
+devraient permettre de réduire le déficit de la balance de subvention a également créé d’importants défis
+courante, qui resterait difficile à financer sans réformes. financiers pour les entreprises publiques du secteur
+Le gouvernement prévoit un assainissement budgétaire de l’énergie, la STIR et la STEG, car l’État est de moins
+en 2023, principalement en réduisant les subventions en moins en mesure de mobiliser les ressources
+énergétiques et la masse salariale en termes réels et nécessaires pour couvrir leurs pertes. Ces difficultés
+en continuant à veiller à augmenter les recettes. Le financières ont entravé la capacité des entreprises
+financement du déficit demeurera un véritable défi pour publiques à planifier et à investir pour garantir la
+l’année 2023. L’accord sur un programme au titre du sécurité de l’approvisionnement énergétique. En
+mécanisme élargi de crédit (MEDC) avec le FMI ainsi affectant la viabilité financière des STEG et en
+que la mise en œuvre d’un programme de réformes maintenant les prix de l’énergie artificiellement bas,
+ambitieux permettraient de couvrir les besoins de les subventions nuisent également à la transition
+financement externe. La pression continue sur les prix verte. La suppression progressive des subventions
+mondiaux des produits de base et l’incertitude liée au énergétiques peut contribuer à résoudre la crise
+financement extérieur font peser d’importants risques macro-fiscale, à améliorer la viabilité financière des
+à la baisse sur la croissance de l’économie tunisienne. entreprises publiques et à stimuler la transition verte.
+Il est toutefois essentiel d’envisager des mesures de
+mitigation de l’impact de la réforme sur les ménages
+Réformer le système de subventions
+les plus vulnérables. Hormis les subventions
+énergétiques pourrait aider à réduire
+aux carburants, qui profitent principalement aux
+les coûts fiscaux, rationaliser les
+ménages les plus riches, les autres subventions
+importations, améliorer la viabilité
+énergétiques profitent également aux ménages à
+financière des entreprises publiques
+plus faibles revenus. Un mix de hausse des tarifs et
+et stimuler la transition verte
+de distribution des transferts cash pourrait aider à
+neutraliser les coûts de transition pour les ménages à
+La flambée des prix mondiaux de l’énergie a placé les faibles revenus. En outre, accompagner les réformes
+subventions énergétiques de la Tunisie sous pression, des subventions de programmes pour aider les
+car la plupart des prix des carburants, de l’électricité, entreprises et les ménages à investir dans l’efficacité
+du gaz et du gaz de pétrole liquéfié (GPL) continuent énergétique et l’autoproduction peut contribuer à
+d’être inférieurs aux coûts de recouvrement. Ce maîtriser la pression inflationniste sur les ménages
+système de subventions est devenu de plus en plus et les entreprises, et à maintenir la compétitivité des
+coûteux à maintenir pour la Tunisie, compromettant la entreprises tout en soutenant la transition verte. La
+viabilité macro-fiscale et mettant sous pression le déficit restructuration financière et la modernisation des
+commercial, à un moment où les prix internationaux entreprises publiques seraient des compléments
+de l’énergie sont élevés. La subvention a représenté essentiels aux réformes des subventions pour leur
+en moyenne 2,1 pour cent du PIB sur la période permettre de rétablir leur viabilité financière.
+RéSuMé ANALyTiquE xv
+
+يذيفنت صخلم
+يرغلا لوصولاو ةدروتسلما تلاخدّ لما لىع ةقهرلما ةيراجتلا تاءارجلإا نم 2022 ماع في أطابتي يداصتقلاا شاعتنلاا
+ةينازيلما في زجعلا يراجتلا زجعلا عفد دقو .ةيبنجلأا ةلمعلا لىإ ديقلما
+ماع في ليماجلإا ليحلما جتانلا نم 6.0٪ نم عافترلال )CAD( ةيراجلا في داح شماكنا رثإ )ةئالما في 4.4( 2021 ماع في لدتعلما شاعتنلاا دعب
+نم مغرلا لىع ،2022 ماع في ليماجلإا ليحلما جتانلا نم 8.5٪ لىإ 2021 سنوتب ليماجلإا ليحلما جتانلا ليماجإ عفترا ،)ةئلما في -8.8( 2020 ماع
+.ةحايسلا تاداريإو جراخلاب لماعلا تلايوحت لصاوت تاحلاصلإا ةيرتو عراست مدعل ارً ظنو .2022 ماع في ةئالما في 2.5 لدّ عبم
+زجاوحلا نم ديدعلا كانه تلظ دقف ،2022 ماع في ةيداصتقلاا
+ةيلولأا داوملل ةيلماعلا راعسلأا عافترا رثأ ماك ،ومنلا مامأ ةيميظنتلا
+،يبنجلأا لالما سأر لىإ سنوت لوصو ةيدودحلم ارظن
+تلجسو .ءاذغلاو ةقاطلا تادراو لىع دمتعي يذلا داصتقلاا لىع ابلس
+تاجتنلما ضعب في صقن لىإ يراجلا باسحلا زجع ىدأ
+، )2022–2019( ةحئاجلا ذنم -0.6٪ غلب ونم لدعم طسوتم سنوت
+.ةدروتسلما ةيساسلأا
+لماشو طسولأا قشرلا ةقطنم في يداصتقلاا ءادلأا فعضأ دحأ وهو
+نم صاخشلأا نم ديزلما جورخ في فيعضلا شاعتنلاا ىدأ دقو .ايقيرفإ
+مجرت ،يبنجلأا لالما سأر نم ةدافتسلاا لىع ةدودحلما سنوت ةردقل ارظنو
+صرف نأشب ديازتم لكشب طابحلإاب مهضعب رعشي ثيح ،لمعلا قوس
+ليومتلا تاجايتحا عافترا لىإ نويدلا دادسو يراجلا باسحلا زجع عافترا
+ماع في ةئالما في 46.5 لىإ لمعلا في ةكراشلما لدعم ضفخنا( لمعلا
+ليومتلا لىع لوصحلا في سنوت اههجاوت يتلا دويقلا تداز دقو .يجراخلا
+ةكراشلما لدعم لظي مانيبو .)2019 ماع في ةئالما في 47.1 نم 2022
+فيو .تاجايتحلاا هذه ةيطغتل ةمزلالا لاوملأا ينمأت ةبوعص نم ليودلا
+نإف ،لاجرلاب ةنراقم ايبسن ءاسنلل ةبسنلاب اضفخنم لمعلا قوس في
+بحس لىإ يجراخلا ليومتلا تاجايتحا عافترا ىدأ ، ليومتلل لئادب بايغ
+في ةكراشلما ثيح نم ءطبب ضافخنلاا في ةذخآ ينسنجلا ينب قراوفلا
+عمو .2022 ماع نم نياثلا فصنلا في يبنجلأا دقنلا تايطايتحا ضعب
+.ليغشتلا تلادعمو لمعلا
+عافترا مجرت ،ةلودلل ةعباتلا تاكشرلا نويد ةدايزو تايطايتحلاا لؤاضت
+دوقولا كلذ في ابم ،ةيساسلأا تاجتنلما في صقن لىإ يراجلا باسحلا زجع
+ماك .ةينلاديصلا تاجتنلماو ةوهقلا و نابللأا تاجتنمو ركسلاو بوبحلاو
+نم ديزي ةيلماعلا ءاذغلاو ةقاطلا راعسأ عافترا
+رلاودلا ةوق بناج لىإ ةديازتلما يجراخلا ليومتلا تاجايتحا تمجرت
+يراجلا باسحلا لىع طوغضلا
+.رانيدلا لىع طغضلا ةدايز لىإ كييرملأا
+ايناركوأ لىع برحلا نع ةمجانلا ةيبلسلا يراجتلا لدابتلا تلادعم تدأ
+مام ةيلماعلا راعسلأا عافتراب اعوفدم عفتري مخضتلا زجعلا داز .دوقع ذنم هل ىوتسم لىعأ لىإ عئاضبلل يراجتلا زجعلا عفر لىإ
+اضيأ عافترلاا لىإ ةدئافلا راعسأ عفدي جتانلا نم 15٪ لىإ 2021 ماع في ليماجلإا ليحلما جتانلا نم 10.2٪ نم
+في 53 و ةدايزلا هذه نم ةئلما في 69 دوعت .2022 ماع في ليماجلإا ليحلما
+راعسلأا عافتراب سياسأ لكشب اموعدم عافترلاا في ذخآ مخضتلا نأ ماك تارداصلا بكاوت لمو .ءاذغلاو ةقاطلا تاباسح لىإ هسفن زجعلا نم ةئلما
+عفد .دوقع ةثلاث نم ثركأ ذنم هل ىوتسم لىعأ لىإ لصو ثيح ،ةيلماعلا ماظن في طقف تارداصلا تنم ثيح ،ةيساسلأا علسلا تادراو عافترا ةيرتو
+175 رادقبم سياسلأا ةدئافلا رعس عفر لىإ يزكرلما كنبلا مخضتلا عافترا .2022 ماع في يربك لكشب ةيراجتلا لماعلأل ةمءلام ثركلأا ليكلا ريدصتلا
+يربادتلا لىع ةسايسلا هذه ةيلاعف فقوتتسو .2022 ماع لوط لىع ةطقن عم ليكلا ريدصتلا ماظن تحت لماعلا عاطقلل يوقلا ءادلأا مغانتي ثيح
+ةيلكيهلا تاحلاصلإا دماتعاو ليك يداصتقا رارقتسا قيقحتل ةبحاصلما تاءافعلإا كلذ في ابم ،داصتقلاا تاعاطق ةيقب نم ائبع لقأ يعيشرت ماظن
+xvii
+ليومتلا نأشب ينقيلا مدع ةلاح رارمتساو ةيلولأا علسلل ةيلماعلا راعسلأا ةيقيقحلا ةدئافلا راعسأ ءاقب عمو .مادتسلما ومنلا راسم فانئتسلا ةمزلالا
+.سينوتلا داصتقلاا لىع ةيربك طوبه رطاخم يجراخلا .يزكرلما كنبلا لبق نم ةروانملل بركأ لااجم كتري اذه نإف ،ةيبلس
+ضفخ في دعاسي نأ ةقاطلا معد حلاصإ نأش نم معدلا فيلاكت ديازت عم ةينازيلما لىع طغضلا ةدايز
+ينسحتو ،تادراولا فيلاكتو ةماعلا ةيلالما فيلاكت حبصأ نويدلل ليوتمو ،ةيلماعلا راعسلأا عافترا طسو
+زيفحتو ،ةلودلل ةكولملما تاكشرلل ةيلالما ةردقلا ةبوعص ثركأ
+ضرخلأا لاقتنلاا
+ةيلماعلا داولما راعسأ عافتراو كلهتسلما معدلل ةيخسلا ةسايسلا تببست
+ةقاطلا معد لىع ءوضلا طيلست لىإ ةقاطلا راعسأ في يلماعلا عافترلاا ىدأ داز ،صوصخلا هجو لىعو. ليومتلا تاجايتحاو ةنزاولما زجع ةدايز في
+زاغو زاغلاو ءابرهكلاو دوقولا راعسأ مظعم لازت لا ثيح سنوت في جتانلا ليماجإ نم 5.3٪ لىإ 2.6٪ نم فعضلا نم ثركأب ةقاطلا معد
+هذه معدلا ةطخ لىع ظافحلا حبصأ دقو .ةفلكتلا نود لاسلما لوتربلا ةينازيلما زجع ضفخنا ،ةدايزلا نم مغرلا لىع .2022–2021 في ليحلما
+ةيلكلا ةيلالما ةمادتسلاا ضوقي مام ،سنوتل ةبسنلاب ديازتم لكشب افلكم ماع في ةئلما في 7.6 نم( ليماجلإا ليحلما جتانلا نم ةبسنك فيفط لكشب
+.ةيلودلا ةقاطلا راعسأ هيف عفترت تقو في مايس لا ،يراجتلا زجعلاو في ةرمتسلما ةدايزلا لىإ كلذ دوعيو .)2022 ماع في ةئلما في 6.8 لىإ 2021
+ةترفلا للاخ ليماجلإا ليحلما جتانلا نم ةئلما في 2.1 معدلا طسوتم غلبو لىإو - ةماصر ثركأ قيبطتو ةديدجلا بئاضرلل ةجيتن - ةيبيضرلا تاداريلإا
+معدلا ماظن قلخ ماك .2022 ماع في ةئلما في 3 .5 لىإ زفقو 2021–2011
+ومنلل ةبسنلاب ةّيباجيإ تاشّرّ ؤبم ثعبي لا ام وهو ،ةيلالما تاقفنلا ضافخنا
+ةيسنوتلا ةكشرّ لاك ةلودلل ةكولملما ةقاطلا تاكشرل ةيربك ةيلام تايدحت
+في ةنزاولما في رمتسلما زجعلا ىدأ .ةماعلا تامدخلا ةدوجلو لبقتسلما في
+،)STEG( زاغلاو ءابرهكلل ةيسنوتلا ةكشرلا و )STIR( ريركتلا تاعانصل
+دوقع ذنم هتايوتسم لىعأ لىإ ماعلا نيدلا ةدايز لىإ ةيضالما تاونسلا
+ةيطغتل دراولما ينمأت لىع ديازتم لكشب ةرداق يرغ ةلودلا تحبصأ ثيح
+نيدلا ةمدخ عفر مام ،)2022 ماع في ليحلما جتانلا ليماجإ نم 80.1٪(
+طيطختلا لىع ةلودلل ةكولملما تاكشرلا ةردق اذه فعضأو .اهرئاسخ
+لصاوي ،ليودلا ليومتلا لىع لوصحلا صرف ةيدودحلم ارظنو .سنوت في
+ىودجلا ليطعت للاخ نمو .ةقاطلا تادادمإ ينمأت نماضل رماثتسلااو
+.ةنيزخلا تادنس ءاشرل ليحلما فيصرلما عاطقلا ليوتم ةداعإ يزكرلما كنبلا
+ةضفخنم ةقاطلا راعسأ ءاقبإو زاغلاو ءابرهكلل ةيسنوتلا ةكشرلل ةيلالما
+محازي ماعلا نيدلا ليومتل ليحلما ليومتلل لصاوتلما مادختسلاا لازي لاو
+دعاسي نأ نكيمو .ضرخلأا لاقتنلإا اضيأ ضوقي معدلا نإف ،عنطصم لكشب
+.داصتقلاا ةيقب ليوتم
+ينسحتو ،ةيلكلا ةيلالما ةمزلأا ةجلاعم في ةقاطلا معدل يجيردتلا ءاغللإا
+عمو .ضرخلأا لاقتنلإا زيفحتو ،ةلودلل ةكولملما تاكشرلل ةيلالما ىودجلا
+لخدلا تاذ تلائاعلا لىع حلاصلإا يرثأت نم دحلا يروضرلا نمف ،كلذ ةيربك ةيبلس رطاخم عم ةفيعض لازت لا ومنلا قافآ
+مدقلما معدلا ةلاح في ةصاخ ،راعسلأا في تادايزلا كلت مامأ افعض ثركلأا
+تاذ سرلأا معدلا هذه نم ديفتسي ثيح ،ءابرهكلاو ةيزاغلا تاناوطسلال ماع في 2.3٪ ةبسنب ليماجلإا ليحلما جتانلا ونم ليودلا كنبلا عقوتي
+يعيبطلا زاغلاو دوقولا معد هجوت بصني ،لباقلمابو .ضفخنلما لخدلا ليومتلا فورظ روطت لىع ادماتعا ةيربك ةلمتحم تافارحنا عم ،2023
+جيزم دعاسي نأ نكيمو .لياعلا لخدلا تاذ عمتجلما تائفل يربك لكشب ايبسن لاادتعا ثركلأا راسلما يدؤي نأ عقوتلما نمو .ةيلكيهلا تاحلاصلإاو
+تاذ سرلأل ةبسنلاب لاقتنلاا فيلاكت دييحت في تلايوحتلاو تافيرعتلا نم ،قافنلإا ىوتسم لىع تاحلاصلإا ضعب بناج لىإ ،ةيساسلأا علسلا راعسلأ
+عم معدلا تاحلاصإ دعاست نأ نكيم ،كلذ لىإ ةفاضلإابو .ضفخنلما لخدلا نود هليوتم بعصلا نم لظيس يذلا ،يراجلا باسحلا زجع ضفخ لىإ
+ةقاطلا مادختسا ةءافك في رماثتسلاا لىع سرلأاو تاكشرلا ةدعاسلم جمارب في ةيمومعلا ةيلالما عاضوأ طبضل ةموكحلا ططخت .تاحلاصإ ءارجإ
+،تاكشرلاو سرلأا لىع ةيمخضتلا طوغضلا فيفخت في تياذلا ديلوتلاو ةلتكو ةقاطلا معدل يقيقح ضفخ قيرط نع سياسأ لكشب 2023 ماع
+نوكتسو .ضرخلأا لاقتنلإا معدو تاكشرلل ةيسفانتلا ةردقلا لىع ظافحلاو .ايدحت لثيم زجعلا ليوتم لظيسو .ليخادلما ةدايز في رارمتسلااو روجلأا
+صرانعلا نم ةلودلل ةكولملما تاكشرلا ثيدحتو ةيلالما ةلكيهلا ةداعإ قودنص عم ددملما ليومتلا قودنص جمانرب لىع قافتلاا نأش نم ماك
+في ةلودلل ةكولملما تاكشرلا ينكمتل معدلا تاحلاصلإ ةلمكلما ةيسيئرلا في دعاسي نأ ،ةحومط تاحلاصإ لودج ذيفنت بناج لىإ ،ليودلا دقنلا
+.ةيلالما اهتمويمد ةداعتسا نم ةقاطلا لاجم لىع طغضلا رارمتسا لكشي ماك اذه .يجراخلا ليومتلا تاجايتحا ةيطغت
+xviii TUNISIA ECONOMIC MONITOR – REFORMING ENERGY SUBSIDIES FOR A MORE SUSTAINABLE TUNISIA
+A
+RECENT ECONOMIC
+DEVELOPMENTS
+1. The moderate economic recovery growth rate of –0.6% in 2019–22, with 2022 GDP, at
+is slowing down further 98 percent, still below pre-crisis (2019) levels. Tunisia’s
+recovery has been slower than the ones in most non-
+With a challenging and uncertain global envi- fragile and conflict affected countries in the MENA
+ronment and a slow pace of reforms, Tunisia’s region (figure 2). As a result, the trend of poverty
+moderate economic recovery slowed down fur- reduction of the 2000s was reversed and the poverty
+ther in 2022. After the moderate rebound in 2021 rate increased between 2019 and 2021. The poverty
+(4.4 percent), real GDP increased by only 2.5 per- rate was predicted at 13.8 percent in 2019 and it had
+cent in 2022.1 As the pace of economic reforms has grown to 16.6 by 2021 according to the most recent
+not picked up in 2022, many regulatory barriers to household budget survey (see box 1).
+growth have remained (see TEM Winter 2022 edi- The tourism and manufacturing sectors
+tion) and the global commodity price rally has taken drove economic growth in 2022 while the pri-
+a toll on an economy reliant on energy and food mary sectors contracted. With a 4 percent growth,
+imports. Indeed, the economic slowdown started in services contributed 2.4 percentage point to annual
+the second quarter of 2022, just after the beginning GDP growth, the highest sectoral contributor (figure 3).
+of the war on Ukraine and the ensuing commodity Growth in services was driven by tourism and trans-
+price hike (Figure 1). As a result, the growth rate for port. Hotels and restaurant services and transport con-
+2022 is considerably lower than the forecasts a year tinued the recovery after suffering the largest drop
+earlier, including by the World Bank (3.5 percent— during the Covid-19 crisis in 2020, when their value
+see the 2022 Winter issue of the Tunisia Economic added was only 75 percent and 86 percent of that in
+Monitor).
+Tunisia is among the countries in the
+Middle East and North African (MENA) region
+with the weakest economic performances since
+the pandemic. Tunisia has recorded an average
+1
+TRAP
+1 The 4.4% growth in 2022 is higher than that reported in
+the previous Tunisia Economic Monitor (Summer 2022)
+as the Institute National of Statistics (INS) has revised its
+estimates upward in November.
+FiGuRE 1 • T unisia’s Bumpy Economic Recovery
+(quarterly GDP – TND Mln, constant
+prices)
+24,000
+23,500
+23,000
+22,500
+22,000
+2019, respectively. In 2022, hotels, cafes, restaurants tors (electricity, water, and construction) contributed
+grew by 21.4 percent and transport grew by 10.6 per- negatively to GDP growth (–0.9 percentage points).
+cent with a combined contribution to growth of 1.1 per- The weak recovery led to more people exit-
+centage points. The manufacturing sector grew by 5 ing the labor market, as they are increasingly dis-
+percent in 2022, contributing 0.7 percentage points to couraged about job prospects. With an unemploy-
+GDP growth. Textiles and the mechanical and electrical ment rate of 15.2 percent in the fourth quarter of 2022
+industries dominated the manufacturing growth record- (12.9 percent for men versus 20.1 percent for women),
+ing a 14 percent and 7.9 percent growth rate in 2022. In the labor market is slowly returning to the situation in
+contrast to 2021 (when growth was negative), agricul- 2019 when the unemployment rate was 14.9 percent
+ture contributed 0.2 percentage points to growth with (12.1 percent for men and 21.7 percent for women).
+a 2 percent increase in its value added. On the other However, the slight decline of the unemployment rate
+hand, the mining, energy, and non-manufacturing sec- in 2022 reflects not higher employment but a decline
+2 TUNISIA ECONOMIC MONITOR – REFORMING ENERGY SUBSIDIES FOR A MORE SUSTAINABLE TUNISIA
+0202–3Q 0202–4Q 1202–1Q 1202–2Q 1202–3Q 1202–4Q 2202–1Q 2202–2Q 2202–3Q 2202–4Q
+FiGuRE 2 • T unisia has One of the Weakest
+Economic Recoveries in the Region
+(GDP relative to 2019 GDP (= 100))
+115
+110
+105
+100
+95
+90
+Source: National Institute of Statistics.
+tiawuK aisinuT qarI niarhaB occoroM aireglA rataQ nadroJ EAU namO aibarA
+iduaS
+ituobijD narI tpygE
+Source: Global Economic Prospects, World Bank.
+BOX 1: THE RESuLTS OF THE LATEST HOuSEHOLD BuDGET SuRVEy
+In February 2023, the Tunisian National Institute of Statistics (INS) published results from the 2021 National Survey on the Budget, Consumption
+and Standard of Living of Households (EBCNV). The EBCNV 2021 data was collected between March 2021 and March 2022. It provides
+information on expenditure and household living condition which can be used to analyze, and poverty development and their determinants.
+The EBCNV 2021 results suggest that the COVID pandemic had hampered the progress in poverty reduction that had occurred in the
+2010s. Poverty had decreased significantly in Tunisia between 2010 and 2015 from 20.5 to 15.2 percent. Predicted poverty further
+declined to 14.2 percent in 2018 and to 13.8 in 2019. Official estimates show that poverty rate rose to 16.6 percent in 2021, using poverty
+and extreme poverty lines estimated in 2015 and updated with the consumer price indices between the two periods.
+The survey shows also a change in the structure of household expenditures. The average expenditure at current prices per capita and per
+year is estimated at 5,468 dinars in 2021, compared to 3,871 dinars in 2015, corresponding to an increase of 41.3% in nominal terms and
+of 1.19% in real terms over the entire period, The survey shows a variation in the structure of household expenditure with an increase in the
+relative share of food spending from 28.9% to 30.1% between 2015 to 2021, after a downward trend over the past decades. The COVID
+pandemic and the subsequent health and economic crises has been associated with a decline of on household budget shares devoted to
+transportation and holidays (falling by 2.4 and 1 percentage points respectively in 2021) and a rise of an increase in the share allocated
+to health and hygiene products.
+FiGuRE 3 • G DP Growth was Slow in 2022 FiGuRE 4 • unemployment Returns to Pre-crisis
+(sector contribution to growth) Levels and the Participation Rate Falls
+6 48.5 Unemployment 19
+4 48.0 (rhs)
+18
+2 47.5
+0 47.0 17
+–2
+46.5 16
+–4
+46.0 Participation
+15
+–6 (lhs)
+45.5
+–8 14
+45.0
+–10
+2016 2017 2018 2019 2020 2021 2022 44.5 13
+Agriculture Mining Manufacturing
+Non-manufacturing Services Net Taxes
+Source: National Institute of Statistics.
+in the labor force participation rate which stood at: deficit to the highest level in decades. Pushed by
+46.5 percent in 2022 compared to 47.1 in 2019 (fig- the increase in energy and—to a less extent—food
+ure 4). This is a likely sign of increasing discourage- imports, the trade deficit jumped from 10.2% of GDP
+ment in the labor market during a period when 66,800 in 2021 to 15% in 2022. Energy and food balance
+jobs were lost (2019–22), equivalent to 1.6 percent of account for 69% of this increase in the deficit and for
+the active labor force. The poor labor market perfor- 53% of the deficit itself (figure 5). The rising commodity
+mance since the beginning of the Covid pandemic is deficit is the result of import demand remaining
+associated with the increasing poverty recorded in the constant despite of rising international prices (demand
+period 2015–21 (box 1). declined by 2 percent in 2022). This broken link
+While the participation rate remains low between international prices and domestic demand
+for women relative to men, gender disparities are is mainly due to Tunisia’s subsidies policy (see part B
+slowly declining. The male labor force participation of the TEM). This policy has kept domestic consumer
+rate has declined since the 4th quarter 2019 (from 68.3 prices of basic products quasi-fixed in 2022 (including
+percent to 65.7 percent) while it has slightly increased cereals, sugar, LPG) and increased energy prices by
+for women (from 26.8 percent to 28.2 percent). Similarly, considerably less than international prices, which
+job losses are concentrated among men (132,800 jobs averaged a growth by 42 percent in 2022. In fact the
+lost) while women have experienced net gains in jobs Tunisian government increased fuel prices by around
+(66,000). Consistently with the sectoral growth described 20 percent (through 4 adjustments) and electricity and
+above, job losses are concentrated in non-manufac- gas prices by between 12 percent to 16 percent (with
+turing, particularly construction activities (–82,900) one adjustment in May) throughout 2022. In addition
+while the manufacturing sector added 29,600 jobs. ,national energy production has declined in 2022 by
+8 percent, with a reduction in oil production by 14
+percent and the continued failure to increase renewable
+2. The global price rally caused a energy generation. As a result, energy import volumes
+widening of the current account have actually declined by 4 percent in 2022.
+deficit in 2022 Exports have not kept up with the pace of
+the commodity imports’ hike, with only offshore
+The adverse terms of trade shock induced by the exports growing significantly in 2022. The so-called
+war on Ukraine have raised the merchandise trade offshore regime, which includes predominantly export-
+REcENT EcONOMic DEVELOPMENTS 3
+8102–1Q 8102–2Q 8102–3Q 8102–4Q 9102–1Q 9102–2Q 9102–3Q 9102–4Q 0202–1Q 0202–2Q 0202–3Q 0202–4Q 1202–1Q 1202–2Q 1202–3Q 1202–4Q 2202–1Q 2202–2Q 2202–3Q 2202–4Q
+Source: National Institute of Statistics.
+FiGuRE 5 • T he Deterioration of the Trade Deficit FiGuRE 6 • T he Trade Balance of the Offshore
+is Mainly Due to the increase in Prices Sector has Become More Positive
+of Energy and Agricultural Products While That of the Rest of the
+on the international Markets Economy has Become More Negative
+(trade deficit, TND Mln) (trade balance, percent of GDP)
+0 0
+10
+–2,000 –5,000
+0
+–4,000
+–10,000
+–10
+–6,000
+–15,000 –20
+–8,000
+–20,000 –30
+–10,000
+–12,000 –25,000 –40
+–14,000 –30,000
+2015 2016 2017 2018 2019 2020 2021 2022
+Agriculture Mining
+Manufacturing Merchandise trade (rhs)
+Source: National Institute of Statistics.
+ing firms, has continued to contribute positively to the exemptions from burdensome trade procedures on
+trade balance, with a surplus of TND 13.5 bn in 2022, up imported inputs and unhindered access to foreign
+from TND 12.9 bn in 2021 (figure 6). Offshore exports exchange (see box 2). These advantages may help
+grew by 17 percent in 2022, continuing the expansion explain the continued growth of offshore net exports rel-
+since the beginning of the regime in 1972. Mechanic atively to the standard regime, even as the sector lost its
+and electric industries and textile and garments are the corporate income tax exemption since 2014. While a full
+key offshore sectors, representing 59 percent and 27 evaluation of the impact of the regulatory restrictions on
+percent of total offshore exports respectively in 2022. exports is beyond the scope of this report, the trajectory
+The stronger performance of the offshore sector is con- of the offshore sector suggests that a convergence of
+sistent with its more business-friendly regulatory regime the rules towards those of the off-shore sector may ben-
+relative to that of the rest of the economy, including efit the competitiveness of the economy.
+4 TUNISIA ECONOMIC MONITOR – REFORMING ENERGY SUBSIDIES FOR A MORE SUSTAINABLE TUNISIA
+1102 2102 3102 4102 5102 6102 7102 8102 9102 0202 1202 2202
+0
+–5
+–10
+–15
+–20
+–25
+–30
+Balance, general regime (M TND)
+Balance offshore (M TND)
+Trade balance (M TND) (rhs)
+Source: National Institute of Statistics.
+BOX 2: THE BENEFiciAL TREATMENT OF THE OFFSHORE REGiME iN TuNiSiA
+In order to develop the manufacturing industry and exports, Tunisia established in 1972 a special tax and customs’ regime for
+predominantly exporting companies (since the 1990s they are in fact allowed to sell a share of their products on the local market).
+The original regime provided benefits in terms of complete exemptions from tax and customs obligations (except for employer’s social
+security contributions). The regime helped develop the textile and clothing industry in the 1970s and 1980s, which also enjoyed
+privileged access to the European market via the multi-fiber agreement. Since the 2000s, the electrical and mechanical industry took
+over as the driving force of the Tunisian manufacturing industry, first automotive components, and subsequently aerospace.
+Since 2014 the government started to phase out the Corporate Income Tax (CIT) exemption for offshore firms, eventually fully
+harmonizing the CIT treatment of the offshore regime with the rest of the economy in 2021. This convergence in CIT regimes has
+not been associated with a change in the relative performance of the offshore sector, which has continued to benefit from a more
+business-friendly regulatory regime than the other sectors. That is particularly the case for customs and tax procedures and access
+to foreign exchange. For customs procedures, for example, customs’ clearance is performed directly in the factories, which allows
+to side-step the congestion at the port, increasing predictability of delivery and reducing waiting times. In addition, imported inputs
+are not subject to checks and controls (which can amount to technical barriers to trade) related to technical barriers to trade and
+are exempt from duties and taxes, which further reduce trade costs. Another key advantage of the offshore regime is the possibility
+of holding foreign exchange accounts which enable firms to carry out operations in foreign currency without going through the
+cumbersome foreign exchange procedures that other firms are subject to.
+The trade deficit has pushed up the current ments translated into higher external financing
+account deficit (CAD) in spite of the resilience of needs. These needs grew by 50 percent between 2020
+labor remittances and tourism receipts. The CAD and 2022 (from 9 to 11 percent of GDP). This growth
+jumped to TND 12.37 billion TND (or 8.5 percent of GDP) exposed Tunisia’s limited ability to tap into the capital
+in 2022 up from TND 8 billion (or 6.0 percent of GDP) in account to fund the CAD. Tunisia’s capital inflows—for-
+2021. The increase is entirely driven by the deterioration eign direct and portfolio investments—are limited com-
+of the merchandise trade deficit and the deficit increase pared to the needs (figure 8). The limited capital inflows
+would have been even higher had it not been for the ris- are consistent with severe capital controls on out-
+ing factor income revenues and services surplus, which flows, which deter inflows, and with Tunisia’s relatively
+have achieved the highest levels in a decade (figure unfriendly business climate which limits its attractiveness
+7). Factor incomes have been driven by the increase in to new investments (78 percent of FDIs are extensions).
+workers’ remittances (+10%), which have proven to be Tunisia’s constraints in accessing interna-
+an important countercyclical factor for the Tunisian econ- tional capital markets have made it increasingly
+omy. Their growth has more than offset the growth of the difficult to secure the needed external financing.
+capital related outflows, including interest payments and As its sovereign credit rating is widely considered non-
+capital income transfers. The increase in the service sur- investment grade (including by Moody’s, Fitch Ratings
+plus is essentially driven by the boost of tourism receipts and Rating and Investment Information), Tunisia has
+(+80 percent), which benefited from the re-opening of had to rely almost entirely on bilateral and multilateral
+the Algerian border and the post-Covid recovery of inter- financing to cover its external financing needs. How-
+national tourism, particularly from Europe. ever, such financing has not kept pace with increase
+in needs given the deterioration of macro conditions
+and the slow pace of reforms. The postponement of
+3. Securing external financing is
+a loan agreement negotiated last October with the
+increasingly difficult and has led
+IMF compounded the problem. The loan for a $1.9 bn
+to shortages of basic products
+EFF would be key for Tunisia to mobilize the needed
+short-term external financing and to enhance Tuni-
+Given Tunisia’s limited ability to tap into foreign sia’s reform agenda but its conclusion remains uncer-
+capital markets, the rising CAD and debt repay- tain at this stage.
+FiGuRE 8 • F Di and Portfolio are unable to
+cover the Widening External
+Financing Needs
+(TND million)
+5,000
+0
+–5,000
+–10,000
+–15,000
+–20,000
+Current account Capital account FDI
+Portofolio Debt repayment External financial
+needs
+REcENT EcONOMic DEVELOPMENTS 5
+4991 5991 6991 7991 8991 9991 0002 1002 2002 3002 4002 5002 6002 7002 8002 9002 0102 1102 2102 3102 4102 5102 6102 7102 8102 9102 0202 1202 2202
+FiGuRE 7 • T unisia’s Widening current Account
+Deficit Due to Trade Deficit
+(TND million)
+10,000
+5,000
+0
+–5,000
+–10,000
+–15,000
+–20,000
+–25,000
+Trade in goods Trade in services Income
+Transfers Current account
+Source: Central Bank of Tunisia.
+1102 2102 3102 4102 5102 6102 7102 8102 9102 0202 1202 2202
+Source: Central Bank of Tunisia.
+FiGuRE 9 • The Rising External Financial Needs
+were Associated with a Fall in Reserves
+Only in the Second Half of 2022
+(TND million
+25,000
+20,000
+15,000
+10,000
+5,000
+0
+Reserves (M TND) External financial needs (M TND)
+In the absence of alternative financing, the 2022), cereals (March 2022), sugar, dairy products
+rising external financing needs led to some with- (November 2022), coffee (January 2023) and pharma-
+drawal of foreign exchange reserves in the sec- ceutical products. Shortages have been aggravating
+ond half of 2022. As a result, reserves declined over the course of 2022, and concerning the popula-
+to TND 22 billion TND covering 95 days of imports tion as indicated by a jump of the frequency of search
+by mid-February 2023, from TND 23.4 billion, cover- of the word ‘penurie’ (shortages in French) on google
+ing 133 days of imports in January 2022. This is a in Tunisia (figure 10).
+change relatively to the previous years when reserves The increasing external financing needs
+had held up despite increasing external financing have also translated into greater pressure on the
+needs (figure 9). That was achieved through increas- Dinar, which has remained relatively weak through-
+ing central government’s external debt but also due out 2022. The increase in imports due to higher inter-
+to state-owned enterprises (SOEs) absorbing some of national prices, the strength of the US dollar and the
+the needs through raising external debt. At the end recovery in activity contributed to the depreciation of the
+of 2021, the Tunisian Company of Electricity and Gas dinar against the U.S. dollar by 7.7 percent during 2022
+(STEG) in charge of importing gas for electricity pro- in line with other currencies in the region (figure 11). In
+duction and the Tunisian Company of Refining Indus- contrast, the dinar remained stable against the euro dur-
+try (STIR) in charge of importing gasoline, had accu- ing the same period. The depreciation may create addi-
+mulated 7.9 billion dinars of debts with foreign banks tional pressure on inflation and/or reserve levels.
+and 4.3 billion dinars of debts with suppliers. How-
+ever, strategy appears to have reached its limits as
+4. Inflation has reached record
+their rising debt constrains SOEs’ ability to increase
+levels pushing the Central Bank to
+further their indebtedness.
+intervene
+With dwindling reserves and increasing SOE
+debt, the rising CAD has translated in sustained
+shortages of basic products. This context has Inflation is also on the rise propped up by global
+made it difficult to secure sufficient foreign exchange prices, reaching the highest level in more than
+to cover the rising import bill. As a result, the econ- three decades. Inflation—based on the consumer
+omy experienced sustained shortages of many basic price index—rose for eighteen consecutive months
+products since March 2022, including fuels (October since August 2022 reaching 10.4 percent on a yearly
+6 TUNISIA ECONOMIC MONITOR – REFORMING ENERGY SUBSIDIES FOR A MORE SUSTAINABLE TUNISIA
+1102 2102 3102 4102 5102 6102 7102 8102 9102 0202 1202 2202
+FiGuRE 10 • intensity of Google Search of the
+Word ‘Penurie’ (i.e., Scarcity) [scale
+0–100], quarterly Moving Average
+25
+20
+15
+10
+5
+0
+Source: Central Bank of Tunisia.
+91/6/1 91/6/3 91/6/5 91/6/7 91/6/9 91/6/11 02/6/1 02/6/3 02/6/5 02/6/7 02/6/9 02/6/11 12/6/1 12/6/3 12/6/5 12/6/7 12/6/9 12/6/11 22/6/1 22/6/3 22/6/5 22/6/7 22/6/9 22/6/11 32/6/1
+Source: World Bank staff estimates on Google Analytics
+FiGuRE 11 • The Dinar has Slightly Depreciated been aligned with other countries in the region (figure
+Against the uS Dollar but Less so 12), consistent with the upward price trend globally.
+than other countries in the Region
+Rising inflation pushed the Central Bank to
+(Nominal Exchange Rate Vis-à-Vis
+raise its key interest rate by 175 basis points in
+the US$, Feb 2022=100)
+2022, although real interest rates remain negative.
+200
+To contain inflationary pressures the central bank raised
+180 its key interest rate twice—by a total of 100 basis points—
+between October and December. These followed the
+160
+hike in May (75 basis points), bringing the policy rate to
+140
+8 percent. This is a relatively high rate by regional and
+120
+global standards (figure 13). The increase in the policy
+100 rate aims to limit credit by increasing its cost, thereby
+80 aiming to reduce import demand, preserve foreign
+exchange reserves and strengthen the Dinar. The chal-
+lenge is to avoid inflationary pressures fueled by a price-
+wage spiral. The effectiveness of this policy will depend
+on accompanying measures to pursue macroeconomic
+stabilization and adopt the structural reforms needed to
+resume a sustainable growth trajectory.2 In spite of the
+basis in February 2023. This is the highest level since hikes, as in other countries, the real interest rate remains
+December 1984. The inflation rate was particularly negative which may push the Central Bank to intervene.
+high for food (16.1 percent in February) despite price
+controls on many of these items. Other categories
+experiencing strong price increases include electricity,
+gas, and other housing-related fuels (14.9 percent) and
+transport (12.1 percent), which reflect the government’s
+recent reforms of energy tariffs. Inflation growth has
+REcENT EcONOMic DEVELOPMENTS 7
+22-beF 22-raM 22-rpA 22-yaM 22-nuJ 22-luJ 22-guA 22-peS 22-tcO 22-voN 22-ceD 32-naJ 32-beF
+Algeria Egypt Morocco Tunisia
+Source: National Institute of Statistics.
+FiGuRE 12 • T unisian inflation has increased as in FiGuRE 13 • Despite of the interest Rate
+other countries in the Region increases Real Rates Remain
+(annual percent change) Negative as in Most of the Region
+and High-income countries
+(annual percent change)
+17
+15 17
+13
+12
+11
+9
+7
+7
+5
+2
+3
+1 –3
+–1
+–8
+Tunisia Algeria Egypt Jordan Morocco Fed ECB
+Policy rate Real interest rate
+Source: National Institute of Statistics.
+02-naJ 02-raM 02-yaM 02-luJ 02-peS 02-voN 12-naJ 12-raM 12-yaM 12-luJ 12-peS 12-voN 22-naJ 22-raM 22-yaM 22-luJ 22-peS 22-voN
+2 In its Board of Directors’ statements, the Central Bank
+has repeatedly highlighted the importance of economic
+and fiscal structural reforms rather than monetary policy
+to reduce inflation, address the economic crisis and put
+the Tunisian economy back on a sustainable path.
+Algeria Egypt Morocco Tunisia
+Source: National Institute of Statistics.
+FiGuRE 14 • S ubsidies Drove the Recent Growth FiGuRE 15 • T axes—Particularly indirect—have
+in Expenditures continued to Grow Significantly
+(growth in public expenditures by (growth in public revenues by type
+type over time, percent GDP) over time, percent GDP)
+40% 30%
+35%
+25%
+30%
+25% 20%
+20%
+15%
+15%
+10%
+10%
+5%
+0% 5%
+2017 2018 2019 2020 2021 2022
+0%
+W+a,-.g/0e,1s2 0a/,n3,d45 .s/alari6e7s8/525./090:4S,1u/;.b4/sid<1ie=.4s. /a=0n>d,? @tr.1a=n/sfers
+2017 2018 2019 2020 2021 2022
+InAt,e>5r=e,3s0t.B p>.a12y5m=7e4.ntsC=D.4 Capital expenditure
+Other Direct *t+a,-x./0/12 In3d4i5r+e,-c./t0 /t1a2x 6740N/1o20n,- 8t-a49x- reve:,1n4u/;e Grants
+Source: Ministry of Finance. Source: Ministry of Finance.
+5. The budget deficit continues to of the large deficit and debt repayments, financing
+be high under the pressure of needs are also on the rise (12.5 percent of GDP in
+subsidies 2022 up from 10.9 percent in 2021).
+Despite of the increase in subsidies the
+The generous consumer subsidy policy and the budget deficit slightly declined as a share of GDP
+global commodity price rally have put pressure on in 2022 due to the sustained increase in reve-
+the fiscal deficit and the financing needs in 2022. nues and reduction in capital expenditures. The
+According to the preliminary report on the 2022 budget deficit is estimated to be slightly lower than
+Budget Execution, the budget deficit is estimated to in 2021 (7.6 percent of GDP) on account of the sig-
+nificant increase in revenues as well as the compres-
+have risen to 6.8 percent of GDP in 2022, up from
+sion in capital expenditures and—to a less extent—in
+6.2 percent forecasted in the 2022 Budget Law as of
+the wage bill. The revenue increase is mainly due to
+December 2021. The higher deficit is mainly due to
+a 17 percent growth in taxes, which rose from 23.3
+the significant growth in energy subsidies spurred by
+to 24.5 percent of GDP in 2021–22 (figure 15). This
+the rising global commodity prices (figure 14).3 The
+growth was fueled by indirect taxes in particular, which
+subsidy policy aims to protect the purchasing power
+grew by 19 percent from TND 17.7 billion in 2021 to
+of consumers by controlling and maintaining stable
+TND 21.1 billion in 2022 through tighter enforcement
+retail prices for energy (electricity, gas, fuel), cereal
+and the introduction of a slew of new measures. These
+(bread, couscous, pasta) and other basic products
+include increases in excise taxes on energy products,
+(milk, vegetable oil, sugar, LPG), in addition to goods
+tobacco, and alcoholic drinks, customs duties on cer-
+and services whose production costs depend heavily
+on these products (for example, transport, water).
+Despite of the energy price adjustments described 3 At the same time the public wage bill has decreased in
+above, the increase in international prices translated importance both as a share of GDP (from 16.1 percent in
+2020 to 15.1 percent in 2022) and of public expenditures
+into a more than doubling of energy subsidies from
+(from 47.0 percent in 2020 to 42.9 percent in 2022).
+TND 3.3 to 7.6 billion in 2021–22 (2.6 to 5.3 percent of
+The 2023 Budget Law expects further reduction in its
+GDP). That has been compounded by an increase in
+importance (see below), although it would still remain
+food subsidies from TND 2.2 to 3.8 billion. As a result the largest item in public expenditures.
+8 TUNISIA ECONOMIC MONITOR – REFORMING ENERGY SUBSIDIES FOR A MORE SUSTAINABLE TUNISIA
+FiGuRE 16 • T unisia’s Public Debt has Grown FiGuRE 17 • R ising Debt Repayment and interest
+Over the Past years, Particularly its Payments have Driven up Debt
+Domestic Part Service
+(percent of GDP) (percent of GDP)
+80% 12%
+70%
+10%
+60%
+8%
+50%
+6%
+40%
+30% 4%
+20% 2%
+10%
+0%
+0% 2017 2018 2019 2020 2021 2022
+2017 2018 2019 2020 2021 2022
+Amortization (external) Amortization (domestic)
+External debt Domestic debt Interest (external) Interest (domestic)
+Source: Ministry of Finance. Source: Ministry of Finance.
+tain final consumer products and vehicle circulation the deceleration of the economy during the Covid-19
+taxes. Grants also increased from TND 44 million crisis. In 2022, debt rose by TND 10.5 billion, mainly
+in 2021 to TND 1.4 billion in 2022, as development driven by the large budget deficit, although it remained
+partners raised their contributions in the face of ris- stable as a share of GDP (from 79.9 percent in 2021
+ing financing needs. In parallel, capital expenditures to 79.3 percent in 2022). The domestic component of
+remained stable at TND 4.5 billion, dropping from 3.5 public debt accounts for 75 percent of debt increase
+percent of GDP in 2021 to 3.1 percent in 2022. This since 2019. The growth of public debt is translating into
+drop brings the share of capital expenditure to GDP an increase in debt service, raising Tunisia’s financing
+to the lowest level in decades which does not bode needs. Debt service has more than doubled from 7
+well for future economic growth and for the quality of to 14.4 billion TND between 2017 and 2022, and is
+public services. It is consistent with the role of capital expected to grow further to 21.5 billion TND in 2023,
+expenditure as an adjustment factor to ensure fiscal driven by rising amortization of the increasing debt
+balance. While slightly increasing in nominal terms, (Figure 17).
+the wage bill also contracted as a share of GDP from Given the limited access to international
+15.5 percent in 2022 to 14.6 percent in 2022. financing, the Central Bank (BCT) continues to
+refinance the domestic banking sector for trea-
+sury bond purchase. While some financing partners,
+6. Public debt remains high,
+including Algeria, the Agence Française de Dével-
+complicating debt servicing
+oppement (AFD), the European Commission and
+The sustained budget deficits of the past years Afreximbank disbursed new funds in the last part of
+have maintained public debt at a level among 2022 to help cover external financing needs, Tunisia’s
+the highest in decades, raising debt service as access to foreign funding has remained limited. As
+well. Public debt grew from 66.9 percent to 79.3 noted above this limited access is problematic given
+percent of GDP between 2017 and 2022, among the Tunisia’s great need for financing. As a result, the gov-
+highest levels recorded in decades (figure 16). During ernment used domestic financing through local banks.
+the period, debt grew at an average 11 percent per This led to an increase in the Central Bank refinancing
+annum, reflecting the rising public expenditures and rate since 2019.
+REcENT EcONOMic DEVELOPMENTS 9
+FiGuRE 18 • claims on the State are increasing ing conditions. The forecast assumes the implemen-
+Faster than Loans to the Economy tation of fiscal reforms including subsidy reforms, as
+(banking sector claims on the
+well as reforms to start phasing out barriers to com-
+government as a share of total
+petition (see TEM Winter 2021 for a discussion). It
+credit to the economy)
+also assumes the finalization of the IMF agreement in
+27%
+the first half of 2023 and sufficient financing to cover
+26% external and budgetary needs. The growth rate fore-
+25% casted for 2023 is also aligned with the long-term pre-
+24% Covid 19 growth rate (2011-19). The economy would
+23% then reach its pre-Covid 19 level in 2023.
+22% The 2023 growth forecast is subject to
+significant downside risks related to the pace of
+21%
+structural reforms and the evolution of financing
+20%
+conditions. Growth projections would be significantly
+19%
+lower should Tunisia not implement decisive fiscal
+18%
+and pro-competition reforms and/or should available
+financing not be sufficient to cover Tunisia’s external
+needs, including as a result of protracted delays
+in finalizing the IMF agreement. These conditions
+could generate a shortage of foreign exchange in the
+The sustained use of local funding to
+economy, a rationing of imports, and potentially lead to
+finance the public debt continues to crowd out
+a depreciation of the dinar, thus aggravating existing
+credit to the economy. Indeed, the injection of
+inflationary pressures. With limited external financing
+liquidity through refinancing operations is directing
+and foreign exchange reserves, Tunisia would also face
+bank liquidity towards government lending, which is
+challenges to fulfill elevated external debt repayments
+likely to crowd out credit to the rest of the economy.
+in the second half of 2023. As a result economic activity
+The banking sector’s exposure to the State continues
+and employment could be severely affected.
+to grow at an annual rate of more 12 percent, while
+The relatively more benign course of
+the share of loans to the economy is decreasing with
+commodity prices along with some expendi-
+a growth rate of 8 percent. As a result, the share of
+ture reforms are expected to reduce the current
+central government in total claims of the banking
+account deficit in 2023, which would, neverthe-
+sector has increased since 2019 from 18.6 percent
+less, remain difficult to finance without reforms.
+in January 2019 to 26.1 percent in December 2022
+As commodity prices start to stabilize, we expect the
+(Figure 18). In a context of limited credit growth, this
+trade deficit to decline slightly from 15 percent of GDP
+pattern has displaced credit to the rest of the economy.
+to 14.8 percent, which would drive some improvement
+in the CAD (from 8.5 percent to 8 percent of GDP). The
+7. Growth prospects remain decline is mainly the result of improved terms of trade
+uncertain with the moderation of global commodity prices.
+The government plans a fiscal consolida-
+The World Bank forecasts a 2.3 percent GDP tion in 2023 mainly by reducing energy subsidies
+growth in 2023 assuming the adoption of suffi- and the wage bill while continuing to increase
+ciently ambitious structural reforms. The forecast revenues. More benign commodity prices along with
+is based on the growth rate of the last two quarters some rationalization of public expenditures could also
+of 2022 as this was a period with similar conditions help reduce the fiscal deficit to 4.6 percent of GDP
+to those likely to prevail throughout 2023 in terms (from 6.6 percent in 2022), as forecasted by the 2023
+of commodity prices and uncertainty around financ- Budget Law. Subsidies (food, energy, transport) are
+10 TUNISIA ECONOMIC MONITOR – REFORMING ENERGY SUBSIDIES FOR A MORE SUSTAINABLE TUNISIA
+91-naJ 91-raM 91-yaM 91-luJ 91-peS 91-voN 02-naJ 02-raM 02-yaM 02-luJ 02-peS 02-voN 12-naJ 12-raM 12-yaM 12-luJ 12-peS 12-voN 22-naJ 22-raM 22-yaM 22-luJ 22-peS 22-voN
+Source: Central Bank of Tunisia.
+FiGuRE 19 • F inancing Needs are on the Rise FiGuRE 20 • Heavy External Debt Reimbursement
+Particularly on the External Side Will come Due in q3-q4 2023
+(Financing Needs by Category, (TND Million)
+TND mln)
+3,500
+25,000
+3,000
+20,000 2,500
+2,000
+15,000
+1,500
+10,000
+1,000
+5,000
+500
+0 0
+2018 2019 2020 2021 2022 2023* Q1–2023 Q2–2023 Q3–2023 Q4–2023
+Net external financing Amortization (ext) Capital markets Multilateral Bilateral
+Net domestic financing) Amortization (dom)
+Source: Budget Law 2023.
+Source: Budget Law 2023.
+Data for 2023 is projected.
+expected to decline by 26% in 2023 according to the particularly in the latter part of the year (figure 20).
+2023 Budget Law, driven by more favourable oil price While this helps to reduce the level of public debt
+dynamics ($89/barrel projected in 2023 compared somewhat (from 79.3 percent in 2022 to 76.1 percent
+an average of $100/barrel in 2022) and by subsidy of GDP in 2023), it also increases Tunisia’s reliance
+reforms. The Budget Law assumes sustained imple- on external funding sources. The latter are expected
+mentation of price adjustments of fuels until reaching to cover 61 percent of the financing in 2023 (i.e.
+market prices by the end of 2023 as well as regular US$4.7 bn). At the same time interest payments con-
+adjustments of LPG, natural gas and electricity prices. tinue to increase reflecting the higher debt stock and
+At the same time, the wage bill should increase by 7.8 interest rates. The Budget Law expects a 17 percent
+percent in nominal terms. This should reflect a growth increase in interest payments which will reach 3.3
+in wages below the inflation rate, following the agree- percent of GDP in 2023, up from 3.2 percent in 2022.
+ment between the government and the trade union This trend reflects both the increasing debt stock and
+(UGTT) in October 2022. New measures on indirect rising interest rates.
+taxes—notably the increase in the VAT rate for profes- The agreement on an EFF with the IMF
+sional services (from 13 percent to 19 percent) and along with the implementation of an ambitious
+advances on sales taxes on alcoholic products—along reform agenda would help cover the external
+with stricter tax enforcement are expected to increase financing needs. An IMF Staff level agreement on
+tax revenues by 14 percent in 2023. The combination an EFF with the Tunisian authorities was reached
+of reduced spending and increased revenues should in October 2022. However, that program has yet to
+allow to raise capital expenditures after the steep fall be taken to the IMF Board for consideration. It is
+in 2022. unclear at this stage how the lack of an IMF program
+Financing the deficit will continue to be will delay external financing. For 2023, the EFF was
+challenging. Budget financing needs will jump to projected to cover only about 9.5 percent of external
+TND 24.4bn in 2023, or 14.9 percent of GDP. Two- financing needs but was to assume a catalyst role
+thirds of the financing is expected to be amortization for unlocking financing from several partners. In
+(figure 19), as a large amount of debt is coming due, the absence of an IMF programme, the government
+REcENT EcONOMic DEVELOPMENTS 11
+has been increasingly relying on local financing but would entail a slow convergence towards the long-run
+higher inflationary pressures constrain the scope for growth path, from which the economy deviated dur-
+such financing. Implementing an ambitious reform ing the Covid-19 crisis, by mid-2030s. Despite subsidy
+agenda to improve the fiscal balance and increase reforms, we expect inflation to decrease somewhat
+competitiveness remains crucial to sustainably due to the relatively large post-Covid output gap and
+financing the deficit. While the government has the mild increases in public wages following the gov-
+tabled many reforms, their actual level of ambition ernment-UGTT agreement last year. These conditions
+and the pace of implementation remain to be seen along with the continuation of subsidy reforms should
+(see box 3). help Tunisia reduce its current account and budget
+If the pace of reforms and the level of deficits, easing financing conditions. Furthermore, the
+financing remain sufficient, we project a slight slight increase in real economic growth should lead to
+uptick in growth over the medium run along with a decrease in the poverty rate below pre-Covid levels
+some stabilization of the macro and fiscal imbal- by 2025. However, these medium-term prospects are
+ances. We expect the economy to slightly acceler- conditional on the continuation of an ambitious pace
+ate its pace of growth to 3 percent in 2024-25. That of reforms and sufficient financing conditions.
+BOX 3: REcENT AND PERSPEcTiVE GOVERNMENT MEASuRES TO AccELERATE THE REcOVERy
+Through 2022 and early 2023, the government announced various reform plans to counter the impacts of the war on Ukraine, achieve
+fiscal sustainability and accelerate the economic recovery. On one hand it proposed a stabilization program underlying the possible
+agreement with the Fund based on objectives including: improving tax equity, rationalizing public expenditures; strengthening social safety
+nets; reforming state-owned enterprises; stepping up structural reforms to enhance competition and creating a level-playing field for
+investors; strengthening governance and transparency in the public sector.
+Besides fiscal reform plans, the government also launched in 2022 an integrated National Reform Plan including a Tunisia 2035 vision,
+an Economic and Social Development Plan 2023–25, structural reforms and economic emergency measures. In this context several
+reform initiatives have been launched in 2022, such as: the introduction of a legal framework for private credit bureaus; a new legislation
+on excessive interest rates; the removal of investment authorizations; the operationalization of the crowdfunding framework; the revision of
+the law for the auto-entrepreneur status; a law to accelerate the execution of public and private projects; a new framework for expropriation
+for public interest.
+In January 2023 the government announced a new strategy - Tunisia-Vision 2035 - based on innovation, inclusion and sustainability. It
+includes 6 pillars aiming to build a new economic development model which include (i) a competitive and diversified economy that promotes
+private initiative, (ii) the knowledge economy as a driver of innovation and technology development, (iii) the promotion of human capital,
+(iv) fair regional development and inclusive land use planning, (v) social justice as the basis of social cohesion, and (vi) the promotion of
+the green economy and adaptation to climate change. It is within this framework that the government has adopted a national strategy to
+improve the business climate (2023–2025). This strategy includes 187 measures to be put in place. The development plan provides for
+a set of public investments of an amount estimated at 38 billion TND over 3 years, including 27 bn TND on the state budget (6 bn TND in
+2023, 8.5 bn TND in 2024 and 12.5 bn TND in 2025). Most of this sum (18.8 billion) will be dedicated to the completion of ongoing public
+projects. The remaining 11.2 billion will be financed by public enterprises. The plan would increase revenues by 18.5 percent, and, reduce
+unemployment to 14 percent by 2025
+The proposed reforms address many of the important constraints facing the economy, although a full assessment would require the details
+of the reforms to be worked out. Implementation of these programs will require its appropriation by the population and key stakeholders.
+If properly designed and implemented, the reforms could also facilitate the negotiation and conclusion of an International Monetary Fund
+program, which could provide a valuable injection of foreign currency liquidity.
+12 TUNISIA ECONOMIC MONITOR – REFORMING ENERGY SUBSIDIES FOR A MORE SUSTAINABLE TUNISIA
+TABLE 1 • Key Macroeconomic indicators
+2019 2020 2021 2022 2023 2024 2025
+Real GDP Growth. at constant market prices 1.5 –8.6 4.3 2.5 2.3 3.0 3.0
+Private Consumption 2.4 –5.1 3.0 4.3 2.2 2.9 3.0
+Government Consumption 1.5 –4.1 2.2 –2.2 –0.4 –0.5 –0.5
+Gross Fixed Capital Formation 0.6 –22.4 3.9 4.8 1.8 2.2 2.8
+Exports. Goods and Services –4.2 –20.0 11.8 5.9 5.0 7.1 4.2
+Imports. Goods and Services –8.4 –16.6 10.9 9.7 3.1 4.7 2.9
+Real GDP Growth. at constant factor prices 1.6 –8.7 4.5 2.5 2.3 3.0 3.0
+Agriculture 5.9 0.4 –2.7 2.0 1.0 3.0 2.0
+Industry –1.3 –10.1 8.7 1.9 1.5 2.0 2.5
+Services 1.8 –9.6 4.1 2.9 2.7 3.3 3.3
+Inflation (Consumer price index) 6.8 5.6 5.7 8.3 10.5 10.0 9.0
+Current Account Balance (% of GDP) –8.1 –6.0 –6.0 –8.5 –8.0 –8.4 –7.8
+Foreign Exchange reserves ($ bn) 7.1 8.8 8.9 7.9 7.4 6.9 8.2
+Foreign Exchange reserves (months of imports) 4.5 4.3 3.3 2.9 2.5 2.1 2.3
+Central Government Overall Fiscal Balance (% of GDP) –2.9 –8.7 –7.6 –6.6 –4.6 –3.4 –2.9
+Primary Fiscal Balance (% of GDP) –0.3 –5.6 –4.7 –3.4 –1.3 –0.2 0.2
+Fiscal Revenues (% of GDP) 26.0 24.8 25.7 28.3 28.3 27.1 26.6
+Fiscal Expenditures (% of GDP) 29.1 34.2 33.3 34.9 32.9 30.5 29.5
+Financing needs of the Central Government (%GDP) 7.9 13.3 10.9 12.5 14.9 14.3 13.5
+Central Government Debt (% of GDP) 67.8 77.8 79.9 79.3 76.1 72.3 68.7
+Interest payments (on CG debt; % of GDP) 2.6 3.1 2.8 3.2 3.2 3.2 3.2
+REcENT EcONOMic DEVELOPMENTS 13
+
+B
+REFORMING ENERGY
+SUBSIDIES FOR A MORE
+SUSTAINABLE TUNISIA
+15
+TRAP
+T he global energy price spike has put Tunisia’s energy subsidies in the spotlight as most prices of fuels,
+electricity, gas and liquefied petroleum gas (LPG) continue to be below cost. This subsidy scheme has
+become increasingly costly for Tunisia to maintain, undermining macro-fiscal sustainability and contributing
+to a deficit particularly at a time of high international energy prices. The subsidy system has also created major
+financial challenges for STIR and STEG as the state is increasingly unable to secure the resources to cover the
+losses of the state-owned enterprises. Mounting deficits and the inability to control the risks on the cost side have
+impaired SOEs’ ability to plan and invest to ensure the security of energy supply. By disrupting the financial viability
+of STEG and by keeping energy prices artificially low, subsidies also undermine the green transition. Phasing out
+energy subsidies can help address the macro-fiscal crisis, improve SOEs’ financial viability and stimulate the green
+transition. However, it is key to minimize the impact of the reform on the most vulnerable categories. A mix of tariff
+and transfers could help neutralize the transition costs for low-income households. Moreover, accompanying
+subsidy reforms with programs to compensate help businesses and households invest in energy efficiency and
+self-generation can help tame inflationary pressure on households and firms, maintain firm competitiveness and
+support the green transition. Financial restructuring and modernization of SOEs would be key complements to
+subsidy reforms to enable energy SOEs to restore their financial viability.
+The global energy price spike has put Tuni- monopoly of import (of crude and refined oil), refining
+sia’s energy subsidies in the spotlight as prices and wholesale markets. About 90 percent of Tunisia’s
+of fuels, electricity, gas and LPG continue to be needs are satisfied directly or indirectly from interna-
+below cost. The subsidy system is regulated by the tional markets, where STIR sources these products at
+Ministry of Energy, Industry and Mining which sets the international market prices.4 STIR then sells the prod-
+retail prices of energy products. In the case of fuels
+4 68 percent of fuel consumed in Tunisia in 2022 was
+(diesel and petrol), the subsidy is absorbed by the
+imported directly, 22 percent was imported as crude oil
+state-owned enterprise (SOE) STIR (Société Tunisi- and then refined domestically by STIR, and 10 percent was
+enne des Industries de Raffinage), which holds the produced (by ETAP) and refined (by STIR) domestically.
+FiGuRE 21 • E volution of Subsidy for Different
+Energy Products
+(percent GDP)
+9% 1.2
+8%
+1.0
+7%
+6% 0.8
+5%
+0.6
+4%
+3% 0.4
+2%
+0.2
+1%
+0% 0.0
+Fuels and LPG Electricity Gas
+ucts at a price below cost recovery to public and pri- products (with the exception of LPG) are typically less
+vate companies, which distribute them on the final subsidized than electricity and natural gas. In 2021
+market applying a distribution margin on the purchase when the Brent price was US$70, around 15 percent
+price. The rest of the fuels is sourced domestically of the fuel price was subsidized against 30–40 per-
+predominantly from joint ventures between another cent for electricity and natural gas. LPG for household
+SOE, the Entreprise Tunisienne d’Activités Pétro- use is the most heavily subsidized at 70 percent.
+lières (ETAP), and foreign oil companies.5 Electric- This subsidy scheme has become increas-
+ity and natural gas are distributed to the consumers ingly costly for Tunisia to maintain, undermining
+through the monopoly of an SOE, the Société Tunisi- macro-fiscal sustainability and increasing the
+enne l’Electricité et du Gaz (STEG). As in the case of trade deficit particularly at a time of high interna-
+fuels, STEG also absorbs the subsidy, this time by sell- tional energy prices. Energy subsidies have been a
+ing the products to consumers at a price below cost. significant expenditure in Tunisia’s budget, averaging
+Most of the supply of these products relies on imports 6.4 percent of public expenditures and 2.14 percent
+of gas, which for electricity, account for 70 percent of of GDP over the period 2011–21. The recent global
+production cost (and 97 percent of the electricity mix). commodity price rally fueled energy subsidies, which
+In 2022, imports accounted for close to two third of in 2022 accounted for 5.3 percent of GDP and 15 per-
+the gas consumed nationally. cent of public expenditures. This confirmed the strong
+Energy products are subsidized to differ- correlation of the subsidies with the international oil
+ent degrees depending on both government pol- price and exchange rate (figure 22). This is consistent
+icy and international energy prices. While the com- with Tunisia’s increasing energy import dependence.
+position of energy subsidies across products has While in 2010 the country relied only on 7 percent of
+varied over the years, petroleum products have usu-
+ally accounted for most of the subsidy. In 2021, they
+5 For domestically sourced fuels, the subsidy is also
+accounted for 57 percent of total subsidies, with the
+absorbed by STIR which purchases from oil companies
+remaining allocated to electricity and natural gas (fig- in Tunisia at market prices and then sells fuels to retailers
+ure 21). Despite of their dominant share, petroleum at lower prices.
+16 TUNISIA ECONOMIC MONITOR – REFORMING ENERGY SUBSIDIES FOR A MORE SUSTAINABLE TUNISIA
+0102 1102 2102 3102 4102 5102 6102 7102 8102 9102 0202 1202 2202
+FiGuRE 22 • E nergy Subsidies are closely Linked
+to Oil Price and the Exchange Rate
+(oil price in US$/barrel and TND/
+barrel; subsidies in percent GDP)
+350
+300
+250
+200
+150
+100
+50
+0
+Source : Ministry of Finance.
+0102 1102 2102 3102 4102 5102 6102 7102 8102 9102 0202 1202 2202
+6
+5
+4
+3
+2
+1
+0
+Subsidies (% GDP) (rhs)
+Price Brent (TND/bbl) (lhs)
+Price Brent ($/bbl) (lhs)
+Source: World Bank staff elaborations on Ministry of Finance and IMF.
+imports to meet its energy demand, by 2022 imports FiGuRE 23 • T he Mounting Debt of the SOEs
+satisfied 50 percent of the demand. This translated Absorbing Energy Subsidies
+(TND million)
+into an energy import bill of TND 15 billion TND, or
+10.3 percent of GDP, which explained the lion’s share 13,000 3,600
+of the increase in the current account deficit in 2022 3,400
+12,000
+(see part A). While the Government of Tunisia (GoT) 3,200
+estimates that energy subsidies would decline by 26 3,000
+11,000
+percent in 2023—due to more benign international 2,800
+prices and tariff adjustments—they would still account 10,000 2,600
+for 5.7 billion TND (or 3.5 percent of GDP). 2,400
+9,000
+The subsidy system has created major 2,200
+financial challenges for STIR and STEG, as 8,000 2,000
+the state is increasingly unable to secure the 1,800
+resources to cover their losses. The large swings 7,000 1,600
+2017 2018 2019 2020 2021
+in international oil prices and the exchange rate result
+in the actual subsidies being much higher than the STEG (lhs) STIR (rhs)
+budgeted subsidies based on initial fuel price and
+exchange rate projections, as it was the case in 2022. Source: Ministry of Finance.
+With an increasingly tight fiscal space, the Government
+has often been unable to fill these gaps, which resulted
+in financial deficits and increased indebtedness of mine its ability to ensure a reliable electricity supply
+the SOEs absorbing the cost of the unpaid subsidies. to the country. Electricity consumption increased at a
+STEG, for example, has been in financial deficits high pace growing on average by 3 percent annually
+since 2011. In 2021, its accounting deficit amounted between 2010 and 2021, with peak demand increas-
+to 377 million TND, but its real deficit would have been ing by more than 4 percent annually. While the sector
+higher had it not been for the TND 2.9 billion TND has reasonably responded to the rising demand, it is
+of short-term loans and late payments to suppliers.6 increasingly vulnerable to power shortages due to sus-
+Figure 23 shows that even before the 2022 price tained underfunding. According to the GoT, 400–600
+shock, indebtedness had increased significantly for MW of new power generation capacity would need to
+both STEG and STIR. Both financial deficits and debt be added every two years to cover expected electric-
+are expected to have increased further in 2022 given ity needs. Yet, installed capacity has increased only by
+the spike in international oil price. These strategies 100 MW per year in the last few years.
+to cover financial needs are costly both for SOEs—as By disrupting the financial viability of STEG
+short-term loans are expensive—and suppliers, whose and by keeping energy prices artificially low, sub-
+cashflow remains uncertain. sidies also undermine the green transition. In the
+Mounting deficits and the inability to control case of renewable private investments, STEG is both
+the risks on the cost side impair the SOEs’ ability the off-taker and the entity responsible to integrate
+to plan and invest to ensure the security of energy renewables into the transmission network. Hence, its
+supply. The financial viability of energy related SOEs financial crisis impairs its ability to purchase electric-
+is not only fundamental to maintain the sustainability of ity from independent producers generating renewable
+public finances, but it is also critical to ensure the via- energy. In addition, the low electricity prices associated
+bility of the sectors. STEG is a case in point. The deep with energy subsidies directly reduce private incentives
+financial crisis STEG is facing because of the state’s
+inability to cover the subsidy related losses, including
+6 In August 2022, the Ministry of Finance recognized TND
+liquidity constraints and mounting insolvency risks, 3.9 billion in subsidies owed to STEG for the years 2016–
+impairs its ability to invest. This in turn may under- 2021, reducing this deficit to TND 42.7 million.
+REFORMiNG ENERGy SuBSiDiES FOR A MORE SuSTAiNABLE TuNiSiA 17
+to invest in renewables. As for auto-producers the sav- FiGuRE 24 • T he Slow Race of Tunisia towards
+ings from renewable generation are commensurate Renewable Energy
+(renewable as a share of
+to the prevailing price. Partly due to these disincen-
+electricity generation across
+tives, the growth of Tunisia’s renewable production has
+countries, 2011–21)
+remained stunted. As of 2021 Tunisia was among the
+countries with the lowest share of renewables in elec-
+Kenya
+tricity generation, recording very little progress in the
+last decade. This is stark difference to countries with
+similar geo-climatic conditions such as Morocco, Jor-
+dan, Turkey and Kenya (figure 24). For similar reasons,
+the low fuel prices have also stifled investments in
+energy-efficient and environmentally friendly technolo-
+gies, including in transport, building and industrial sec- Turkey
+tors, undermining Tunisia’s overall green transition. Jordan
+Morocco
+Successive governments have attempted
+to reform the energy subsidy system in the past,
+Tunisia
+but reforms were incomplete, and subsidies have
+0 20 40
+persisted. For example, after the 2011 revolution, the Renewable % in electricity production in 2010
+GoT suspended its automated fuel adjustment mech-
+anism to curb further fuel price rises. Subsequently,
+fuel prices were increased only occasionally until the
+GoT introduced a new automatic fuel price formula impacts on the vulnerable population. Phasing out
+in 2014. This formula, however, was not fully imple- energy subsidies is necessary given the tight macro-
+mented, and another formula was established in 2016 fiscal constraints of the economy. This is a central
+to ensure monthly price adjustments, but it was never reform in the program that the government has been
+systematically implemented. Even in 2022, a year with negotiating with the IMF. The reform, however, needs
+steep oil price increases, the GoT adjusted fuel prices to be designed carefully so as not to impact poorer
+only four times so that the domestic price grew con- households. Aside from fuel and natural gas sub-
+siderably less than the international price (see Part sidies, which are captured predominantly by richer
+A). The GoT has not set up any automatic adjust- households, the other energy subsidies are also
+ment mechanism for electricity and gas, except for benefiting importantly benefiting low income house-
+the cement sector, whose prices are not subsidized holds (figure 25). After the 2022 price reform, the sub-
+since 2014, and there were long stretches of no tar- sidies for electricity are mainly captured by the bot-
+iff adjustments (e.g., between June 2019 and May tom 80 percent of the population. The LPG subsidies
+2022) despite cost increases. In 2022, the govern- accrue roughly equally across the income distribu-
+ment finally raised electricity and gas prices for higher tion, although there are leakages to commercial users
+consuming households (above 200 kWh for electricity such as taxis and restaurants. To minimize the impact
+and 30 m3 for gas). These cover around 15 percent of of the reform on the most vulnerable categories, a mix
+households for electricity and 33 percent for gas. For of tariff and transfers could be considered. For LPG
+high consumption categories subsidies were consid- targeted transfers could compensate poorer house-
+erably reduced. The GoT also slightly raised the LPG holds for the loss of subsidies and help them transi-
+price although that remains heavily subsidized. tion towards different system—e.g. gas from the net-
+Reforming energy subsidies can help work wherever available. For electricity and gas, one
+address the macro-fiscal crisis, improve SOEs’ option is to maintain lower tariffs for the lowest con-
+financial viability and stimulate the green tran- sumers (the so-called social tranche), given the tight
+sition, but the reform needs to minimize the relation between energy consumption and income.
+18 TUNISIA ECONOMIC MONITOR – REFORMING ENERGY SUBSIDIES FOR A MORE SUSTAINABLE TUNISIA
+1202
+ni
+noitcudorp
+yticirtcele
+ni
+%
+elbaweneR
+100
+80
+60
+40
+20
+0
+60 80 100
+Source: Our World in data.
+FiGuRE 25 • Fuel and Gas Subsidies are Mainly tia of companies to optimize self-production projects;
+captured by Richer Households (iv) establishing an independent electricity regulator
+(share of total subsidy captured by
+that can play the role of supervisor (including on tariff
+decile of consumption, by energy
+setting) and arbitrator.
+source)
+Financial restructuring and modernization
+50%
+of SOEs would be key complements to subsidy
+45%
+reforms to enable energy SOEs to restore their
+40%
+financial viability. STEG is a case in point. Its cur-
+35% rent financial crisis could be turned around through a
+30% financial restructuring and modernization plan aiming
+25% to (i) strengthen internal and external governance to
+20% enforce a performance contract and the accountability
+15% framework with STEG management; (ii) recover finan-
+10% cial security through diversification of fuel sources
+5% (including scaling up renewables), restructuring debt,
+0% managing oil price and currency risks, and adjusting
+1 2 3 4 5 6 7 8 9 10
+tariffs toward cost recovery; (iii) reduce commercial
+LPG Electricity Natural gas Gasoline and collection losses (which persist at around 18 per-
+cent since 2017, driven by fraud); and (iv) improve the
+Source: World Bank staff estimation on the basis of Ministry of Energy and INS data.
+efficiency of corporate processes, digitalize internal
+resource management, and optimize management of
+Accompanying subsidy reforms with pro- human resources.
+grams to help businesses and households invest The development of large-scale renewable
+in energy efficiency and self-generation can help energy is essential to reduce dependence on fos-
+tame inflationary pressure, maintain firm compet- sil fuels and imports, while reducing the cost of
+itiveness and support the green transition. Gov- electricity production. The development of renew-
+ernment programs for stimulating electricity self-pro- able energies is considerably behind schedule and
+duction of households could help absorb the impacts slow in relation to the objectives set by the Tunisian
+of electricity subsidy phase-out. Examples of such Solar Plan (PST). This is due to various technical,
+programs include the PROSOL Elec (for households regulatory, financial, economic and governance
+consuming more than 1800 kWh/year), economic challenges. Several measures could help address
+PROSOL Elec (between 1200 and 1800 kWh/year) these bottlenecks, including improving transpar-
+and social (less than 1200 kWh/year). Similarly, mea- ency and simplifying procedures related to invest-
+sures to encourage energy efficiency, such as certi- ments, announcing large-scale projects, improving
+fication of household appliances, lighting with LED risk sharing in project agreements, improving grid
+lamps, and insulation of building rooftops, could help flexibility, and strengthening the capacity of public
+absorb the impact of increasing energy prices. At institutions to lead the renewable energy program. In
+the firm level, various measures could help increase addition, strengthening of regional connectivity with
+energy efficiency and auto production such as: (i) pro- the EU, via the ELMED project currently under devel-
+viding more flexibility and transparency for companies opment, will allow for the large-scale development of
+to sell “electricity surpluses” to the network; (ii) simpli- renewable energy and trade in clean electricity with
+fying procedures and authorization processes for self- Europe, thus reducing the cost of electricity supply
+production; (iii) allowing the establishment of consor- in the country.
+REFORMiNG ENERGy SuBSiDiES FOR A MORE SuSTAiNABLE TuNiSiA 19
+
+
+1818 H Street, NW
+Washington, DC 20433

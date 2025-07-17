@@ -1,0 +1,74 @@
+[
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2023,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Gross Domestic Product (GDP), fourth quarter 2023",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2023,
+    "Value": 0.2,
+    "Unit": "%",
+    "RawText": "In the fourth quarter of 2023, Real GDP decreased by -0.2%",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2023,
+    "Value": 0.2,
+    "Unit": "%",
+    "RawText": "Preliminary estimates from the compilation of quarterly national accounts indicate that Real gross domestic product GDP, seasonally adjusted, decreased by an annual rate of -0.2% during the fourth quarter of 2023 (October to December 2023). Compared to the third quarter of the same year, real GDP increased by 0.5%.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2023,
+    "Value": 0.2,
+    "Unit": null,
+    "RawText": "Additionally, domestic demand decreased by 0.2% in volume and had a negative contribution of 0.2 percentage points to economic growth in the fourth quarter (-0.2). While the balance of external trade in goods and services posted a neutral contribution, since the exports in volume increased by (8.0%) at an annual rate, which slightly exceeded that of imports (6.7%).",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2023,
+    "Value": 0.4,
+    "Unit": "%",
+    "RawText": "As a first estimate for the whole year 2023, the national economy recorded 0.4% growth rate. Excluding agriculture, the annual Real GDP increased by 1.6%.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2023,
+    "Value": 0.4,
+    "Unit": null,
+    "RawText": "As a first estimate for the whole year 2023, the national economy recorded 0.4% growth rate. Excluding agriculture, the annual Real GDP increased by 1.6%.",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2023,
+    "Value": 37.0,
+    "Unit": "%",
+    "RawText": "Gross Domestic Product (GDP), fourth quarter 2023447.37 KB",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2023,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Other Editions",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2023,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Related publications",
+    "Confidence": 80.0
+  }
+]

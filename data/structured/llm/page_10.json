@@ -1,0 +1,72 @@
+[
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": null,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Data not provided for Gross Domestic Product (GDP) at market prices"
+  },
+  {
+    "Indicator": "Net Factor Income from Abroad",
+    "Year": null,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Data not provided for Net Factor Income from Abroad"
+  },
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Data not provided for National Income"
+  },
+  {
+    "Indicator": "Net Current Transfers from Abroad",
+    "Year": null,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Data not provided for Net Current Transfers from Abroad"
+  },
+  {
+    "Indicator": "Gross National Disposable Income",
+    "Year": null,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Data not provided for Gross National Disposable Income"
+  },
+  {
+    "Indicator": "Net National Income",
+    "Year": null,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Data not provided for Net National Income"
+  },
+  {
+    "Indicator": "Final Consumption",
+    "Year": null,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Data not provided for Final Consumption"
+  },
+  {
+    "Indicator": "Inflation (Consumer Price Index)",
+    "Year": null,
+    "Value": null,
+    "Unit": "%",
+    "RawText": "Data not provided for Inflation (Consumer Price Index)"
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": null,
+    "Value": null,
+    "Unit": "% of GDP",
+    "RawText": "Data not provided for Gross National Saving"
+  },
+  {
+    "Indicator": "Gross Disposable Income of Households",
+    "Year": null,
+    "Value": null,
+    "Unit": "% of GDP",
+    "RawText": "Data not provided for Gross Disposable Income of Households"
+  }
+]

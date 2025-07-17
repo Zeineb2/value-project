@@ -1,0 +1,38 @@
+[
+  {
+    "indicator": "Gross Domestic Product (GDP) at market prices",
+    "value": 202.0,
+    "year": 2024,
+    "source": "https://www.statista.com/statistics/524512/inflation-rate-in-tunisia/"
+  },
+  {
+    "indicator": "Inflation (Consumer Price Index)",
+    "value": 524.0,
+    "year": 2024,
+    "source": "https://www.statista.com/statistics/524512/inflation-rate-in-tunisia/"
+  },
+  {
+    "indicator": "Gross Domestic Product (GDP) at market prices",
+    "value": 1.6,
+    "year": 2025,
+    "source": "https://tradingeconomics.com/tunisia/inflation-cpi"
+  },
+  {
+    "indicator": "Inflation (Consumer Price Index)",
+    "value": 3.0,
+    "year": 2025,
+    "source": "https://tradingeconomics.com/tunisia/inflation-cpi"
+  },
+  {
+    "indicator": "Gross Domestic Product (GDP) at market prices",
+    "value": 2.0,
+    "year": 2024,
+    "source": "https://www.macrotrends.net/global-metrics/countries/tun/tunisia/inflation-rate-cpi"
+  },
+  {
+    "indicator": "Inflation (Consumer Price Index)",
+    "value": 198.0,
+    "year": 2024,
+    "source": "https://www.macrotrends.net/global-metrics/countries/tun/tunisia/inflation-rate-cpi"
+  }
+]

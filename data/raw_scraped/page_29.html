@@ -1,0 +1,238 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"><html xmlns="http://www.w3.org/1999/xhtml" class="chrome"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <link rel="shortcut icon" href="/Themes/Tunisia/Default/Images/Icons/favicon.ico" type="image/x-icon">
+    <title>Tunisia Data Portal, Data Query</title>
+    
+	<link href="/bundles/styles/PPStyles?v=WzktyoCzcK9lQaIDmM7J4iC4SNBJ5T-8l1vRA-pfwsE1" rel="stylesheet">
+    
+
+
+    <script type="text/javascript" async="" src="http://www.google-analytics.com/ga.js"></script><script type="text/javascript">
+    (function () {
+        var messages = {
+            "1025": "سرعة اتصال بالإنترنت منخفض. هل تريد متابعة الانتظار؟",
+            "1033": "The Internet connection speed is low. Do you wish to continue waiting?",
+            "1036": "La vitesse de connexion à Internet est faible. Voulez-vous continuer à attendre?",
+            "2070": "A velocidade de conexão à Internet é baixo. Você quer continuar esperando?",
+        }
+        var SLOW_CONNECTION = setInterval(function () {            
+            if (!confirm(messages['1033'])) {
+                var win = window.open('', '_self', '');
+                win.close();
+            }
+        }, 30000);
+        window.addEventListener("load", function () {
+            clearInterval(SLOW_CONNECTION);
+        });
+    })();
+</script>
+
+    <link href="/bundles/styles/DataQuery?v=ZuLsa-1D1IBfWZ-KwcpEL4lMkcdPezeA2hWs4FaHaj01" rel="stylesheet">
+
+    <script src="/bundles/scripts/PPScripts?v=-thXqz5i98NuM-VxPBWCM_v37gLPjtJ69YFLH_GGRog1"></script>
+
+    <script type="text/javascript">
+		DPEngine.Init('/','en','/Content/Resources/','/Content/Build/img/','/Content/Build/','/Content/','/Scripts/','Tunisia','PP,MapMaster,Metabase,DPEngine.DataAnalysis,DPEngine,DPEngine.DataQuery,DPEngine.FeedBackPopup,Express,DPEngine.BulkDownload,Tunisia/PP,Tunisia/DPEngine.CustomResources',1140000,'Tunisia%20Data%20Portal', true);
+        $(document).ready(function (context) {
+            $(document).ready(function () {
+                var flag = false;
+                $('.portalHeader .top-menu .TopMenuItems .btnTopMenu, .portalHeader .top-menu .TopMenuItems .btnTopMenu div').hover(function (event) {
+                    var elem = $(event.target);
+                    var i = 0;
+                    while (!elem.hasClass("btnTopMenu") && i < 10) {
+                        elem = elem.parent();
+                        i++;
+                    }
+                    var dropList = elem.next();                   
+                    var left = elem.position().left;
+                    $('.portalHeader .top-menu .TopMenuItems .btnTopMenu').removeClass('hovered');
+                    if (dropList.hasClass('dropdown-menu')) {                       
+                        elem.addClass('hovered');
+                        if (DPEngine.IsRTL) {
+                            dropList.css('left', (left + parseInt(elem.css('margin-left').replace('px', '')) - dropList.width() + elem.width() + 8) + 'px');
+                            $('.tb-megamenu-submenu').hide();
+                            dropList.show();
+                        }
+                        else {
+                            dropList.css('left', left + 1 + 'px');
+                            $('.tb-megamenu-submenu').hide();
+                            dropList.show();
+                        }
+                    }
+                    else {
+                        $('.tb-megamenu-submenu').hide();
+                    }
+                });
+                $('.HeaderLogo, .HeaderLogo div, .portalContainer, .portalContainer div').hover(function (event) {
+                    $('.tb-megamenu-submenu').hide();
+                    $('.portalHeader .top-menu .TopMenuItems .btnTopMenu').removeClass('hovered');
+                });
+            });
+        });
+    </script><script id="res_en" src="/PPService.axd?action=pack&amp;path=/Content/Resources/&amp;type=text/javascript&amp;files=PP.resources.en.js,MapMaster.resources.en.js,Metabase.resources.en.js,DPEngine.DataAnalysis.resources.en.js,DPEngine.resources.en.js,DPEngine.DataQuery.resources.en.js,DPEngine.FeedBackPopup.resources.en.js,Express.resources.en.js,DPEngine.BulkDownload.resources.en.js,Tunisia/PP.resources.en.js,Tunisia/DPEngine.CustomResources.resources.en.js&amp;pp=7.2.21183.513"></script>
+    <script src="/bundles/scripts/Theme?v=vypTQw9QLmPXC7U_kKb-VP1q313nB2v1lhw69of2TbE1"></script>
+
+    
+	<script src="/bundles/scripts/DataQueryScripts?v=LIuYDUKexE7VodwyKd6q5jjlIjeV4oXW86ms9RxM5pA1"></script>
+
+	<script type="text/javascript">
+		$(document).ready(function () {
+			var width = 0;
+			$(".menuItems .btnTopMenu").each(function () {
+				var widthMenu = width += $(this).outerWidth(true);
+			});
+			var totalPadding = DPEngine.Helpers.calculateTotalPadding(".btnTopMenu", ".menuItems");
+			var minWidth = width + $(".UserGuideLink").outerWidth();
+			minWidth += totalPadding.h;
+			if (minWidth < 1024) {
+				minWidth = 1024;
+			}
+			if (DPEngine.IsRTL) {
+				document.dir = "rtl";
+			}
+			DPEngine.DQ.PreviewDataView.prototype._isDictionaryInformationButtonVisible = function () {
+				return false;
+			};
+			DPEngine.DQ.DataQuery.prototype._getButtonDetailsVisibility = function () {
+				return false;
+			};
+			var dataQuery = new DPEngine.DQ.DataQuery({
+			    AppUrl: '/',
+			    ShowMilestones:true,
+			    AutoColumnsWidth:true,
+				ContentNode: $('.portalContainer').get(0),
+				ControllerPath: '/en/DataQuery/',
+				DefaultViewMode: DPEngine.DQ.ViewMode.SourcesView,
+				HelpDomNode: $('.blockHelp').get(0),
+			    BulkDownloadButtonVisible: true,
+				LeftRightBlockWidth: 0,
+				MinWidth: minWidth,
+				MinHeight: 838,
+				
+				ParentNode: $(".DataQuery").get(0),
+				ShortLinkControllerPath: '/en/DataQuery/',
+				ShortLinkKey: '',
+			    ThemePath: '/Themes/Tunisia/Default/',
+			    UseDetailsSlideWindow:true,
+				Padding: {
+					Bottom: 30
+				},
+				FeedbackPopupView: {
+					ControllerPath: '/en/Feedback/',
+					ContentNode: $('#mct_mpanel', '#mct').get(0)
+				},
+				BlockHelp: {
+					Enabled: true,
+					ImgUrl: '/Themes/Tunisia/Default//Images/help_icon.png'
+				},
+			    DecimalPlaces: '1',
+			    MonthNames: ["January","February","March","April","May","June","July","August","September","October","November","December",""],
+			});
+		});
+	</script>
+
+
+    <script type="text/javascript">
+	if (window.location.hostname == "localhost" || window.location.hostname == "v-nmp-1" || window.location.hostname == "v-uprb-2008x64" || window.location.hostname == "v-uprb-2008x64-2") {
+		window['ga-disable-UA-39307583-1'] = true;
+	}
+	else {
+		var _gaq = _gaq || [];
+		_gaq.push(['_setAccount', 'UA-39307583-1']);
+		_gaq.push(['_trackPageview']);
+		(function () {
+			var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+			ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+			var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+		})();
+	}
+</script>
+
+</head>
+
+    <body onselectstart="return false" class="PPNoSelect" lang="en" style="overflow: hidden visible;"> 
+	   <input id="__RequestVerificationToken" type="hidden" value="-lcILTlokWxebnRyeTp5fbTegxaeTxO4eNmCG8XE7MbzU2SpMLMNwSWijzwsqwGyekJxh5vdqViDIcGbjjSnH1htQI41">  <input id="__CookiesVerificationToken" type="hidden" value="NajFU0QkvMCv22e9gr6iGqfTotujTRWk3ALZAmPeBM4bXZ9I_6v9VmNq5ctdjzB8T8ZuSlN99sS4r9pPMnEEt172ZKk1">
+    <h1 style="position: absolute;opacity: 0;">Tunisia Data Portal, Data Query</h1>
+    <table id="mct" cellpadding="0" cellspacing="0" style="width: 100%; height: 100%;">
+        <tbody><tr>
+            <td id="mct_mpanel" style="width: 100%; vertical-align: top;">
+                <div class="feedback_button">
+                    <a class="feedback_button_anchor">Feedback</a>
+                </div>
+                <div class="portalHeader en-US">
+
+                    <table class="top-menu en-US" cellpadding="0" cellspacing="0" border="0">
+                        <tbody>
+                            <tr>
+                                <td class="TopMenuLinks">
+                                    <div class="HeaderLogo">
+                                        <div class="leftImage">
+                                        </div>
+                                        <div class="langBar">
+
+                                            <a href="http://dataportal.ins.tn/fr/DataQuery">
+                                                <div class="langBtn fr-FR ">Français</div>
+                                            </a>
+                                            <a>
+                                                <div class="langBtn en-US selected">English</div>
+                                            </a>
+                                            <a href="http://dataportal.ins.tn/ar/DataQuery">
+                                                <div class="langBtn ar-SA ">العربية</div>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+							<tr>
+								<td class="TopMenuItems nav">
+									<div class="MenuBlock">
+										<a alt="Data Search" class="datasearch btnTopMenu" href="/en" title="Data Search"><div class="middle"><div class="content"><div class="icon"></div><div class="text">Data Search</div></div><div class="bottom"></div><div class="bonus"></div></div><div class="left"></div><div class="right"></div></a><a alt="Map" class="map btnTopMenu" href="/en/Map" title="Map"><div class="middle"><div class="content"><div class="icon"></div><div class="text">Map</div></div><div class="bottom"></div><div class="bonus"></div></div><div class="left"></div><div class="right"></div></a><a alt="Dashboards" class="dashboards btnTopMenu" href="/en/Dashboards" title="Dashboards"><div class="middle"><div class="content"><div class="icon"></div><div class="text">Dashboards</div></div><div class="bottom"></div><div class="bonus"></div></div><div class="left"></div><div class="right"></div></a><a alt="Data Query" class="pressed dataquery btnTopMenu" href="/en/DataQuery" title="Data Query"><div class="middle"><div class="content"><div class="icon"></div><div class="text">Data Query</div></div><div class="bottom"></div><div class="bonus"></div></div><div class="left"></div><div class="right"></div></a><a alt="Data Analysis" class="dataanalysis btnTopMenu" href="/en/DataAnalysis" title="Data Analysis"><div class="middle"><div class="content"><div class="icon"></div><div class="text">Data Analysis</div></div><div class="bottom"></div><div class="bonus"></div></div><div class="left"></div><div class="right"></div></a><a alt="Resource Center" class="resourcecenter btnTopMenu" href="/en/ResourceCenter" title="Resource Center"><div class="middle"><div class="content"><div class="icon"></div><div class="text">Resource Center</div></div><div class="bottom"></div><div class="bonus"></div></div><div class="left"></div><div class="right"></div></a><a alt="API - English" class="staticpage btnTopMenu" href="http://dataportal.ins.tn/en/API" title="API - English"><div class="middle"><div class="content"><div class="icon"></div><div class="text">API - English</div></div><div class="bottom"></div><div class="bonus"></div></div><div class="left"></div><div class="right"></div></a><a alt="User Guide" class="userguide btnTopMenu" href="/en/UserGuide" title="User Guide"><div class="middle"><div class="content"><div class="icon"></div><div class="text">User Guide</div></div><div class="bottom"></div><div class="bonus"></div></div><div class="left"></div><div class="right"></div></a>
+									</div>
+									<div class="UserGuideLink">
+                                        <a href="/en/UserGuide/Download" target="_blank">User Guide</a>
+									</div>
+								</td>
+							</tr>
+						</tbody>
+					</table>
+
+					<div style="clear: both;">
+					</div>
+				</div>
+				<div class="portalContainer en-US" style="height: 686px; width: 1240px;">
+					
+
+<table class="DataQueryPage">
+	<tbody>
+		<tr>
+			<td style="vertical-align: top;">
+				<div class="DataQuery"><div class="PPSplitter PPC Released Horizontal" id="MainSplitter" tabindex="null" enabled="enabled" style="width: 1240px; height: 686px;"><div class="PPSplitterPanel" style="width: 1236px; height: 686px;"></div><div class="PPSplitterResizer" style="height: 686px;"></div><div class="PPSplitterPanel" style="width: 2px; height: 686px;"></div></div></div>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+				</div>
+				<div class="portalFooter">
+					<table height="100%" width="100%">
+						<tbody>
+							<tr>
+								<td class="footerLeft">
+									<span>In partnership with the African Development Bank.</span>
+								</td>
+								<td class="footerRight">
+									<span>Powered by Prognoz</span>
+								</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</td>
+		</tr>
+	</tbody></table>
+
+
+
+<div class="PPWaitProgressBackground PPC" id="UpdateProgress268" tabindex="null"></div></body></html>

@@ -1,0 +1,18 @@
+[
+  {
+    "Indicator": "National Income",
+    "Year": 2021,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Subject:International organization,Monetary policy",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2025,
+    "Value": null,
+    "Unit": null,
+    "RawText": "© 2025 International Monetary Fund. All rights reserved.",
+    "Confidence": 100
+  }
+]

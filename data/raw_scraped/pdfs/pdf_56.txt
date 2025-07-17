@@ -1,0 +1,995 @@
+IMF Country Report No. 16/47
+TUNISIA
+SELECTED ISSUES
+February 2016
+This Selected Issues paper on Tunisia was prepared by a staff team of the International
+Monetary Fund. It is based on the information available at the time it was completed on
+September 16, 2015.
+Copies of this report are available to the public from
+International Monetary Fund  Publication Services
+PO Box 92780  Washington, D.C. 20090
+Telephone: (202) 623-7430  Fax: (202) 623-7201
+E-mail: publications@imf.org Web: http://www.imf.org
+Price: $18.00 per printed copy
+International Monetary Fund
+Washington, D.C.
+© 2016 International Monetary Fund
+TUNISIA
+SELECTED ISSUES
+September 16, 2015
+Approved By Prepared By Gomez Agou, Andrea Gamba, Amr Hosny, and
+Middle East and Rafik Selim
+Central Asia
+Department
+CONTENTS
+TUNISIA'S GROWTH POTENTIAL: RECENT TRENDS, CONSTRAINTS, AND
+OPPORTUNITIES FOR THE FUTURE ___________________________________________________ 3
+A. Tunisia’s Growth Drivers in Recent Years _____________________________________________ 3
+B. Binding Constraints to Growth: A Growth Diagnostic Approach _____________________ 7
+C. Unlocking Tunisia’s Growth Potential: Some Estimates and the Impact of Key
+Reforms ____________________________________________________________________________ 12
+BOXES
+1: Definitions of Concepts from Product Space Theory _________________________________ 6
+2.The Growth Diagnostic Approach ____________________________________________________ 8
+FIGURES
+1.Decomposition of GDP, GDP per Capita, and Labor Productivity Growth, 1970–2010 4
+2.Average Sector Productivity Growth _________________________________________________ 5
+3.Drivers of Sector Productivity Growth ________________________________________________ 5
+4.Export Diversity, Selected Countries __________________________________________________ 6
+5.Economic Complexity, 1996–2014 ____________________________________________________ 6
+6.Productivity Gaps Relative to the Euro Area, 2010 ___________________________________ 7
+7.Real GDP per capita (PPP), Relative to the Euro Area _________________________________ 7
+8.Main Impediment to Business ________________________________________________________ 9
+9.Official Caps and Actual Lending Rates ______________________________________________ 9
+10.Correlation Between Investment and Interest Rates ________________________________ 9
+11.Institutional Ratings ________________________________________________________________ 10
+TUNISIA
+12. Correlation Between Infrastructure and GDP per capita ___________________________ 11
+13. Output Gap, 1983–2014 ____________________________________________________________ 12
+14. Factor Inputs in Tunisia (Red Dot) and Other EMDEs, 2010 ________________________ 13
+15. Selected Countries: Education and Labor Markets Indicators, 2014. _______________ 15
+16. Reforms’ impact on Growth Potential ______________________________________________ 15
+References _____________________________________________________________________________ 16
+2 INTERNATIONAL MONETARY FUND
+TUNISIA
+TUNISIA'S GROWTH POTENTIAL: RECENT TRENDS,
+CONSTRAINTS, AND OPPORTUNITIES FOR THE
+FUTURE
+A. Tunisia’s Growth Drivers in Recent Years
+Tunisia’s old growth model benefitted from political and macroeconomic stability, cautious
+modernization and increasing trade links; the duality between the offshore and on-shore sectors
+supported export development and diversification. On the other hand, state capture, weak rule of law
+and economic duality have stymied competition, prevented a fair and efficient allocation of resources
+and left a legacy of cronyism and high unemployment which post-revolution Tunisia needs to address
+to reinvigorate growth.
+1. Tunisia enjoyed solid GDP growth rates in the run-up to the revolution of 2011, driven
+by the manufacturing and service sectors. Growth rates
+Tunisia: CompoundedSector Growth Rate, 1970s-2000s (Percent)
+averaged 4.5 percent a year in 2000–10, after peaking at
+14.0
+close to 5 percent annually in the 1990s. Manufacturing, 12.0
+10.0
+distribution, transport, and communications were the 8.0
+6.0
+main drivers of growth. However, the contribution of 4.0 1970
+2.0 1980
+manufacturing and distribution to growth declined in
+0.0 1990
+the last decade, while transport and communication -2.0 2000
+-4.0
+grew in importance.
+2. A stable macroeconomic environment and a
+Source: IMF staff calculations.
+gradual liberalization of trade and investment
+facilitated growth. Benefitting from prolonged political and macro-economic stability, a few
+incremental reforms to promote entrepreneurship in Tunisia: Contributionsto Growth
+12.00
+light industries— and the provision of good public
+10.00 Net external demand
+education and health services— private consumption
+8.00
+and investment sustained growth in the decades Total investment (Gross
+6.00 capital formation)
+preceding the revolution (with average yearly Public consumption
+4.00
+contributions to growth reaching 2.9 and 1.1 percent,
+2.00 Private consumption
+respectively). While the contribution of net exports to 0.00
+GDP
+1980s 1990s 2000s
+growth has been small and negative in most years, -2.00
+Tunisia’s trade openness1 grew from 82 percent of GDP -4.00
+to 102 percent of GDP between 1990 and 2010. Source:IMF staff calculations.
+1 Measured as the sum of imports and exports over total GDP.
+INTERNATIONAL MONETARY FUND 3
+TUNISIA
+3. Labor has been gradually overshadowed by capital accumulation as the main growth
+driver, while productivity has been lagging.2 In the past forty years, favorable demographics
+facilitated an increase in labor utilization, and improvements in education helped the accumulation
+of human capital, which in turn pushed up labor productivity. However, in more recent years, it
+became increasingly difficult to absorb a young and growing population in the workforce, a number
+of surveys3 has shown that the education system struggled to keep up with the skills demanded by
+employers, and labor contribution to growth has declined. Conversely, capital accumulation, partly
+driven by FDI, accelerated since the mid-90s, becoming the main driver of GDP growth. Contrary to
+other Emerging Markets and Developing Economies (EMDEs), total factor productivity (TFP) has
+been slowing in the 2000s, and has plunged since the onset of the global financial crisis. Its drop is
+at the core of the slump in growth in 2008–10 (Figure 1).
+Figure 1. Tunisia: Decomposition of GDP, GDP per Capita, and Labor Productivity Growth, 1970–2010
+Real GDP Growth Real GDP per capita Growth Labor Productivity Growth
+(annual average) (annual average) (annual average)
+8 6 5.0
+7
+6 5 4.0
+5 4 3.0
+4 3
+2.0
+3 2
+2 1.0
+1
+1
+0 0 0.0
+-1 -1 -1.0
+-2
+0
+9
+7
+7-0 9
+8
+8-0 9
+9
+9-0 0
+0
+1-
+0
+9
+7
+7-0 9
+8
+8-0 9
+9
+9-0 0
+0
+1-
+0
+9
+7
+7-0 9
+8
+8-0 9
+9
+9-0 0
+0
+1-
+0
+9
+7
+7-0 9
+8
+8-0 9
+9
+9-0 0
+0
+1- -2
+0
+9
+7
+7-0 9
+8
+8-0 9
+9
+9-0 0
+0
+1-
+0
+9
+7
+7-0 9
+8
+8-0 9
+9
+9-0 0
+0
+1-
+0
+9
+7
+7-0 9
+8
+8-0 9
+9
+9-0 0
+0
+1-
+0
+9
+7
+7-0 9
+8
+8-0 9
+9
+9-0 0
+0
+1- -2.0
+0
+9
+7-0
+9
+8-0
+9
+9-0
+0
+1- 0
+9
+7-0
+9
+8-0
+9
+9-0
+0
+1- 0
+9
+7-0
+9
+8-0
+9
+9-0
+0
+1- 0
+9
+7-0
+9
+8-0
+9
+9-0
+0
+1-
+7890 7890 7890 7890
+Tunisia Advanced EM LICs Tunisia Advanced EM LICs
+Tunisia Advanced EM LICs
+Labor utilization TFP Human capital
+Labor TFP Human Capital Capital GDP Growth
+Capital deepening GDP per capita growth TFP Human capital Capital deepening Labor productivity growth
+Source: Dabla-Norris et al, 2013, and IMF staff calculations.
+2 This analysis is based on a simple growth accounting exercise (see IMF, 2014a for details)
+3 See, for example, World Bank Enterprise Survey (2013) available at:
+http://www.enterprisesurveys.org/data/exploreeconomies/2013/tunisia.
+4 INTERNATIONAL MONETARY FUND
+TUNISIA
+4. Productivity has slowed in
+Figure 2. Tunisia: Average Sector Productivity
+agriculture and manufacturing. The
+Growth
+decline in manufacturing is particularly
+1990 (or earliest year) -2000 2000 -2010
+worrisome because of the higher
+Distribution Distribution
+productivity and growth potential of this Other services Other services
+sector.4 Moreover, some critical sectors Transport, storage, … Transport, storage, …
+Wholesale and retail … Wholesale and retail …
+for Tunisia’s economy, such as financial Construction Construction
+Mining Mining
+services and hospitality, have shown no Other industry Other industry
+productivity growth in the past twenty Manufacturing Manufacturing
+Services Services
+years, as state capture and heavy Industry Industry
+Agriculture Agriculture
+regulations stifled competition and,
+-4 -2 0 2 4 6 -2 0 2 4 6
+ultimately, their development.
+Source: Dabla-Norris et al, 2013, and IMF staff calculations
+5. Failure to reallocate resources
+Figure 3. Tunisia: Drivers of Sector Productivity
+to higher-productivity sectors
+Growth
+weakened growth. This is confirmed by
+a decomposition of aggregate 1990 (or earliest year available) -2000 2000 -2010
+2 2
+productivity growth into a within sector
+1.5 1.5
+component and a “structural shift” (or
+1 1
+“structural change”) component, the
+0.5 0.5
+latter being a reallocation of resources
+0 0
+across sectors. Despite a trend of shifting
+-0.5 -0.5
+employment and value added towards
+-1 -1
+the service sectors at the expense of Total Structural Within Total Structural Within
+Change Change Change Change
+Agriculture Mining
+agriculture, the contribution of structural Manufacturing Construction
+Wholesale and retail Trade Transport, storage, and communication
+change to growth has been minimal Other services Structural Change (Total)
+Within Change (Total) Total
+between 2000 and 2010, with resource Source: Dabla-Norris et al, 2013, and IMF staff calculations
+allocation biased towards slower growing
+sectors.
+6. Product space analysis of exports confirms that structural change led to a significant
+increase in Tunisia’s economic complexity,5 although the latter remains low compared to
+higher middle income peers (Box 1). Starting from 2000, textiles and chemical products (once a
+combined 65 percent of the exports basket) have been progressively losing export share (textile
+accounted for only 26 percent of the 2013 export basket), and have been overtaken by
+machinery/electrical equipment (28 percent). However, while Tunisia’s economic complexity
+increased significantly, it remains low compared to higher middle income peers such as Malaysia,
+4 Indeed, value added per worker in agriculture is less than half than in manufacturing, and in services, it is about two
+thirds than in manufacturing.
+5 The country ranking climbed from 71st in 1995 to 46rd over 125 in 2012 in the Economic Complexity Index, available
+at http://atlas.cid.harvard.edu/
+INTERNATIONAL MONETARY FUND 5
+TUNISIA
+and the sophistication of its main export products—measured by the Product Complexity Index
+(PCI)—is low compared to the world average.6
+Box 1: Tunisia: Definitions of Concepts from Product Space Theory
+Tacit knowledge: Product space theory assumes that the product of any good requires a combination of
+individuals’ knowledge: the know-how. This expertise is in individuals’ mind and gets refined over years of
+experience. The theory also assumes that as long as knowledge for producing the good is missing, the good
+cannot be produced.
+Product complexity: The complexity of a product indicates the level of sophistication of that product. The
+sophistication of a product is measured by the number and quality of knowledge required to produce it. The
+quality of knowledge is measured by the number of products that could have been produced using that
+knowledge. The Product Complexity Index (PCI) compares the sophistication of a product with the average
+sophistication of world exports products basket.
+Distance between products (a) and (b): It measures the additional tacit knowledge required on top of
+existing tacit knowledge used to produce (a) in order to produce (b). The lesser knowledge required, the
+shorter the distance will be between (a) and (b).
+Diversity: The Diversity Index counts the number of products exported by a given country. It reflects to
+some extent the existing know how in a given economy.
+Economic complexity: Similar to the product complexity, it measures the level of sophistication of an
+economy based on the sophistication of exports basket. The Economic Complexity Index (ECI) measures the
+level of complexity of a given economy relatively to the average complexity of world economies. This
+comparison is done by looking at how many economies produce the most complex exports products of that
+given economy. The negative/positive ECI value (x) means that the country is x standard deviations
+below/above the world average ECI.
+Figure 4. Tunisia: Export Diversity, Selected Figure 5. Tunisia: Economic Complexity, 1996-
+Countries 2014
+1.5
+Exports Diversity Index (Higher, more Diverse) Economic Complexity Index
+Turkey Morocco Tunisia
+2000 2013
+800 1 Egypt Jordan Malaysia
+700
+600
+0.5
+500
+400
+0
+300
+200
+-0.5
+100
+0
+-1
+-1.5
+Sources: Comtrade, and IMF staff calculations. Sou rce: Atlas of Economic Complexity.
+6 The PCI for main exports products groups are: machinery and electrical (0.63), textile (-1.74), and mineral
+products (-3.35).
+6 INTERNATIONAL MONETARY FUND
+TUNISIA
+7. The observed “productivity gaps” translate into lower standards of living. In all sectors,
+but particularly in services, productivity gaps widened vis-à-vis Tunisia’s main export markets in
+Europe, its major competitors in these markets, and other MENA economies. Anemic productivity
+growth translated into persistent and widening GDP gaps. In fact, after a catch-up phase ending in
+the mid-1990s, Tunisia’s real, PPP-adjusted GDP per capita has been declining relative to the euro
+area and other peer countries.
+Figure 6. Tunisia: Productivity Gaps Relative to Figure 7. Tunisia: Real GDP per capita (PPP),
+the Euro Area, 2010 Relative to the Euro Area
+(PPP terms) (Percent)
+60
+60 Asia
+50 50
+CEE
+40
+40 CIS
+30
+30 LAC
+20
+MENA
+10 20 Non-Oil
+SSA
+0 10
+Tunisia Asia CEE CIS LAC MENA SSA
+Tunisia
+Non-Oil
+Agriculture Industry Services 0
+1970 1975 1980 1985 1990 1995 2000 2005 2010
+Sources: Dabla-Norris et al, 2013, and IMF staff calculations
+B. Binding Constraints to Growth: A Growth Diagnostic Approach
+We find that Tunisia’s binding constraints to growth are the lack of access to finance, public
+institutions ineffectiveness and stringent labor regulations. Macroeconomic risks may also hamper
+growth and market failures lead to lack of competition and poor resource allocation. While these
+constraints are the legacy of decades of economic policies under the old regime, the political transition
+has brought to the fore the pressing need to address them.
+8. Lack of access to finance, the ineffectiveness of public institutions, and stringent labor
+regulations are the most binding constraints to growth in Tunisia. Using the diagnostic
+framework developed by Hausman, Rodrik, and Velasco (2009; see Box 2), which helps policymakers
+with limited resources to prioritize their intervention in addressing numerous growth constraints, we
+find that access to finance and low appropriability are the main barriers to higher private investment
+and entrepreneurship. Interestingly, infrastructure, geography and human capital are not binding
+constraints to business in Tunisia. Finally, lower macroeconomic risks and better allocation of
+resources to higher value industries could help boost growth prospects.
+INTERNATIONAL MONETARY FUND 7
+TUNISIA
+Box 2. The Growth Diagnostic Approach
+The growth diagnostic approach crafted by Hausmann, Rodrik and Velasco—HRV—(2005) is an
+operational decision making tool for economic policymakers for main constraints identification. The
+theory assumes private investment and entrepreneurship are the main drivers of growth over the medium
+and long term. It posits that the level of investment is constrained at any point in time by a small number of
+specific distortions. The removal of those constraints would result into faster growth. Then, the identification
+of these specific obstacles called “binding constraints” is the main goal of this exercise.
+The identification process of the binding constraints uses a decision tree allowing the Policy Analyst
+to eliminate “non-binding constraints” and to narrow down to the binding ones. It assumes that the
+level of private investment is the outcome of two main factors: (i) the availability of finance (supply-
+constrained) and (ii) the returns of economic activity (demand-constrained). The availability of finance could
+be constrained either by bad international finance or bad local finance. The returns on economic activity
+could be driven by either low social returns or low appropriability of those returns.
+Differential Growth Diagnostic Tree
+Low investment and entrepreneurship
+Low returns on economic activity Access to finance
+Social returns low appropriability bad international finance Bad local intermediation
+low Access to
+Bad Human Bad Government Market FDI/internation Low domestic Low
+Geography capital Infrastructure failures failures al market savings competition High risk High cost
+Mi cr o ri s ks ( w e a k usi n es s cli m at e) M a cr o e c o n o mi c ri s ks Di s c o v er y c o or di n ati o n
+b
+The HRV framework is not meant to exclude constraints but rather help to prioritize among them.
+The HRV approach is built on the premise that most developing economies face numerous and
+simultaneous constraints which need to be removed if possible. Therefore, the framework helps the policy
+maker determine which constraint could yield the “highest” payoff if it was removed, assuming limited time
+and resources available for policy implementation. Therefore, highlighting a constraint as binding does not
+imply that the other factors—contributing to low private investment—should not be tackled.
+8 INTERNATIONAL MONETARY FUND
+TUNISIA
+Lack of access to finance constrains the growth of domestic firms
+9. Access to finance for domestic firms
+Figure 8. Tunisia: Main Impediment to Business
+is limited by credit rationing from domestic
+banks. Investors have consistently cited Year of the report 2006/072008/092009/102010/112011/122013/142014/15
+Access to financing 1 1 2 1 2 3 2
+limited access to finance as the major
+Tax rate 2 8 8 8 12 13 11
+constraint to business over the past decade. Tax regulations 3 6 9 9 10 7 9
+Inefficient government bureaucracy 4 2 1 3 1 2 1
+Yet, lending rates have not been high Restrictive labor regulations 5 3 3 2 5 6 4
+Poor work ethic in national labor force 6 4 5 6 8 8 7
+compared to MENA countries.7 The persistent
+Inadequately educated workforce 7 10 6 5 9 14 10
+gap between the actual lending rates and the Foreign currency regulations 8 9 4 4 11 11 12
+Inflation 9 5 10 10 13 9 13
+existing caps on lending rates (Figure 9), as
+Inadequate supply of infrastructure 10 7 7 7 6 4 5
+well as the positive correlation between private Corruption 11 11 11 11 7 10 6
+Policy instability 12 13 12 12 4 1 3
+investment and interest rates (Figure 10) point Government instability/coups 13 14 13 13 3 5 8
+to some credit rationing by banks, whereby Insufficient capacity to innovate 12 14
+Crime and theft 14 15 14 14 14 15 15
+banks deliberately limit credit supply to a Poor public health 12 15 15 15 16 16
+limited pool of selected clients; another less
+Source: Global Competitiveness Report (Schwab and Sala-i-
+likely hypothesis would be low returns on
+Martin, 2014).
+private investments.
+Figure 9. Tunisia: Official Caps and Actual Figure 10. Tunisia: Correlation Between
+Lending Rates Investment and Interest Rates
+MT effective rate MT CBT cap LT effective rate LT CBT cap
+11
+10
+9
+8
+7
+6
+5
+Source: Central Bank of Tunisia.
+7 World Development Indicators, available at http://data.worldbank.org/data-catalog/world-development-indicators .
+INTERNATIONAL MONETARY FUND 9
+TUNISIA
+10. Perceived high risks—due to the lack of an appropriate and effective legal
+framework—have contributed to credit rationing. The perception of high risks—corroborated by
+high and rising non-performing loans stemming partly from lending to “connected parties” under
+the pre-revolution regime and the lack of information on new borrowers—and difficult collateral8
+recovery—because of an inadequate bankruptcy law not allowing banks to quickly recoup collateral
+from delinquent loans and a weak judicial system—worsened banks’ reluctance to lend. High
+concentration risks highlight that banks appear to lend to only a few trusted customers.9
+11. Some firms have bypassed the “access to finance” constraint through self-financing.
+Declining FDI inflows and shallow financial markets have left self-financing as the main financing
+option, despite its ineffectiveness to sustain firms’ development in the longer term.10 Not
+surprisingly, offshore or publicly-owned firms—which are less financially constrained because of
+public guarantees or foreign financing—have been the most successful in Tunisia.11
+Public institutions have been ineffective to protect investors.
+12. Tunisia lacks effective institutions to ensure transparency and accountability. Tunisia
+performs poorly, below comparable
+Figure 11. Tunisia: Institutional Ratings
+peers, on corruption, property
+protection, and judicial Tunisia Peers Average
+independence (Figure 11).
+Property Rights
+Regulatory barriers and anti- 5
+4
+competitive practices—through minor p it r y o s t h e a c r t e io h n olders 3 Intellectual property
+excessive requirements for 2
+1
+approval, prohibition of investment
+0
+in certain sectors, and tolerance for legal dispute Corruption
+framework efficiency
+abuse of market position—limit
+growth. Staff finds that the
+Regulations Judicial independence
+unconditional correlations between
+Golbal Competitiveness Indicators 2014-15 ( the lower score, the worse)
+capital formation and Tunisia’s
+weak performance in judicial Source: Global Competitiveness Report (Schwab and Sala-i-Martin, 2014).
+independence and corruption are high and negative.
+8 The use of collateral, while comparable to other similar countries, has been ineffective because of inadequate
+bankruptcy laws, and slow out-of-court-settlements. Even when collateral is eventually recovered after a default on a
+loan, it takes ten years on average to do so.
+9 According to the latest FSAP report (IMF, 2012) seven banks would have become insolvent over two years if the
+largest borrower of each bank were to default.
+10 Tunisian Institute of Quantitative Studies and Competitiveness Report, 2012.
+11 World Bank, 2014, The Unfinished Revolution: Bringing Opportunity, Good Jobs and Greater Wealth to all
+Tunisians.
+10 INTERNATIONAL MONETARY FUND
+TUNISIA
+Stringent labor regulations hamper labor productivity.
+13. Tunisia’s labor market regulations are among the most rigid in the MENA region. The
+2014–15 Global Competitiveness Survey12 ranks Tunisia poorly on labor market efficiency, where it
+stands 129th out of 144 countries, driven by low women participation (134th), rigid wage
+determination (119th), lack of labor-employer cooperation (118th), and rigid firing and hiring
+practices (97th).
+14. Stringent labor regulations lead to informality and low-skill jobs. For instance,
+termination of open-ended contracts requires government approval. Also, wages—set periodically
+through labor negotiations—are neither differentiated by size, regions nor productivity. Hence, firms
+unable to meet those regulations slip into informality (see World Bank 2014) or keep the labor size
+under certain limit—Tunisia has the lowest number of large firms compared to most of Its North
+Africa peers (i.e. Morocco, Egypt).
+Macroeconomic risks and market failures are dragging growth.
+15. Macroeconomic risks have increased after the revolution. Economic growth has
+remained positive, but slowed to 2 percent, not high enough to make a dent in unemployment.
+External and fiscal imbalances are high, with deficits and debt rising since 2010. Security challenges
+and social tensions cloud the near-term outlook. As a result, and despite the positive impact of the
+successful political transition, investor confidence has been dented and economic agents seem to be
+far more cautious than in the past with their investment and consumption decisions.
+Infrastructure and human capital are not Figure 12. Tunisia: Correlation Between
+binding constraints to growth. Infrastructure and GDP per Capita
+Infrastructure index and GDP per capita (log)
+16. Social returns on investment are All other countries Tunisia Expon. (All other countries)
+4.5
+adequate. Tunisia’s geography is an asset
+for its growth, reflecting its direct access to 4
+the sea and its proximity to the European 3.5
+market. In spite of regional disparities,
+3
+Tunisia’s existing infrastructure appears to
+2.5
+be adequate relative to its income level
+2
+(Figure 12). Work force availability was also
+found to be appropriate, with Tunisian firms 1.5
+ranking work force education as only the 1
+2 2.5 3 3.5 4 4.5 5 5.5
+10th most problematic issue for doing
+business in 2014. Yet, improving the higher Source: World Bank Data, LPI, 2014.
+education curricula could help reduce the
+existing skill mismatches and unemployment (currently high at 15.2 percent).
+12 Schwab and Sala-i-Martin, 2014.
+INTERNATIONAL MONETARY FUND 11
+TUNISIA
+C. Unlocking Tunisia’s Growth Potential: Some Estimates and the Impact of
+Key Reforms
+Removing the key long-standing constraints to private investment and entrepreneurship highlighted in
+the previous section would allow Tunisia to significantly increase its potential growth. Moving forward
+with reforms to introduce best practices in a number of additional areas would further help.
+17. Potential growth in the absence of reforms would remain below the pre-revolution
+level. Using the growth accounting exercise
+Figure 13. Tunisia: Output Gap, 1983–2014
+of Section I, a scenario of no reforms
+(keeping with current policies) would lead to
+a gradual pick-up in growth, which would
+only average 3.1 percent during 2015-20,
+well below its potential. This result was
+arrived at after assuming that the
+contribution of production factors (capital,
+labor) and total factor productivity converge
+back to their pre-revolution trends. Despite
+the slow economic transition not keeping up
+with the pace of the successful political
+transition, the evolution of the output gap
+does not indicate that the 2011 one-year
+Source: IMF staff calculations.
+growth collapse marked a change in the
+longer-term growth trend. Other empirical tests looking at potential structural breaks in the growth
+series confirm this finding.13
+18. The existing gap in factors of production suggests significant room for improvements.
+The employment to population ratio and the human capital index are lower in Tunisia than in peer
+countries (and only 80 percent of the euro area average—see Figure 14). Despite an adequate
+capital to output ratio at the eve of the revolution, a gap with the euro area and other EMDEs has
+likely re-opened in recent years because of low investment.14 Finally, productivity in Tunisia is only a
+fraction of the euro area and below emerging market peers.
+13 We test for structural breaks in the growth series using the Olken-Jones methodology under a variety of trimming
+parameters and maximum number of breaks in the 1983–2014 horizon. The algorithm does not find evidence of a
+break around 2011 at any significance level; however, it does find a negative break during the financial crisis,
+reversed by a positive break in 2012. Other structural break tests confirm these findings.
+14 Total investment dropped from 25 percent of GDP in 2000 down to 19.3 percent of GDP in 2014 while private
+investment fell from 21.1 percent of GDP to 16.9 percent of GDP over the same period (IMF staff calculations).
+12 INTERNATIONAL MONETARY FUND
+TUNISIA
+Figure 14. Factor Inputs in Tunisia (Red Dot) and Other EMDEs, 2010
+(Percent, relative to euro area)
+Capital to Output ratio Employment to Index of Human Capital TFP Level
+population ratio per Person (current PPPs)
+100 120 120 90
+80
+95 100 100
+70
+90 80 80 60
+50
+85 60 60
+40
+80 40 40 30
+20
+75 20 20
+10
+70 0 0 0
+a isA E E C S IC C A L A N E M n o liO N - liO A N E M A S S a isA EE C SIC C A L A N EMn o liO N - liO A N EM A SS a isA E E C S IC C A L A N E M n o liO N - liO A N E M A S S a isA EE C SIC C A L A N EMn o liO N - liO A N EM A SS
+Sources: Dabla-Norris et al, 2013, and IMF staff calculations
+Policies to unlock potential growth
+19. Based on the findings of the growth diagnostics exercise, filling the existing gap in
+factors of production will require: (i) appropriate financial and banking policies to increase access
+to finance and boost physical capital accumulation; (ii) a sound business environment to attract
+investors and boost long-term productivity; and (iii) a reduction in macroeconomic risks. More
+specifically, building also on the experience of other countries,15 reforms should focus on:
+ Improving access to finance and promoting financial market development. Policies
+facilitating access to financial services and enhancing legal rights are crucial. Strengthening
+credit information systems, including by expanding the coverage of credit registries, would
+enable lenders to better assess the creditworthiness of borrowers. Aligning insolvency and
+judiciary regimes to best international practices would also be instrumental in improving credit
+access and costs.
+ Promoting a competitive business environment and reducing market distortions. This
+requires a supportive rather than a dominant public sector, especially as state capture was a
+common feature of the pre-revolution economic model. Recalibrating the public sector role
+requires: (i) a tax reform promoting greater efficiency, equity, and simplification, and lowering
+bureaucratic red tape to reduce the cost of doing business; (ii) promoting the rule of law, good
+governance, and strengthening the judiciary to discourage corruption and cronyism; and
+(iii) increasing the efficiency of, and reduce protections to, state-owned enterprises, including
+public banks.
+15 See Mitra and others (2015).
+INTERNATIONAL MONETARY FUND 13
+TUNISIA
+ Reducing macroeconomic risks. Prudent policies need to stay in place in order to continue
+reducing macroeconomic vulnerabilities and induce a return in investors’ confidence amid a
+difficult external environment and rising security and social tensions.
+20. Tunisia can also enhance its growth potential by adopting best international practices
+to improve its supply-side drivers. Applying the results of a recent cross-country study16 (Mitra
+and others, 2015) to Tunisia suggests that action can be taken on:
+ Policies promoting financial market development, as they would be the most important
+contributors to potential physical capital growth in Tunisia through improved access to funding
+for investment.
+ Building a competitive business environment. FDI promoting technology transfer,
+educational quality and diaspora support are important drivers of long-term productivity.
+ Improving labor market institutions and flexibility. Better hiring and firing practices could
+also have a strong influence on medium-term unemployment17 (Figure 15). Over the longer-
+term, increased female labor force participation can also contribute to employment growth.
+ Promoting greater trade integration raises growth. This can be achieved by lowering high
+tariffs and nontariff barriers, simplifying customs rules and procedures, and upgrading logistical
+infrastructure. In this regard, a transition toward higher value-added and sophisticated exports
+will be essential to reap the benefits from increased integration and connectivity.18
+ Raising public infrastructure investment. For Tunisian business to thrive in the face of fierce
+international competition, public investment needs to catch up after the drop related to the
+political transition. Improving the quality and quantity of public capital expenditure, as well as
+elevating their jobs and growth impact, requires (i) more financial resources and (ii) more
+efficient public investment management. First, eliminating untargeted subsidies and controlling
+the public sector wage bill would create the fiscal space for more public investment. Mobilizing
+additional public revenues and promoting public private partnerships are additional options.
+Second, continuous efforts at improving the efficiency of public investments can be achieved
+through project prioritization and increased transparency in the investment cycle and budget
+process.19
+16 Specifically, three sets of cross-country regressions are performed—where the dependant variable in each of the
+three regressions is potential or smoothed growth in capital, labor and total factor productivity using a range of
+macroeconomic, structural and socio-political explanatory variables from several sources such as the Global
+Competitiveness Report (Schwab and Sala-i-Martin, 2014) and the IMF World Economic Outlook. For details, see
+Mitra and others, (2015, forthcoming).
+17 Recent studies (IMF 2014a, b) elaborate on such policies for Tunisia and other Arab Countries in Transition.
+18 See also Mitra and others (2015, forthcoming).
+19 Mitra and others (2015, forthcoming) and Albino-War and others (2014) provide more details.
+14 INTERNATIONAL MONETARY FUND
+TUNISIA
+Figure 15. Selected Countries: Education and Labor Markets Indicators, 2014.
+Hiring and Firing Practices
+Educational Quantity and Quality
+(Average Percentile Rank)
+(Average Percentile Rank) 70%
+80% 60% EMDC average
+70% Education Quantity 50%
+60% Education Quality EMDC averages 40%
+50% 30%
+40% 20%
+30%
+10%
+20%
+0%
+1
+0
+0
+%
+%
+Tunisia Morocco Egypt Jordan AC
+Li
+T
+b
+(
+y
+e
+a
+x
+)
+cl.
+ME
+O
+N
+th
+A
+e
+P
+r
+O I
+aisinuT occoroM tpyg
+E
+nadroJ )ayb
+iL .lcxe(
+TCA
+IO
+PA
+N EM
+rehtO
+Sou
+S
+rc
+o
+e
+u
+s
+r
+:
+c
+G
+es
+l
+:
+o
+G
+ba
+lo
+l
+b
+C
+a
+o
+l C
+m
+o
+p
+m
+e
+p
+ti
+e
+t
+t
+iv
+it
+e
+iv
+n
+e
+e
+n
+s
+e
+s
+s s
+R
+R
+e
+e
+p
+p
+o
+o
+r
+r
+t
+t
+;
+; a
+a
+n
+n
+d
+d
+a
+a
+u
+u
+th
+th
+o
+o
+r c
+rs
+a
+’
+l c
+c
+u
+a
+la
+lc
+ti
+u
+o
+l
+n
+a
+s
+t
+.
+ions Sour
+S
+ce
+o
+s
+u
+:
+r
+G
+c
+l
+e
+o
+s
+b
+:
+al
+G
+C
+lo
+om
+ba
+p
+l
+e
+C
+ti
+o
+ti
+m
+ve
+p
+n
+e
+e
+t
+s
+i
+s
+t i
+R
+ve
+e
+n
+p
+e
+o
+s
+r
+s
+t;
+R
+an
+e
+d
+p o
+a
+r
+u
+t
+t
+;
+h
+a
+o
+n
+r
+d
+s’
+a
+c
+u
+a
+t
+lc
+h
+u
+o
+la
+r
+tions
+21. Staff analysis shows that reforms in the banking sector and business environment
+would be enough to
+increase growth above Figure 16. Tunisia: Reforms’ Impact on Growth Potential
+pre-revolution levels. A. Structural variables reach EMDC levels B. Financial Development and
+Figure xx. Additional Growth above Baseline If levels
+Following the Figure xx. Additional Growth above Baseline If Bofu Fisniannceiasls D eEvnelvopirmoenntm aned nButs irneesas cEnhv irEoMnmDenCt levels
+Underlying Structural Variables Reach EMDC Levels 1 Indicies Reach EMDC Levels 1
+methodology proposed by 5 Productivity Capital Labor Growth 1.6 Productivity Capital Labor Growth
+4.5
+Mitra and others (2015, 4
+3.5 1.2
+forthcoming), we find that 3
+2.5
+growth could average 4.3 2 0.8
+1.5
+1
+percent during 2015–20 if 0.5 0.4
+0
+Tunisia were to reach Tunisia Morocco Egypt Jordan Other ACT
+0
+MENAPOI
+EMDCs average levels in Sources: World Economic Outlook; and IMFstaff calculations. Tunisia
+1Potentialgrowth derived if each of the factors underlying potential Sources: World Economic Outlook; and IMF staff calculations.
+productivity (e.g. worker talent, modern production methods), capital 1Potential growth derived if the indicies of only financial market
+financial market (e.g.business environment, financial development), and labor (e.g., development and business environment are increased to average
+EMDC levels.
+labor market efficiency , work environment) are increased to average
+development and global EMDC levels. For simulation details see Mitra et al. (forthcoming).
+competitiveness. If Tunisia
+undertook additional reforms so as to bring its underlying macroeconomic and structural indicators
+at the average level of the EMDEs, average growth during 2015–20 could further increase and reach
+an average of about 5 percent, reflecting gradual but significant improvements from capital
+accumulation and, to a lesser extent, from productivity gains
+INTERNATIONAL MONETARY FUND 15
+TUNISIA
+References
+Albino-War, Maria, and others, 2014, “Making the Most of Public Investment in MENA and CCA Oil-
+Exporting Countries,” Staff Discussion Notes No. 14/10, (Washington: International Monetary
+Fund).
+African Development Bank, 2013, “Toward a New Economic Model for Tunisia: Identifying Tunisia’s
+Binding Constraints to Broad-based Growth,” a joint study by The African Development
+Bank, The Government of Tunisia, and The Government of the United States.
+Blalock, G., and P. Gertler, 2007, “Welfare Gains from Foreign Direct Investment Through Technology
+Transfer to Local Suppliers,” Journal of International Economics, Vol. 74, No. 2, pp. 402–21.
+Dabla-Norris, E, and others, 2013, Anchoring Growth: The Importance of Productivity-Enhancing
+Reforms in Emerging Market and Developing Economies, Staff Discussion Notes No. 13/08
+(Washington: International Monetary Fund).
+International Monetary Fund, 2012, “Tunisia: Financial System Stability Assessment”, IMF country
+report No.12/141. (Washington, DC)
+International Monetary Fund, 2014a, “Toward New Horizons: Arab Economic Transformation Amid
+Political Transitions” (Washington, DC).
+International Monetary Fund, October 2014b, Middle East and Central Asia Regional Economic
+Outlook (Washington, DC).
+Mitra, P. and others, 2015, “Estimating Potential Growth in the Middle East and Central Asia,” IMF
+Working Paper WP/15/62 (Washington: International Monetary Fund).
+Mitra, P. and others, 2015 (forthcoming), “Avoiding the New Mediocre: Policies to Strengthen
+Potential Growth in the Middle East and Central Asia,” Staff Discussion Note (Washington:
+International Monetary Fund).
+Montenegro, Claudio E., and Harry Anthony Patrinos, 2013, “Returns to Schooling Around the
+World,” background paper for the World Development Report (Washington: World Bank).
+Organization for Economic Cooperation and Development, 2015, “Tunisia: a Reform Agenda to
+Support Competitiveness and Inclusive Growth” (Paris).
+Organization for Economic Cooperation and Development, 2002, “Foreign Direct Investment for
+Development: Maximizing Benefits, Minimizing Costs” (Paris).
+Schwab, Klaus; Sala-i-Martin, Xavier; World Economic Forum, "The Global Competitiveness Report
+2014-2015", World Economic Forum, 09/2014
+Todo, Y., W. Zhang, and L. Zhou, 2009, “Knowledge Spillovers from FDI in China: The Role of
+Educated Labor in Multinational Enterprises,” Journal of Asian Economics, Vol. 20 (6):
+pp. 626–39.
+16 INTERNATIONAL MONETARY FUND
+TUNISIA
+Tunisian Institute of Quantitative Studies and Competitiveness Report, 2012: “Business climate and
+competitiveness, competitiveness survey 2011” (Tunis)
+World Bank, 2014, “The Unfinished Revolution: Bringing Opportunity, Good Jobs and Greater Wealth
+to all Tunisians” (Washington).
+World Bank, 2011, “Financial Access and Stability: A Road Map for the Middle East and North Africa,”
+(Washington).
+INTERNATIONAL MONETARY FUND 17

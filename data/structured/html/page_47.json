@@ -1,0 +1,34 @@
+[
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2021,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Gross Domestic Product (GDP), third quarter 2021",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2021,
+    "Value": 72.0,
+    "Unit": "%",
+    "RawText": "Gross Domestic Product (GDP), third quarter 2021782.72 KB",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2021,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Other Editions",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2021,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Related publications",
+    "Confidence": 80.0
+  }
+]

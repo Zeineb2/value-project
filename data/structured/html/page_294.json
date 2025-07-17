@@ -1,0 +1,42 @@
+[
+  {
+    "Indicator": "National Income",
+    "Year": 2018,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Subject:Anti-money laundering and combating the financing of terrorism (AML/CFT),Banking,Credit,Crime,External debt,Inflation,Money,National accounts,Prices,Public debt",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2018,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Keywords:Anti-money laundering and combating the financing of terrorism (AML/CFT),Authorities' resolve,Authority,CR,Credit,Dinar depreciation,EFF arrangement,Europe,Global,Inflation,ISCR,Middle East,Tunisian authorities,Unity government",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Inflation (Consumer Price Index)",
+    "Year": 2018,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Inflation,",
+    "Confidence": 94.73684210526316
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2018,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Unity government",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2025,
+    "Value": null,
+    "Unit": null,
+    "RawText": "© 2025 International Monetary Fund. All rights reserved.",
+    "Confidence": 100
+  }
+]

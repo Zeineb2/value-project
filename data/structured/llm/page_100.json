@@ -1,0 +1,30 @@
+[
+  {
+    "Indicator": "GDP (current US$)",
+    "Year": 2024,
+    "Value": 111326.37,
+    "Unit": "billion",
+    "RawText": "Most recent value ( 2024 billion ) World 111,326.37"
+  },
+  {
+    "Indicator": "GDP per capita (current US$)",
+    "Year": 2024,
+    "Value": 13673.0,
+    "Unit": "",
+    "RawText": "Most recent value ( 2024 ) World 13,673.0"
+  },
+  {
+    "Indicator": "GDP growth (annual %)",
+    "Year": 2024,
+    "Value": 2.9,
+    "Unit": "",
+    "RawText": "Most recent value ( 2024 ) World 2.9"
+  },
+  {
+    "Indicator": "Inflation, consumer prices (annual %)",
+    "Year": 2024,
+    "Value": 3.0,
+    "Unit": "",
+    "RawText": "Most recent value ( 2024 ) World 3.0"
+  }
+]

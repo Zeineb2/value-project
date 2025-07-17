@@ -1,0 +1,98 @@
+[
+  {
+    "Indicator": "National Income",
+    "Year": 2023,
+    "Value": 132.0,
+    "Unit": null,
+    "RawText": "The maternal mortality ratio in Tunisia has improved from 132 in 2000 to 36 in 2023. Maternal mortality in Tunisia is lower than its regional average. Maternal mortality ratio is the number of women who die from pregnancy-related causes while pregnant or within 42 days of pregnancy termination per 100,000 live births.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2023,
+    "Value": 100.0,
+    "Unit": null,
+    "RawText": "Maternal mortality ratio (deaths per 100,000 live births)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2025,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Source: WHO, UNICEF, UNFPA, World Bank Group, and UNDESA/Population Division. Trends in maternal mortality estimates 2000 to 2023. Geneva, World Health Organization, 2025",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2025,
+    "Value": 7.0,
+    "Unit": null,
+    "RawText": "Source: International Labour Organization. “ILO Modelled Estimates and Projections database (ILOEST)” ILOSTAT. Accessed January 07, 2025. https://ilostat.ilo.org/data/.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2023,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Source: World Bank, World Development Indicators database. Estimates are based on data obtained from International Labour Organization, ILOSTAT at https://ilostat.ilo.org/data/.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2024,
+    "Value": 4.0,
+    "Unit": null,
+    "RawText": "Source: National statistical offices or national database and publications compiled by United Nations Statistics Division.  The data were downloaded on April 4, 2024, from the Global SDG  API: https://unstats.un.org/sdgs/UNSDGAPIV5/swagger/index.html",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2025,
+    "Value": 7.0,
+    "Unit": null,
+    "RawText": "Source: International Labour Organization. “Labour Market-related SDG Indicators database (ILOSDG)” ILOSTAT. Accessed January 07, 2025. https://ilostat.ilo.org/data/.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2025,
+    "Value": 12.0,
+    "Unit": null,
+    "RawText": "The female rate in Tunisia is lower than both Middle East & North Africa and the lower middle income group. Internet usage denotes the percentage of respondents who report using a mobile phone or the internet to pay bills in the past 12 months.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2025,
+    "Value": 15.0,
+    "Unit": null,
+    "RawText": "Used a mobile phone or the internet to pay bills in the past year, by sex (% age 15+)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2025,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Learn more(opens in a new tab)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2025,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Learn about which indicators and economies have the least data coverage and the World Bank’s efforts to fill data gaps in gender data measurement and collection.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2025,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Access guidelines to collecting sex-disaggregated data, lists of gender data portals and national statistical offices with gender sites, gender-related datasets, and visualizations among other resources.",
+    "Confidence": 80.0
+  }
+]

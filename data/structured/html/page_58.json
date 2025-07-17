@@ -1,0 +1,26 @@
+[
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": 19.0,
+    "Unit": null,
+    "RawText": "WHAT WE DOThe World Bank Group works in every major area of development.  We provide a wide array of financial products and technical assistance, and we help countries share and apply innovative knowledge and solutions to the challenges they face.Development ProjectsProjectsBy CountryBy SectorBy ThemeCountry EngagementEnvironmental and Social Policies for ProjectsProcurement for Projects and ProgramsResultsPrioritiesHuman Capital ProjectPeople, Peace, ProsperityCOVID-19 HubWorld Bank Support for Country Access to COVID-19 VaccinesKnowledgeResearch & PublicationsDataLearningDevelopment TopicsOpen Knowledge RepositoryProducts & ServicesFinancing Products & Advisory ServicesTreasury",
+    "Confidence": 100.0
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2021,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Research and Publications",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2021,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Projects and Operations",
+    "Confidence": 80.0
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "Indicator": "National Income",
+    "Year": 2015,
+    "Value": 400.0,
+    "Unit": "%",
+    "RawText": "The Executive Board of the International Monetary Fund (IMF) today approved a 24-month Stand-By Arrangement for an amount equivalent to SDR 1.146 billion ( US$1.74 billion) with Tunisia to support the country’s economic reform program during 2013-2015 aimed at strengthening fiscal and external buffers, and fostering higher inclusive growth. As a result of the Board’s decision, an amount equivalent to SDR 98.8 million (about US$150.2 million) is available for immediate disbursement, and the remaining amount will be phased in over the duration of the program, subject to eight program reviews. The Stand-By Arrangement entails regular access to IMF resources, amounting to 400 percent of Tunisia’s quota.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "“Tunisia has embarked on a moderate economic recovery while facing a challenging international economic environment and pursuing a political transition. A fragile banking sector, pressing social demands, widespread regional disparities, and high unemployment are key challenges, together with widening external and fiscal deficits.",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "“The Tunisian authorities have developed a comprehensive economic program to address these challenges. The program aims to strengthen fiscal and external buffers, while laying the building blocks for stronger growth and protecting the most vulnerable.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "“The authorities are taking decisive action to address banking system fragilities. Priorities in this area are the audit of public banks, strengthening banking supervision, and aligning prudential norms with international standards. Efforts will continue to improve data quality and develop a bank resolution mechanism.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "“The authorities are taking decisive action to address banking system fragilities. Priorities in this area are the audit of public banks, strengthening banking supervision, and aligning prudential norms with international standards. Efforts will continue to improve data quality and develop a bank resolution mechanism.",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2015,
+    "Value": 2.0,
+    "Unit": "%",
+    "RawText": "Tunisia faced economic difficulties and a series of external shocks following the January 2011 revolution. Due to a challenging international economic environment, as well as regional and domestic tensions, real GDP contracted by 2 percent in 2011, foreign direct investment (FDI) and tourism declined by more than 30 percent year-on-year, and unemployment rose to record levels. However, after the sharp economic decline, the Tunisian",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2015,
+    "Value": 2.0,
+    "Unit": "%",
+    "RawText": "Tunisia faced economic difficulties and a series of external shocks following the January 2011 revolution. Due to a challenging international economic environment, as well as regional and domestic tensions, real GDP contracted by 2 percent in 2011, foreign direct investment (FDI) and tourism declined by more than 30 percent year-on-year, and unemployment rose to record levels. However, after the sharp economic decline, the Tunisian",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "The authorities initiated a medium-term economic program with the overriding objective of stabilizing the economy while laying foundations to support growth and protect the vulnerable. The program combines a package of strong policy measures and structural reforms, coupled with external financing support. Together these are expected to reduce the vulnerabilities arising from the difficult international economic environment and the ongoing political transition, and to provide the foundation for a return of investor confidence.",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Strengthen fiscal and external buffers. Key measures include: (i) an appropriate fiscal policy that creates space for one-off costs (such as banking recapitalization) and investment spending while avoiding crowding out private-sector credit; (ii) a prudent monetary policy aimed at containing inflation; and (iii) greater exchange rate flexibility to preserve reserves in the face of important exogenous shocks.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Per capita GDP: US$4232 (2012)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Production and income",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "GDP deflator",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Gross national savings (percent of GDP)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Gross national savings (percent of GDP)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Gross investment (percent of GDP)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Inflation (Consumer Price Index)",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Consumer price index (CPI), average",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Inflation (Consumer Price Index)",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Consumer price index (CPI), end of period",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Central government finances (percent of GDP)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Central government finances (percent of GDP)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Total government debt (foreign and domestic)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "External sector",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Current account balance (percent of GDP, excl. grants)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "FDI (percent of GDP)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "External debt (percent of GDP)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "External debt (percent of GDP)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "GDP at current prices (TD millions)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2025,
+    "Value": null,
+    "Unit": null,
+    "RawText": "© 2025 International Monetary Fund. All rights reserved.",
+    "Confidence": 100
+  }
+]

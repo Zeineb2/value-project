@@ -1,0 +1,50 @@
+[
+  {
+    "Indicator": "National Income",
+    "Year": 2019,
+    "Value": 11.0,
+    "Unit": null,
+    "RawText": "An International Monetary Fund (IMF) staff team led by Björn Rother visited\nTunis from July 11–17, 2019, to discuss Tunisia’s recent economic\ndevelopments, outlook and reform program. At the end of these discussions,\nMr. Rother made the following statement:",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2019,
+    "Value": 2.0,
+    "Unit": "%",
+    "RawText": "“At the same time, risks to the economic outlook for 2019 have increased\nsince the Fifth Review. Growth will likely be limited to at most 2 percent,\nreflecting notably the disappointing performance of industry in recent\nmonths. Moreover, the recent appreciation of the dinar, the increase in oil\nprices, and slower growth in Tunisia’s main trading partners are likely to\nweigh on the fiscal and external current accounts, despite the more\nfavorable than expected performance of the tourism sector. These trends\nmake it even more critical to stay the course on policy implementation.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2019,
+    "Value": 3.9,
+    "Unit": "%",
+    "RawText": "“Meeting the budget deficit target of 3.9 percent of GDP for 2019 is\ncritical to slow down the accumulation of public debt that reached 77\npercent of GDP at the end of 2018. This will require continued strong\nperformance on tax and tax arrears collection as well as additional\nmeasures to contain current expenditures, including through continued\nmoderation of the wage bill and energy subsidies, in an environment of\nhigher international oil prices. Staff also supports the authorities’\nongoing efforts to strengthen social safety nets especially for low-income\nhouseholds. Monetary policy should remain geared towards reducing inflation\nthat erodes the purchasing power of Tunisians, while exchange rate\nflexibility can support an improvement in the current account and\ninternational reserves.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2019,
+    "Value": 3.9,
+    "Unit": "%",
+    "RawText": "“Meeting the budget deficit target of 3.9 percent of GDP for 2019 is\ncritical to slow down the accumulation of public debt that reached 77\npercent of GDP at the end of 2018. This will require continued strong\nperformance on tax and tax arrears collection as well as additional\nmeasures to contain current expenditures, including through continued\nmoderation of the wage bill and energy subsidies, in an environment of\nhigher international oil prices. Staff also supports the authorities’\nongoing efforts to strengthen social safety nets especially for low-income\nhouseholds. Monetary policy should remain geared towards reducing inflation\nthat erodes the purchasing power of Tunisians, while exchange rate\nflexibility can support an improvement in the current account and\ninternational reserves.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2019,
+    "Value": null,
+    "Unit": null,
+    "RawText": "“The IMF team met with Minister of Finance Ridha Chalghoum, Minister of\nDevelopment, Investment and International Cooperation Zied Laâdhari,\nMinister of Major Reforms Taoufik Rajhi, and Central Bank Governor Marouane\nEl Abassi, as well as their staff. It also held discussions with\nrepresentatives of the labor and employers’ unions, the private sector,\ncivil society, and the diplomatic community. The mission would like to\nthank the authorities and all those with whom it met for their warm welcome\nand constructive discussions.”",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2025,
+    "Value": null,
+    "Unit": null,
+    "RawText": "© 2025 International Monetary Fund. All rights reserved.",
+    "Confidence": 100
+  }
+]

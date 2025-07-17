@@ -1,0 +1,34 @@
+[
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2020,
+    "Value": 7.0,
+    "Unit": "%",
+    "RawText": "The large tourism sector, which represents 7 percent of GDP, and exporters, who supply the European automotive and textile industries, have already felt a strong negative impact. More stress will occur, as the crisis spreads through the domestic economy. Households will have to draw down savings and cut consumption. Unemployment, already at 15 percent, will rise further, incomes will fall, and import prices will increase. Many businesses are likely to face cash flow shortages because of temporary closures and lower revenues from consumption and exports.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2020,
+    "Value": 10.0,
+    "Unit": "%",
+    "RawText": "On April 10, less than three weeks after receiving the request from the Tunisian authorities for emergency financial assistance, the IMF Executive Board approved emergency financing of US$745 million or two percent of Tunisia’s GDP under itsRapid Financing Instrument (RFI)to help the authorities’ cope with the COVID-19 pandemic.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2020,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Being faced with the unanticipated shock of the virus outbreak, the government has taken steps to limit fiscal pressures and reduce financing needs through:",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2025,
+    "Value": null,
+    "Unit": null,
+    "RawText": "© 2025 International Monetary Fund. All rights reserved.",
+    "Confidence": 100
+  }
+]

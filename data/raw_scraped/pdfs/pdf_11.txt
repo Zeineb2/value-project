@@ -1,0 +1,164 @@
+TUNISIA AIDFORTRADE AT A GLANCE 2015
+Aid, Trade and Development Indicators for Tunisia
+A. DEVELOPMENT FINANCE
+EXTERNAL FINANCING INFLOWS AFT DISBURSEMENTS: TOP DONORS (million current USD)
+2006/08 2010/12 2013 Δ:06/08-13
+(million current USD)
+2006/08 value % 2013 value %
+FDI inflows 2561.0 1421.2 1095.6 -57%
+France 56.8 28 EU Institutions 397.0 65
+Remittances 1734.3 2111.2 2290.5 32%
+Japan 50.0 25 Arab Fund (AFESD) 57.2 9
+Other official flows (OOF) 630.0 1232.0 261.1 -59%
+Arab Fund (AFESD) 30.1 15 France 37.8 6
+of which trade-related OOF 212.4 498.5 223.7 5%
+Germany 18.6 9 Spain 27.8 5
+Official Development Assistance (ODA) 622.5 1150.7 1041.5 67%
+Italy 17.9 9 Germany 24.1 4
+of which Aid for Trade 200.1 482.3 607.1 203%
+Source: OECD, DAC-CRS Aid Activities Database
+Sources: UNCTAD, UNCTADstat; WB, World Development Indicators;
+OECD, DAC-CRS Aid Activities Database AFT DISBURSEMENTS BY SECTOR (million current USD)
+TOP 3 AFT PRIORITIES
+Trade policy and regulations 1.10 0.01
+1 Transport infrastructure 2 Competitiveness 3 Trade facilitation Trade facilitation 0.05 0.49
+Transport and storage 91.12 102.52
+SSoouurrccee:: OOEECCDD//WWTTOO PPaarrttnneerr QQuueessttiioonnnnaaiirree
+Communications 2.46 1.43
+SHARE OF AFT IN DEVELOPMENT FINANCE AND FIXED CAPITAL FORMATION
+Energy generation and supply 28.18 208.64
+AFT/Development finance AFT/Fixed capital formation
+Business and other services 4.33 18.13
+15%
+Banking and financial services 13.98 123.91
+10% Agriculture, forestry, fishing 22.77 20.50
+Industry 31.15 130.71
+5% Mineral resources and mining 0.01 0.09
+Tourism 4.98 0.72
+0 Trade-related adjustment 0.00 0.00
+2006/08 2010/12 2013 2006/08 2010/12 2013
+■ Tunisia ■ UMICs 0 50 100 150 200 250
+Source: OECD, DAC-CRS Aid Activities Database 2006/08 2013 SECTORS WITH NO DATA ARE NOT INCLUDED.
+Note: No benchmarks are calculated for 2013. Source: OECD, DAC-CRS Aid Activities Database
+B. TRADE COSTS
+INDICATORS 2006 2013 DAYS Time to export Time to import USD Cost to export Cost to import
+Tariffs (%, 2006-2012) 30 2 000
+Imports: simple avg. MFN applied 26.8 15.5 25
+1 500
+Imports: weighted avg. MFN applied 20 13.9 20
+Exports: weighted avg. faced 1.7 0.7 15 1 000
+Exports: duty free (value in %) 92.5 93.6
+10
+Internet connectivity (% of population) 500
+5
+Mobile broadband subscriptions ... 30.9
+0 0
+Fixed broadband subscriptions 0.4 4.9 2006 2014 2006 2014 2006 2014 2006 2014
+Individuals using the internet 13.0 43.8 Tunisia UMICs
+Sources: WTO, World Tariff Profiles; ITU, World Telecommunication/ICT Indicators Source: WB, Doing Business
+LOGISTICS PERFORMANCE INDICES (LPI) (1-5) TRADE FACILITATION INDICATORS, 2015 (0-2) TRADE COSTS (ad-valorem, %)
+Overall LPI 2014 Information availability Tunisia 300
+4 5 2007 Governance and 1 2 . . 5 0 UMICs
+Timeliness 3 Customs UMICs impartiality 1.0 Advance rulings
+2
+1 0.5 275
+Tracking Infrastructure
+and tracing Procedures Appeal procedures
+250
+Logistics competence International shipments
+Automation
+Source: WB Logistics Performance Index (LPI) Source: OECD Trade Facilitation Indicators
+COMPETITIVENESS INDICATORS (1-7) 225
+Access to loans Electricity supply Roads Port infrastructure Air transport infrastructure
+7
+6
+5 200
+4 2006 2007 2008 2009 2010 2011
+3 Total Intra-regional
+2 Extra-regional
+1
+2006 2014 2014 2006 2014 2014 2006 2014 2014 2006 2014 2014 2006 2014 2014 Source: ESCAP-WB Trade Cost Database
+Note: Number of partners used in the calculation
+Tunisia UMICs Tunisia UMICs Tunisia UMICs Tunisia UMICs Tunisia UMICs
+of average trade costs: total (47), intra-regional
+Source: WEF Global Competitiveness Index (14), extra-regional (33)
+AID FOR TRADE AT A GLANCE 2015: REDUCING TRADE COSTS FOR INCLUSIVE, SUSTAINABLE GROWTH - © OECD, WTO 2015
+AIDFORTRADE AT A GLANCE 2015 TUNISIA
+C. TRADE PERFORMANCE
+INDICATOR 2006 2013 INDICATOR 2006 2013
+Trade to GDP ratio (%) 94 102
+Product diversification (based on HS02, 4-dig.)
+Commercial services as % of total exports 26 22
+Number of exported products (max. 1,246) 798 836
+Commercial services as % of total imports 14 12
+Number of imported products (max. 1,246) 1072 1076
+Non-fuel intermediates (% of merchandise exports) 34 40
+HH export product concentration (0 to 1) 0.029 0.031
+Non-fuel intermediates (% of merchandise imports 58 56
+HH import product concentration (0 to 1) 0.014 0.016
+Sources: WTO Secretariat; UN Comtrade
+Market diversification
+TRADE FLOWS (billion current US$) 2006 2013 Increase Decrease
+Number of export markets (max. 233) 140 147
+Exports Goods 11.689 17.054 +46% p
+Number of import markets (max. 233) 142 140
+Commercial services 4.162 4.768 +15% p
+HH export market concentration (0 to 1) 0.173 0.128
+Imports Goods 14.202 22.988 +62% p
+HH import market concentration (0 to 1) 0.102 0.072
+Commercial services 2.338 3.103 +33% p
+Sources: WTO Secretariat; UN Comtrade
+Sources: WTO Secretariat
+STRUCTURE OF SERVICES TRADE STRUCTURE OF MERCHANDISE TRADE
+Exports 2006 15% 55% 30% Other commercial Exports 2006 13% 14% 73% Agriculture
+services
+2013 27% 46% 27% Travel 2013 10% 17% 73% Fuels and mining
+Manufacturing
+Imports2006 30% 18% 53% Transport Imports 2006 11% 28% 71%
+2013 28% 20% 53% 2013 12% 21% 66%
+Source: WTO Secretariat Source: WTO Secretariat
+Note: Only classified products are included in the calculation.
+TOP 5 MARKETS FOR MERCHANDISE EXPORTS (%) TOP 5 MARKETS FOR MERCHANDISE IMPORTS (%)
+2006 % 2013 % 2006 % 2013 %
+France 32 France 26 France 23 France 18
+Italy 22 Italy 18 Italy 19 Italy 15
+Germany 8 Germany 9 Germany 8 Germany 7
+Spain 6 Libya 5 Libya 5 China 6
+Libya 5 Spain 5 Spain 5 Algeria 5
+TOP 5 MERCHANDISE EXPORTS (%) TOP 5 MERCHANDISE IMPORTS (%)
+2006 % 2013 % 2006 % 2013 %
+Other textile apparel, n.e.s. 13 Petroleum oils, crude 10 Petroleum products 8 Petroleum products 8
+Petroleum oils, crude 10 Electric distribution equipment, n.e.s. 10 Cotton fabrics, woven 5 Petroleum gases, n.e.s. 4
+Mens, boys clothing, x-knit 8 Other textile apparel, n.e.s. 9 Electric switch relay circuit 5 Petroleum oils, crude 4
+Fixed veg. fat, oils, soft 7 Petroleum products 5 Petroleum oils, crude 4 Electric switch relay circuit 4
+Electric distribution equipment, n.e.s. 5 Mens, boys clothing, x-knit 4 Passenger motor vehicles, excl. buses 3 Passenger motor vehicles, excl. buses 3
+Source: UN Comtrade
+D. DEVELOPMENT INDICATORS
+INDICATOR 2006 2012 POVERTY INDICATORS INEQUALITY INDICATORS
+Unemployment (% of total labour force) 12.5 13.3 Population living below: Income held:
+$1.25 a day (PPP) (%) $2.00 a day (PPP) (%) by lowest 20% by lowest 40%
+Female labour force (% of total labour force) 26.7 26.9
+8 30
+Net ODA received (% of GNI) 1.3 2.4 7 25
+6
+Import duties collected (% of tax revenue, 2008-2012) 8.1 8.7 5 20
+Total debt service (% of total exports) 15.6 11.8 4 15
+Human Development Index (0 to 1, 2005-2013) 0.69 0.72 2 3 10
+Sources: WB, World Development Indicators; WTO Secretariat; UNDP, International Human 1 5
+0 0
+Development Indicators
+2005 2010 2005 2010 2005 2010 2005 2010
+ECONOMIC STRUCTURE
+Source: WB, World Development Indicators
+GDP PER CAPITA (constant 2011 international $)
+60.6% 10.2% 61.4% 8.6%
+GDP per capita, PPP (constant 2011 international $)
+2006 2013
+2006
+29.3% 30.0%
+2013
+Agriculture, value added Industry, value added Services, etc., value added 0 3 000 6 000 9 000 12 000 15 000
+(% of GDP) (% of GDP) (% of GDP) Tunisia UMICs
+Source: WB, World Development Indicators Source: WB, World Development Indicators
+12http://dx.doi.org/10.1787/888933242253
+AID FOR TRADE AT A GLANCE 2015: REDUCING TRADE COSTS FOR INCLUSIVE, SUSTAINABLE GROWTH - © OECD, WTO 2015

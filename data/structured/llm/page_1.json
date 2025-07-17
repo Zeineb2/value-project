@@ -1,0 +1,72 @@
+[
+  {
+    "Indicator": "GDP at market prices",
+    "Year": null,
+    "Value": null,
+    "Unit": "%",
+    "RawText": "Data not found in the provided text"
+  },
+  {
+    "Indicator": "Net Factor Income from Abroad",
+    "Year": null,
+    "Value": null,
+    "Unit": "$",
+    "RawText": "Data not found in the provided text"
+  },
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": null,
+    "Unit": "$",
+    "RawText": "Data not found in the provided text"
+  },
+  {
+    "Indicator": "Net Current Transfers from Abroad",
+    "Year": null,
+    "Value": null,
+    "Unit": "$",
+    "RawText": "Data not found in the provided text"
+  },
+  {
+    "Indicator": "Gross National Disposable Income",
+    "Year": null,
+    "Value": null,
+    "Unit": "$",
+    "RawText": "Data not found in the provided text"
+  },
+  {
+    "Indicator": "Net National Income",
+    "Year": null,
+    "Value": null,
+    "Unit": "$",
+    "RawText": "Data not found in the provided text"
+  },
+  {
+    "Indicator": "Final Consumption",
+    "Year": null,
+    "Value": null,
+    "Unit": "$",
+    "RawText": "Data not found in the provided text"
+  },
+  {
+    "Indicator": "Inflation (Consumer Price Index)",
+    "Year": null,
+    "Value": null,
+    "Unit": "%",
+    "RawText": "Data not found in the provided text"
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": null,
+    "Value": null,
+    "Unit": "% of GDP",
+    "RawText": "Data not found in the provided text"
+  },
+  {
+    "Indicator": "Gross Disposable Income of Households",
+    "Year": null,
+    "Value": null,
+    "Unit": "$",
+    "RawText": "Data not found in the provided text"
+  }
+]

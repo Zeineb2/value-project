@@ -1,0 +1,90 @@
+[
+  {
+    "Indicator": [
+      "Inflation (Consumer Price Index)",
+      100.0
+    ],
+    "Year": 2024,
+    "Value": 0.0,
+    "Unit": null,
+    "RawText": "0",
+    "Confidence": 60
+  },
+  {
+    "Indicator": [
+      "Gross Domestic Product (GDP) at market prices",
+      87.5
+    ],
+    "Year": 2020,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Economic",
+    "Confidence": 60
+  },
+  {
+    "Indicator": [
+      "Gross National Saving",
+      80.0
+    ],
+    "Year": 2022,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Institutions",
+    "Confidence": 60
+  },
+  {
+    "Indicator": [
+      "Inflation (Consumer Price Index)",
+      100.0
+    ],
+    "Year": 2020,
+    "Value": 2.0,
+    "Unit": null,
+    "RawText": "2",
+    "Confidence": 100
+  },
+  {
+    "Indicator": [
+      "Inflation (Consumer Price Index)",
+      100.0
+    ],
+    "Year": 2020,
+    "Value": 1.0,
+    "Unit": null,
+    "RawText": "1",
+    "Confidence": 100
+  },
+  {
+    "Indicator": [
+      "Inflation (Consumer Price Index)",
+      100.0
+    ],
+    "Year": 2020,
+    "Value": 5.0,
+    "Unit": null,
+    "RawText": "5",
+    "Confidence": 100
+  },
+  {
+    "Indicator": [
+      "Inflation (Consumer Price Index)",
+      100.0
+    ],
+    "Year": 2024,
+    "Value": 20.0,
+    "Unit": null,
+    "RawText": "20",
+    "Confidence": 100
+  },
+  {
+    "Indicator": [
+      "National Income",
+      100.0
+    ],
+    "Year": 2023,
+    "Value": null,
+    "Unit": null,
+    "RawText": "This site uses cookies to optimize functionality and give you the best possible experience. If you continue to navigate this website beyond this page, cookies will be placed on your browser. To learn more about cookies,click here.",
+    "Confidence": 60
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2024,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Gross Domestic Product (GDP), first quarter 2024",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2024,
+    "Value": 0.2,
+    "Unit": "%",
+    "RawText": "Preliminary estimates of the quarterly national accounts show that Real gross domestic product (GDP), seasonally adjusted, increased at an annual rate of 0.2 percent in the first three months of the current year (January to March 2024), i.e., compared to the first quarter of 2023, reflecting a slight improvement compared to the previous quarters. In terms of quarter-on-quarter change, i.e., compared to the last quarter of the previous year, the Real GDP increased by 0.6 percent, while it had increased by almost the same percentage in the fourth quarter 2023 (0.5%).",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2024,
+    "Value": 0.4,
+    "Unit": "%",
+    "RawText": "With the easing of inflationary tensions, domestic demand increased at an annual rate of 0,4%, structurally appearing as the main economic driver, contributing positively for 0,45 percentage points to real GDP growth during the first quarter (0,2). While the external trade balance reduced growth by 0.26 points, due to the increase in the volume of exports of goods and services of (2.2%), slightly below that of imports (2.4% ).",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2024,
+    "Value": 0.4,
+    "Unit": null,
+    "RawText": "With the easing of inflationary tensions, domestic demand increased at an annual rate of 0,4%, structurally appearing as the main economic driver, contributing positively for 0,45 percentage points to real GDP growth during the first quarter (0,2). While the external trade balance reduced growth by 0.26 points, due to the increase in the volume of exports of goods and services of (2.2%), slightly below that of imports (2.4% ).",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2024,
+    "Value": 16.0,
+    "Unit": "%",
+    "RawText": "Gross Domestic Product (GDP), first quarter 2024523.16 KB",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Other Editions",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Related publications",
+    "Confidence": 80.0
+  }
+]

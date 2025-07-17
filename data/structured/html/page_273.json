@@ -1,0 +1,42 @@
+[
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2024,
+    "Value": null,
+    "Unit": null,
+    "RawText": "More Publications",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2025,
+    "Value": 14.0,
+    "Unit": null,
+    "RawText": "In line with the standard procedures for members whose Article IV consultations with the International Monetary Fund (IMF) are delayed, on March 14, 2025 the Executive Board was briefed by staff on economic developments in Afghanistan, Iran, Sudan, Syria, Tunisia, and Yemen.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2024,
+    "Value": 11.0,
+    "Unit": null,
+    "RawText": "Good morning, everyone, both to those of you here with us in person and to those joining us online.  Welcome to the IMF press briefing.  I am Julie Kozak, Director of the Communications Department.  As usual, this briefing will be embargoed until 11:00 a.m.  Eastern Time in the United States.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2024,
+    "Value": 22.0,
+    "Unit": null,
+    "RawText": "In line with the standard procedures for members whose Article IV consultations with the International Monetary Fund (IMF) are delayed, on February 22, 2024, the Executive Board was briefed by staff on economic developments in Iran, Myanmar, Syria, Tunisia, and Yemen.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2025,
+    "Value": null,
+    "Unit": null,
+    "RawText": "© 2025 International Monetary Fund. All rights reserved.",
+    "Confidence": 100
+  }
+]

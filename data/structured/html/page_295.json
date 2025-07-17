@@ -1,0 +1,34 @@
+[
+  {
+    "Indicator": "National Income",
+    "Year": 2020,
+    "Value": 19.0,
+    "Unit": null,
+    "RawText": "Subject:COVID-19,Credit,External debt,Financial institutions,Health,Imports,International trade,Loans,Money,Public debt",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2020,
+    "Value": 19.0,
+    "Unit": null,
+    "RawText": "Keywords:COVID-19,CR,Credit,East Africa,Emergency assistance loan,Emergency support,Europe,Executive Board discussion,Global,Government guarantee line,Imports,ISCR,Loans,Middle East,North Africa,Pandemic,RFI purchase,Tunisian authorities,Tunisia's economy",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2020,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Government guarantee line,",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2025,
+    "Value": null,
+    "Unit": null,
+    "RawText": "© 2025 International Monetary Fund. All rights reserved.",
+    "Confidence": 100
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "Indicator": "National Income",
+    "Year": 2021,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Expenditure patterns of households by consumption functions",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2021,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Expenditure patterns of households by consumption functions",
+    "Confidence": 80.0
+  }
+]

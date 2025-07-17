@@ -1,0 +1,26 @@
+[
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2025,
+    "Value": 15.0,
+    "Unit": "%",
+    "RawText": "15-05-2025|Nation accountGross Domestic Product (GDP), first quarter 2025The Tunisian economy recorded a 1.6% growth during the first quarter of the year 2025.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2025,
+    "Value": 15.0,
+    "Unit": "%",
+    "RawText": "15-02-2025|Nation accountGross Domestic Product (GDP), fourth quarter 2024The Tunisian economy recorded a 1.4% growth during the year 2024.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2024,
+    "Value": 14.0,
+    "Unit": "%",
+    "RawText": "14-11-2024|Nation accountGross Domestic Product (GDP), third quarter 2024The Real Gross Domestic Product GDP, seasonally adjusted, increased at an annual rate of 1.8% during the third quarter of the current year.",
+    "Confidence": 100
+  }
+]

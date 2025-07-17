@@ -1,0 +1,13 @@
+Indicator,Year,Value,Unit,RawText,Confidence
+National Income,2023,132.0,,"The maternal mortality ratio in Tunisia has improved from 132 in 2000 to 36 in 2023. Maternal mortality in Tunisia is lower than its regional average. Maternal mortality ratio is the number of women who die from pregnancy-related causes while pregnant or within 42 days of pregnancy termination per 100,000 live births.",100.0
+National Income,2023,100.0,,"Maternal mortality ratio (deaths per 100,000 live births)",100.0
+National Income,2025,,,"Source: WHO, UNICEF, UNFPA, World Bank Group, and UNDESA/Population Division. Trends in maternal mortality estimates 2000 to 2023. Geneva, World Health Organization, 2025",100.0
+National Income,2025,7.0,,"Source: International Labour Organization. “ILO Modelled Estimates and Projections database (ILOEST)” ILOSTAT. Accessed January 07, 2025. https://ilostat.ilo.org/data/.",100.0
+National Income,2023,,,"Source: World Bank, World Development Indicators database. Estimates are based on data obtained from International Labour Organization, ILOSTAT at https://ilostat.ilo.org/data/.",100.0
+Gross National Saving,2024,4.0,,"Source: National statistical offices or national database and publications compiled by United Nations Statistics Division.  The data were downloaded on April 4, 2024, from the Global SDG  API: https://unstats.un.org/sdgs/UNSDGAPIV5/swagger/index.html",80.0
+National Income,2025,7.0,,"Source: International Labour Organization. “Labour Market-related SDG Indicators database (ILOSDG)” ILOSTAT. Accessed January 07, 2025. https://ilostat.ilo.org/data/.",100.0
+National Income,2025,12.0,,The female rate in Tunisia is lower than both Middle East & North Africa and the lower middle income group. Internet usage denotes the percentage of respondents who report using a mobile phone or the internet to pay bills in the past 12 months.,100.0
+National Income,2025,15.0,,"Used a mobile phone or the internet to pay bills in the past year, by sex (% age 15+)",100.0
+National Income,2025,,,Learn more(opens in a new tab),100.0
+National Income,2025,,,Learn about which indicators and economies have the least data coverage and the World Bank’s efforts to fill data gaps in gender data measurement and collection.,100.0
+Gross National Saving,2025,,,"Access guidelines to collecting sex-disaggregated data, lists of gender data portals and national statistical offices with gender sites, gender-related datasets, and visualizations among other resources.",80.0

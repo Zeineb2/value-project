@@ -1,0 +1,18 @@
+[
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2024,
+    "Value": null,
+    "Unit": null,
+    "RawText": "National accounts",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2024,
+    "Value": null,
+    "Unit": null,
+    "RawText": "International merchandise trade",
+    "Confidence": 100
+  }
+]

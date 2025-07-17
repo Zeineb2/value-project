@@ -1,0 +1,50 @@
+[
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2025,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Gross Domestic Product (GDP), first quarter 2025",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2025,
+    "Value": 6.0,
+    "Unit": "%",
+    "RawText": "Preliminary estimates of the quarterly national accounts show that Real Gross Domestic Product GDP, seasonally adjusted, increased at an annual rate of1.6%during the first quarter of the year 2025.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2024,
+    "Value": 0.2,
+    "Unit": "%",
+    "RawText": "Quarter to quarter (i.e., compared to the fourth quarter of 2024), real GDP decreased by 0.2%.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2024,
+    "Value": 44.0,
+    "Unit": "%",
+    "RawText": "Gross Domestic Product (GDP), first quarter 2025630.44 KB",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2025,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Other Editions",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2025,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Related publications",
+    "Confidence": 80.0
+  }
+]

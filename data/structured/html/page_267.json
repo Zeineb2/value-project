@@ -1,0 +1,818 @@
+[
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": null,
+    "Value": 4.6,
+    "Unit": "%",
+    "RawText": "This 2009 Article IV Consultation highlights that Tunisia has weathered the impact of the current crisis relatively well. Real GDP growth slowed down from an average of 4.6 percent in 2008 to 0.5 percent in the first quarter of 2009, reflecting mainly a fall in exports of manufactured goods to European Union countries. Executive Directors have commended the authorities for the good performance of the Tunisian economy in the context of the global crisis, owing to strong fundamentals resulting from sound policies implemented over the years.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": null,
+    "Value": 5.0,
+    "Unit": "%",
+    "RawText": "1.Sound economic policies and structural reforms, underpinned by increasing trade openness, allowed Tunisia to record higher growth and strengthen its footing to face the current global crisis. Over the last decade, growth averaged 5 percent, real GDP per capita increased by 46 percent, inflation was maintained at 3 percent on average, the public debt-to-GDP ratio declined by 9 percentage points to 47½ percent of GDP, and reserves increased from 2⅓ to 5 months of imports. The Association Agreement with the European Union (EU), signed in 1995, was instrumental in raising trade openness and inducing productivity gains by exposing the industrial sector to global competition. Tunisia’s prudent macroeconomic policies and structural reforms have improved its resilience to economic slowdowns with lower public and external indebtedness and much higher reserves coverage of short-term external debt.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": 5.0,
+    "Unit": "%",
+    "RawText": "1.Sound economic policies and structural reforms, underpinned by increasing trade openness, allowed Tunisia to record higher growth and strengthen its footing to face the current global crisis. Over the last decade, growth averaged 5 percent, real GDP per capita increased by 46 percent, inflation was maintained at 3 percent on average, the public debt-to-GDP ratio declined by 9 percentage points to 47½ percent of GDP, and reserves increased from 2⅓ to 5 months of imports. The Association Agreement with the European Union (EU), signed in 1995, was instrumental in raising trade openness and inducing productivity gains by exposing the industrial sector to global competition. Tunisia’s prudent macroeconomic policies and structural reforms have improved its resilience to economic slowdowns with lower public and external indebtedness and much higher reserves coverage of short-term external debt.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": 2.0,
+    "Unit": null,
+    "RawText": "2.In the current severely deteriorated international environment, Tunisia’s immediate challenge is to mitigate the adverse impact of a depressed external demand. It is highly dependent on European countries for exports, tourism receipts, remittances and FDI inflows. These countries are experiencing the worst recession in sixty years and their activity is projected to strengthen more slowly than elsewhere. Thanks to its prudent policies in the past, Tunisia has room for short-term expansionary fiscal and monetary policies to sustain demand.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Inflation (Consumer Price Index)",
+    "Year": null,
+    "Value": 329.0,
+    "Unit": null,
+    "RawText": "Citation: IMF Staff Country Reports 2009, 329;10.5089/9781451837957.002.A001",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 4.6,
+    "Unit": "%",
+    "RawText": "Real GDP growth slowed down from an average of 4.6 percent in 2008 to 0.5 percent (year-on-year) in the first quarter of 2009, reflecting mainly a fall in exports of manufactured goods to EU countries. This drop was partially offset by buoyant growth in the mining and energy sectors and in some services. Domestic demand was sustained by investment and strong consumption fueled by salary increases.1",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 4.2,
+    "Unit": "%",
+    "RawText": "The current account deficit, after widening in 2008, contracted in the first quarter of 2009. Increases in imports of raw materials and capital brought the current account deficit to 4.2 percent of GDP in 2008. With lower import prices contributing to an improved trade balance and resilient tourism and remittances receipts, the deficit declined in early 2009. Despite somewhat smaller foreign investments inflows in early 2009, the external position remains comfortable with reserves at US$9 billion at end-May 2009 (5.6 months of projected imports).",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 4.2,
+    "Unit": "%",
+    "RawText": "The current account deficit, after widening in 2008, contracted in the first quarter of 2009. Increases in imports of raw materials and capital brought the current account deficit to 4.2 percent of GDP in 2008. With lower import prices contributing to an improved trade balance and resilient tourism and remittances receipts, the deficit declined in early 2009. Despite somewhat smaller foreign investments inflows in early 2009, the external position remains comfortable with reserves at US$9 billion at end-May 2009 (5.6 months of projected imports).",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 1.2,
+    "Unit": "%",
+    "RawText": "The fiscal deficit declined markedly in 2008 to 1.2 percent of GDP and the public debt-to-GDP ratio was further reduced. Revenue increased by over 2 percentage points of GDP from 2007, boosted by buoyant customs duties levied on higher priced imports and strong corporate income tax receipts from high 2007 profits. Combined with lower interest payments, this more than offset expenditure overruns on subsidies for staple foods and petroleum products due to higher world prices. With this fiscal consolidation, the public debt-to-GDP ratio declined from 50 percent in 2007 to 47½ percent in 2008. In January-April 2009, the continued good revenue performance and lower subsidies offset the wage bill increase.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": null,
+    "Unit": null,
+    "RawText": "The Tunisian financial sector was not directly affected by the global financial crisis. Banks rely only slightly on external financing and continued attracting strongly growing deposits. Credit to the economy further increased in the first quarter of 2009, particularly for services, while loans to the manufacturing sector slowed down. Banks’ profitability increased in 2008, which contributed to a buoyant stock market.2This performance was also helped by stable foreign capital and the creation of two investment funds.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Panel A. Exports fell and real GDP growth slowed down but reserves remain comfortable…",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Inflation (Consumer Price Index)",
+    "Year": 2016,
+    "Value": 329.0,
+    "Unit": null,
+    "RawText": "Citation: IMF Staff Country Reports 2009, 329;10.5089/9781451837957.002.A001",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 5.0,
+    "Unit": null,
+    "RawText": "5.Tunisia was relatively insulated from international financial contagion (Box 1) but is exposed to a slowdown in economic activity in its partner countries. Tunisia has a capital account which is only partially open, low rollover risks, limited need for external borrowing thanks to sizeable privatization receipts, and has been gradually strengthening its banking sector. However, it is vulnerable to adverse shocks to its external demand and their eventual repercussions on its domestic services sector, including the banking system. In particular, spillover effects from European partners are relatively strong and will weigh on Tunisia’s growth prospects in the short term.3",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Tunisia and Main EU Partner Countries Growth in Real GDP (year-on-year in percent) 2002 QI to 2010 QIV",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 4.0,
+    "Unit": "%",
+    "RawText": "• The capital account is only partially open, which has prevented the integration of Tunisian banks with the international financial system. External assets of Tunisian banks represent only 4 percent of their total assets while external liabilities amount to 8½ percent of total liabilities. Several restrictions limit capital transactions in foreign currency, including an obligation for banks to transfer their outstanding daily foreign exchange balances to the BCT and ceilings on foreign investment by Tunisian firms, foreign borrowing by banks and foreign investment in Tunisian firms. Foreign ownership—mostly long-term investors in prominent Tunisian holdings—accounts for 25 percent of stock market capitalization.",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 3.0,
+    "Unit": "%",
+    "RawText": "• Tunisia has no pressing need to borrow on international capital markets. It still disposes of significant resources (3 percent of GDP) from the partial privatization of Tunisie Télécom in 2006, and just concluded new lending agreements with the African Development Bank and the World Bank amounting to US$500 millions over 2009-10.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 3.0,
+    "Unit": "%",
+    "RawText": "• Tunisia has no pressing need to borrow on international capital markets. It still disposes of significant resources (3 percent of GDP) from the partial privatization of Tunisie Télécom in 2006, and just concluded new lending agreements with the African Development Bank and the World Bank amounting to US$500 millions over 2009-10.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": null,
+    "Unit": null,
+    "RawText": "• Low rollover and interest risks for external debt. Most external debt is contracted over the medium and long term, owed to multilateral and bilateral official lenders with fixed interest rates, and only a small share of external debt is maturing in the next five years.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Structure of Tunisia’s External Debt, 2008",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 3.0,
+    "Unit": "%",
+    "RawText": "6.The authorities’ real GDP growth objective of 3 percent in 2009 may be reached if downside risks do not materialize and Tunisia’s fiscal stimulus swiftly impacts demand. In line with the projected recession of about 4 percent in partner countries, exports of goods will decline. Based on developments during the first half of the year, tourism receipts and remittances are projected to be only mildly affected by the crisis this year.4The measures deployed by the authorities to contain the impact of the global crisis, including with the recently adopted fiscal stimulus package and a more accommodating monetary policy, would sustain demand. Moreover, Tunisia’s growth will likely benefit from a good cereal crop and a sharp increase in gas production. Nevertheless, such a growth performance—about 7 percentage points higher than in partner countries—is unlikely to prevent a rise in unemployment, and adverse developments in the next few months remain possible.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 7.0,
+    "Unit": null,
+    "RawText": "7.The highly uncertain international environment and the possibly delayed impact of the fiscal stimulus package represent significant downside risks to these projections. The recession and higher unemployment in European partners may depress remittances and tourism receipts during the remainder of the year. A slower rebound of these economies in 2010 would also limit Tunisia’s growth performance next year. Moreover, the implementation of the fiscal stimulus measures—particularly accelerating infrastructure investments—may be hampered by bottlenecks.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 8.0,
+    "Unit": "%",
+    "RawText": "8.The medium-term outlook is favorable, based on the projected global economic recovery. Tunisia could take further steps to fully benefit from the global economic recovery by pursuing structural reforms, including in the banking sector where continued reinforcement would be beneficial. Once the crisis subsides, fiscal consolidation should bring back the public debt-to-GDP ratio to a declining path.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2016,
+    "Value": null,
+    "Unit": null,
+    "RawText": "III. PolicyDiscussions",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2016,
+    "Value": null,
+    "Unit": null,
+    "RawText": "iscussions",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 4.0,
+    "Unit": "%",
+    "RawText": "10.Tunisia has leeway for implementing fiscal stimulus measures to mitigate the impact of the recession in partner countries. A fiscal deficit of up to 4 percent of GDP would still leave the public debt-to-GDP ratio below 50 percent (its 2007 level). Revenues are projected to decline significantly in 2009 (by 2½ percent of GDP)—a reversal from 2008—but savings on subsidies for petroleum products and staple foods would allow discretionary increases in expenditures of close to 1½ percent of GDP. Given the abundant liquidity in the banking system, the higher deficit could be financed domestically without crowding out credit to the economy, and avoiding the need for external financing. To be most effective, the fiscal stimulus package should:",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 4.0,
+    "Unit": "%",
+    "RawText": "10.Tunisia has leeway for implementing fiscal stimulus measures to mitigate the impact of the recession in partner countries. A fiscal deficit of up to 4 percent of GDP would still leave the public debt-to-GDP ratio below 50 percent (its 2007 level). Revenues are projected to decline significantly in 2009 (by 2½ percent of GDP)—a reversal from 2008—but savings on subsidies for petroleum products and staple foods would allow discretionary increases in expenditures of close to 1½ percent of GDP. Given the abundant liquidity in the banking system, the higher deficit could be financed domestically without crowding out credit to the economy, and avoiding the need for external financing. To be most effective, the fiscal stimulus package should:",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Be extended into 2010, given the still weak global outlook anticipated for 2010. However, maintaining budgetary expenditures in 2010 at their 2009 level may be constrained by a revenue base weakened by the economic slowdown and the capacity to borrow externally.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 11.0,
+    "Unit": "%",
+    "RawText": "11.The fiscal expansion in the short term should be set in a medium-term framework where public debt would revert to a declining path once growth firms up. Although Tunisia’s public debt-to-GDP ratio has declined in recent years, it remains near the median of countries with similar sovereign ratings. Its experience in 2009 underscores the importance of maintaining fiscal space to counter the impact of shocks on aggregate demand. Two key pillars of that strategy would be to further streamline food and fuel subsidies and implement a reform of the pension scheme to prevent a deficit in the near future.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": null,
+    "Unit": null,
+    "RawText": "(In percent of GDP)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 1.4,
+    "Unit": "%",
+    "RawText": "13.Fiscal prudence remains an overarching priority of the authorities, but they saw the need for reasonable short-term fiscal expansion given the exceptionally depressed external environment. The authorities emphasized their prompt reaction to the crisis through targeted support for exporting firms from end-2008, which limited the number of layoffs. Since the impact of the global crisis could become more widespread and prolonged, the authorities adopted in mid-2009 a fiscal stimulus package of 1.4 percent of GDP in the supplementary budget and extended and expanded the support measures already in place (Box 2). The authorities estimate the effect of the fiscal stimulus on growth at½ percentage point of GDP in 2009,5as they are accelerating its implementation and maximizing its impact through labor-intensive investment projects with low import content.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 1.4,
+    "Unit": "%",
+    "RawText": "13.Fiscal prudence remains an overarching priority of the authorities, but they saw the need for reasonable short-term fiscal expansion given the exceptionally depressed external environment. The authorities emphasized their prompt reaction to the crisis through targeted support for exporting firms from end-2008, which limited the number of layoffs. Since the impact of the global crisis could become more widespread and prolonged, the authorities adopted in mid-2009 a fiscal stimulus package of 1.4 percent of GDP in the supplementary budget and extended and expanded the support measures already in place (Box 2). The authorities estimate the effect of the fiscal stimulus on growth at½ percentage point of GDP in 2009,5as they are accelerating its implementation and maximizing its impact through labor-intensive investment projects with low import content.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 3.8,
+    "Unit": "%",
+    "RawText": "14.The authorities will reevaluate the fiscal stimulus measures for 2010 based on economic and financial developments, but consider the deficit projected in 2009 of 3.8 percent of GDP as an upper bound. Although much improved, they see Tunisia’s capacity to weather two consecutive years of a difficult international environment as under test. Therefore, they aim to enhance the revenue base through programs to stimulate energy production, and to improve expenditure targeting.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 3.8,
+    "Unit": "%",
+    "RawText": "14.The authorities will reevaluate the fiscal stimulus measures for 2010 based on economic and financial developments, but consider the deficit projected in 2009 of 3.8 percent of GDP as an upper bound. Although much improved, they see Tunisia’s capacity to weather two consecutive years of a difficult international environment as under test. Therefore, they aim to enhance the revenue base through programs to stimulate energy production, and to improve expenditure targeting.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 1.4,
+    "Unit": "%",
+    "RawText": "An allocation of TD 730 million (1.4 percent of GDP) is provided in the supplementary budget adopted in July 2009 for additional expenditures in 2009 relative to 2008, including for accelerated public investment projects and expanded direct support measures.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 0.3,
+    "Unit": "%",
+    "RawText": "1. Accelerated investment projects: 0.3 percent of GDP;",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 0.1,
+    "Unit": "%",
+    "RawText": "2. Maintenance (in education, health, and finance): 0.1 percent of GDP;",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 0.2,
+    "Unit": "%",
+    "RawText": "3. Support for employment (professional training courses, exemption of social security contributions, and a special recruitment program): 0.2 percent of GDP;",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 0.1,
+    "Unit": "%",
+    "RawText": "4. Support for exports (export guarantees and other budgetary transfers to export credit and insurance companies): 0.1 percent of GDP;",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 0.3,
+    "Unit": "%",
+    "RawText": "5. Support for enterprise restructuring: 0.3 percent of GDP;",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 0.2,
+    "Unit": "%",
+    "RawText": "6. Support for energy production (oil exploration and production of electricity): 0.2 percent of GDP;",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 0.2,
+    "Unit": "%",
+    "RawText": "7. Regional development: 0.2 percent of GDP.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 3.0,
+    "Unit": "%",
+    "RawText": "19.Tunisia’s exchange rate remains broadly aligned with its fundamentals, and current account developments and exchange rate policies are consistent with external stability (Box 3). Interventions by the BCT on both sides of the foreign exchange market have declined since 2007, except in October-November 2008 when market participants preferred transacting through the BCT. Tunisia is expected to continue to attract foreign capital to finance a level of investment above its domestic savings, with a sustainable current account deficit of around 3 percent over the medium term.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 4.7,
+    "Unit": "%",
+    "RawText": "Theexternal sustainability(ES) approach suggests an undervaluation of 4.7 percent.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": null,
+    "Unit": null,
+    "RawText": "This analysis suggests that the depreciation in the REER over the past five years is consistent with an equilibrium real exchange rate depreciation driven by higher openness and a deterioration in the terms of trade that outweigh the Balassa-Samuelson effect from increased productivity gains against trading partners. Alternative measures of the REER (unit labor costs- and producer price index-based) point at a slight improvement in competitiveness in recent years.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Inflation (Consumer Price Index)",
+    "Year": 2016,
+    "Value": null,
+    "Unit": null,
+    "RawText": "This analysis suggests that the depreciation in the REER over the past five years is consistent with an equilibrium real exchange rate depreciation driven by higher openness and a deterioration in the terms of trade that outweigh the Balassa-Samuelson effect from increased productivity gains against trading partners. Alternative measures of the REER (unit labor costs- and producer price index-based) point at a slight improvement in competitiveness in recent years.",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 1.0,
+    "Unit": null,
+    "RawText": "1/The CGER methodology can be found at this link: (http://www.imf.org/external/pp/longres.aspx?id=3957)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 24.0,
+    "Unit": null,
+    "RawText": "24.Past and international experience show that the banking system can be vulnerable to the current economic slowdown. Tunisia’s tourism crisis in 2002 resulted in a subsequent significant increase in NPLs, yet unresolved. In the context of the current global crisis and its impact on Tunisia, implementing comprehensive stress tests is a priority, since it would further shed light on potential vulnerabilities and a possible need for strengthening measures to reduce them. Fund staff stands ready to assist in this area.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 1.0,
+    "Unit": null,
+    "RawText": "1/International comparisons of the NPL ratio should be interpreted with caution since calculation methods may vary from one country to another. In the case of Tunisia, international standards for classification of NPLs are strictly observed.",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2016,
+    "Value": 1.0,
+    "Unit": null,
+    "RawText": "1/International comparisons of the NPL ratio should be interpreted with caution since calculation methods may vary from one country to another. In the case of Tunisia, international standards for classification of NPLs are strictly observed.",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 70.0,
+    "Unit": "%",
+    "RawText": "26.The authorities emphasized the important steps achieved in strengthening the banking sector and aim at further steady progress in this area. Setting clear objectives for NPLs and provisioning ratios by end-2009 (of 15 and 70 percent, respectively)—in the context of their long-term strategy—induced a proactive stance by all parties that resulted in limiting new NPLs. Banks’ capacity for risk assessment improved with effective use of credit risk databases, prudential requirements for governance and control of credit distribution were strengthened, and action plans for troubled banks were agreed and their implementation is closely monitored. The authorities encouraged the capping of dividend distribution and increases in capital, and the government has always been ready to inject new capital in public banks, as demonstrated again in early 2009. They will set new medium-term objectives to drive additional improvements, including more resolute actions to reduce the existing stock of NPLs. The authorities will also support improvement in banks services, including through pooling of logistic and technical resources.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 30.0,
+    "Unit": null,
+    "RawText": "30.Tunisia is implementing policies to improve the business climate and setting up the “Tunis Financial Harbor.”Tunisia’s procedures for starting a new business were markedly improved last year following the implementation of the 2007 law on economic initiative. Updating customs procedures, which resulted in fewer delays, are expected to continue with the new Customs Code implemented since January 2009. In the context of the Tunis Financial Harbor project, the authorities prepared a bill to harmonize the provision of on- and off-shore financial services consistent with international standards.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2016,
+    "Value": 30.0,
+    "Unit": null,
+    "RawText": "30.Tunisia is implementing policies to improve the business climate and setting up the “Tunis Financial Harbor.”Tunisia’s procedures for starting a new business were markedly improved last year following the implementation of the 2007 law on economic initiative. Updating customs procedures, which resulted in fewer delays, are expected to continue with the new Customs Code implemented since January 2009. In the context of the Tunis Financial Harbor project, the authorities prepared a bill to harmonize the provision of on- and off-shore financial services consistent with international standards.",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 31.0,
+    "Unit": null,
+    "RawText": "31.The authorities emphasized their steadfast actions aimed at gradually opening the Tunisian economy despite the currently adverse global environment. They plan to overhaul the environment for services in order to improve their competitiveness ahead of their exposure to international markets.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 32.0,
+    "Unit": null,
+    "RawText": "32.The authorities consider that significantly raising private investment is key to producing lasting gains in productivity. They intend to further improve the business climate and competitiveness in the context of the two new programs financed by the World Bank and the African Development Bank. They look forward to the entry in operations of the Enfidha airport and deep water port which will improve the logistical support to international trade.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 3.0,
+    "Unit": "%",
+    "RawText": "33.Tunisia has weathered the impact of the global crisis relatively well so far, but it still faces downside risks and challenges lie ahead. Highly dependent on Europe for its external demand and FDI, Tunisia saw its exports falling in end-2008, but tourism and remittances have been resilient. Thanks to sound policies implemented over the years, it is facing the crisis with strong fundamentals and has room for short-term expansionary fiscal and monetary policies to sustain demand. The financial system was not affected by the global crisis, but the level of NPLs remains relatively high. Growth may reach 3 percent in 2009 and pick up gradually as the global crisis subsides, but is subject to significant downside risks pertaining to the transmission of the recession in Europe and the speed of impact of fiscal stimulus. This would leave unemployment at a still relatively high level, especially among the youth.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 35.0,
+    "Unit": "%",
+    "RawText": "35.Staff welcomes the authorities’ steadfast resolve to revert to fiscal consolidation once growth firms upand bring the public debt-to-GDP ratio—currently near the median of comparable emerging economies—back to a declining trend. A key pillar should be the reduction in subsidies, through the continued effective implementation of the new oil price adjustment mechanism and finding a better targeted mechanism to support the poorer segments of the population. A pension reform should also be implemented in time to avoid a future burden on the budget.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 38.0,
+    "Unit": null,
+    "RawText": "38.The exchange rate remains broadly aligned with its fundamentals and the authorities’ policies are consistent with external stability. The exchange rate policy should remain anchored by the authorities’ medium-term objective of a freely floating exchange rate.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 141.0,
+    "Unit": null,
+    "RawText": "Tunisia: Central Government Financial Operations, 2006—141/",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Tunisia: External Debt Sustainability Framework, 2004-2014",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": null,
+    "Unit": null,
+    "RawText": "(In percent of GDP, unless otherwise indicated)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 1.0,
+    "Unit": "%",
+    "RawText": "1/Derived as [r - g - p(1+g) + εα(1+r)]/(1+g+p+gp) times previous period debt stock, with r = nominal effective interest rate on external debt; p = change in domestic GDP deflator in US dollar terms, g = real GDP growth rate, s = nominal appreciation (increase in dollar value of domestic currency), and a = share of domestic-currency denominated debt in total external debt.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 1.0,
+    "Unit": null,
+    "RawText": "1/Derived as [r - g - p(1+g) + εα(1+r)]/(1+g+p+gp) times previous period debt stock, with r = nominal effective interest rate on external debt; p = change in domestic GDP deflator in US dollar terms, g = real GDP growth rate, s = nominal appreciation (increase in dollar value of domestic currency), and a = share of domestic-currency denominated debt in total external debt.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 2.0,
+    "Unit": "%",
+    "RawText": "2/The contribution from price and exchange rate changes is defined as [-ρ(1+g) + εα(1+r)]/(1+g+ρ+gρ) times previous period debt stock. p increases with an appreciating domestic currency (s > 0) and rising inflation (based on GDP deflator).",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 5.0,
+    "Unit": "%",
+    "RawText": "5/The key variables include real GDP growth; nominal interest rate; dollar deflator growth; and both non-interest current account and non-debt inflows in percent of GDP.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 6.0,
+    "Unit": "%",
+    "RawText": "6/Long-run, constant balance that stabilizes the debt ratio assuming that key variables (real GDP growth, nominal interest rate, dollar deflator growth, and non-debt inflows in percent of GDP) remain at their levels of the last projection year.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Tunisia: External Debt Sustainability: Bound Tests1/",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": null,
+    "Unit": null,
+    "RawText": "(External debt in percent of GDP)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": null,
+    "Unit": null,
+    "RawText": "(External debt in percent of GDP)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Sources: International Monetary Fund, Country desk data, and staff estimates.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 30.0,
+    "Unit": "%",
+    "RawText": "3/ One-time real depreciation of 30 percent occurs in 2009.with real depreciation defined as nominal depreciation (measured by percentage fall in dollar value of local currency) minus domestic inflation (based on GDP deflator).",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 1.0,
+    "Unit": null,
+    "RawText": "1/Indicate coverage of public sector, e.g., general government or nonfinancial public sector. Also whether net or gross debt is used.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 2.0,
+    "Unit": "%",
+    "RawText": "2/Derived as [(r - π(1 +g) - g + αε(1 +r)]/(1 +g+π+gπ)) times previous period debt ratio, with r = interest rate; π = growth rate of GDP deflator; g = real GDP growth rate; a = share of foreign-currency denominated debt; and s = nominal exchange rate depreciation (measured by increase in local currency value of U.S. dollar).",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 7.0,
+    "Unit": "%",
+    "RawText": "7/The key variables include real GDP growth; real interest rate; and primary balance in percent of GDP.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 9.0,
+    "Unit": "%",
+    "RawText": "9/Assumes that key variables (real GDP growth, real interest rate, and other identified debt-creating flows) remain at the level of the last projection year.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": null,
+    "Unit": null,
+    "RawText": "(Public debt in percent of GDP)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Sources: International Monetary Fund, country desk data, and staff estimates.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 30.0,
+    "Unit": "%",
+    "RawText": "3/ One-time real depreciation of 30 percent and 10 percent of GDP shock to contingent liabilities occur in 2009, w ith real depreciation defined as nominal depreciation (measured by percentage fall in dollar value of local currency) minus domestic inflation (based on GDP deflator).",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 2.0,
+    "Unit": null,
+    "RawText": "Tunisia accepted the obligations of Article VIII Sections 2(a), 3, and 4 effective January 6, 1993, and maintains an exchange system that is free of restrictions on executing payments and transfers on current international transactions, except that Tunisia maintains (a) a multiple currency practice resulting from honoring exchange rate guarantees extended prior to August 1988 to development banks, which will automatically expire after maturity of existing commitments (total loans covered by these guarantees amount to about $20 million); and (b) certain restrictions relating to Iraq and the Federal Republic of Yugoslavia (Serbia and Montenegro), pursuant to UN Security Council Resolutions, which are subject to notification to the Fund in accordance with Decision 144 (52/51).",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 1.0,
+    "Unit": null,
+    "RawText": "July 1-15, 2004: STA—government finance statistics. January 24-February 5, 2005: FAD—tax policy.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 1.0,
+    "Unit": null,
+    "RawText": "1. The World Bank’s portfolio in Tunisia has a total of 17 active operations and 122 closed loans, of which 10 International Development Agency (IDA) credits amounting to $75.2 million net of cancellations. Cumulative net commitments represent $5.6 billion. Of this total, $4.3 billion has been repaid. Net commitments for the 17 current operations amount to about $0.9 billion.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 2.0,
+    "Unit": null,
+    "RawText": "2. The Country Assistance Strategy (CAS) was approved by the Board on June 3, 2004. It proposes to assist the Government of Tunisia in addressing three key challenges: (a) strengthen the business environment to support the development of a more competitive, internationally integrated private sector and improve competitiveness of the Tunisian economy; (b) enhance skills and employability of graduates and labor force in a knowledge economy; and (c) improve the quality of social services through enhanced efficiency of public expenditures. The 2007 CAS progress report noted that, while the CAS is overall on track and remains fully relevant for Tunisia’s key development challenges, the low level of domestic private investment constitutes a major concern, threatening growth and job creation. The new Country Partnership Strategy (CPS) is under preparation and is expected to be finalized before the end of 2009. The focus areas of the Bank’s program will be (i) Employment, Growth and Competitiveness; (ii) Sustainable Development and Climate Change; and (iii) Quality of Service Delivery.",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": null,
+    "Unit": null,
+    "RawText": "4The general government consists of the central government (budgetary funds, extra budgetary funds, and social security funds) and state and local governments.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": null,
+    "Unit": null,
+    "RawText": "6Includes external gross financial asset and liability positions vis--vis nonresidents.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 9.0,
+    "Unit": null,
+    "RawText": "8Reflects the assessment provided in the data ROSC Substantive Update (published on August 9, 2006, and based on the findings of the mission that took place during April 7-22, 2005) for the dataset corresponding to the variable in each row. The assessment indicates whether international standards concerning concepts and definitions, scope, classification/sectorization, and basis for recording are fully observed (O); largely observed (LO); largely not observed (LNO); not observed (NO); and not available (NA).",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2016,
+    "Value": 9.0,
+    "Unit": null,
+    "RawText": "8Reflects the assessment provided in the data ROSC Substantive Update (published on August 9, 2006, and based on the findings of the mission that took place during April 7-22, 2005) for the dataset corresponding to the variable in each row. The assessment indicates whether international standards concerning concepts and definitions, scope, classification/sectorization, and basis for recording are fully observed (O); largely observed (LO); largely not observed (LNO); not observed (NO); and not available (NA).",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 7.0,
+    "Unit": null,
+    "RawText": "9Same as footnote 7, except referring to international standards concerning (respectively) source data, assessment of source data, statistical techniques, assessment and validation of intermediate data and statistical outputs, and revision studies.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2016,
+    "Value": 7.0,
+    "Unit": null,
+    "RawText": "9Same as footnote 7, except referring to international standards concerning (respectively) source data, assessment of source data, statistical techniques, assessment and validation of intermediate data and statistical outputs, and revision studies.",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 5.0,
+    "Unit": null,
+    "RawText": "An early retirement program for civil servants will be implemented to make room for hiring 5,000–7,000 among university graduates. This would also contribute to improving the delivery of government services.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Under Article IV of the IMF’s Articles of Agreement, the IMF holds bilateral discussions with members, usually every year. A staff team visits the country, collects economic and financial information, and discusses with officials the country’s economic developments and policies. On return to headquarters, the staff prepares a report, which forms the basis for discussion by the Executive Board. At the conclusion of the discussion, the Managing Director, as Chairman of the Board, summarizes the views of Executive Directors, and this summary is transmitted to the country’s authorities. This year’s Article IV consultation was concluded on a lapse of time basis. Under the IMF’s lapse of time procedures, the Executive Board completes Article IV consultations without convening formal discussions. An explanation of any qualifiers used in summings up can be found here:http://www.imf.org/external/np/sec/misc/qualifiers.htm",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": null,
+    "Unit": null,
+    "RawText": "International Monetary Fund",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 1.0,
+    "Unit": "%",
+    "RawText": "Figure 1.Panel A. Exports fell and real GDP growth slowed down but reserves remain comfortable…",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 2.0,
+    "Unit": "%",
+    "RawText": "Public Debt: Tunisia vs. Median for Emerging Market Economies with Similar Sovereign Rating1/2/(In percent of GDP)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 1.0,
+    "Unit": "%",
+    "RawText": "Figure 1.Tunisia: External Debt Sustainability: Bound Tests1/(External debt in percent of GDP)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": 1.0,
+    "Unit": null,
+    "RawText": "Figure 1.Tunisia: External Debt Sustainability: Bound Tests1/(External debt in percent of GDP)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2016,
+    "Value": 2.0,
+    "Unit": "%",
+    "RawText": "Figure 2.Tunisia: Public Debt Sustainability: Bound Tests1/(Public debt in percent of GDP)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2025,
+    "Value": null,
+    "Unit": null,
+    "RawText": "International Monetary Fund Copyright © 2010-2025. All Rights Reserved.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2025,
+    "Value": null,
+    "Unit": null,
+    "RawText": "4The general government consists of the central government (budgetary funds, extra budgetary funds, and social security funds) and state and local governments.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2025,
+    "Value": null,
+    "Unit": null,
+    "RawText": "6Includes external gross financial asset and liability positions vis--vis nonresidents.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2025,
+    "Value": 9.0,
+    "Unit": null,
+    "RawText": "8Reflects the assessment provided in the data ROSC Substantive Update (published on August 9, 2006, and based on the findings of the mission that took place during April 7-22, 2005) for the dataset corresponding to the variable in each row. The assessment indicates whether international standards concerning concepts and definitions, scope, classification/sectorization, and basis for recording are fully observed (O); largely observed (LO); largely not observed (LNO); not observed (NO); and not available (NA).",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2025,
+    "Value": 9.0,
+    "Unit": null,
+    "RawText": "8Reflects the assessment provided in the data ROSC Substantive Update (published on August 9, 2006, and based on the findings of the mission that took place during April 7-22, 2005) for the dataset corresponding to the variable in each row. The assessment indicates whether international standards concerning concepts and definitions, scope, classification/sectorization, and basis for recording are fully observed (O); largely observed (LO); largely not observed (LNO); not observed (NO); and not available (NA).",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2025,
+    "Value": 7.0,
+    "Unit": null,
+    "RawText": "9Same as footnote 7, except referring to international standards concerning (respectively) source data, assessment of source data, statistical techniques, assessment and validation of intermediate data and statistical outputs, and revision studies.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2025,
+    "Value": 7.0,
+    "Unit": null,
+    "RawText": "9Same as footnote 7, except referring to international standards concerning (respectively) source data, assessment of source data, statistical techniques, assessment and validation of intermediate data and statistical outputs, and revision studies.",
+    "Confidence": 80.0
+  }
+]

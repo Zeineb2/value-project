@@ -1,0 +1,314 @@
+[
+  {
+    "Indicator": "Inflation (Consumer Price Index)",
+    "Year": null,
+    "Value": 2.0,
+    "Unit": null,
+    "RawText": "Inflation(2)",
+    "Confidence": 85.71428571428572
+  },
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": 3.0,
+    "Unit": null,
+    "RawText": "International Economics(3)",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": 13.0,
+    "Unit": null,
+    "RawText": "External sector(13)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": 2.0,
+    "Unit": null,
+    "RawText": "External debt(2)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": 7.0,
+    "Unit": null,
+    "RawText": "International trade(7)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": null,
+    "Value": 2.0,
+    "Unit": null,
+    "RawText": "National accounts(2)",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": 1.0,
+    "Unit": null,
+    "RawText": "General Financial Markets: Government Policy and Regulation(1)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": 1.0,
+    "Unit": null,
+    "RawText": "International Financial Markets(1)",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": 14.0,
+    "Unit": null,
+    "RawText": "International Economics(14)",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": 4.0,
+    "Unit": null,
+    "RawText": "International Investment; Long-term Capital Movements(4)",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": 2.0,
+    "Unit": null,
+    "RawText": "International Lending and Debt Problems(2)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": 4.0,
+    "Unit": null,
+    "RawText": "Trade Policy; International Trade Organizations(4)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": 2.0,
+    "Unit": null,
+    "RawText": "Employment; Unemployment; Wages; Intergenerational Income Distribution; Aggregate Human Capital; Aggregate Labor Productivity(2)",
+    "Confidence": 93.33333333333333
+  },
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": 3.0,
+    "Unit": null,
+    "RawText": "Monetary Systems; Standards; Regimes; Government and the Monetary System; Payment Systems(3)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": 3.0,
+    "Unit": null,
+    "RawText": "National Government Expenditures and Related Policies: General(3)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": null,
+    "Value": 3.0,
+    "Unit": null,
+    "RawText": "National Government Expenditures and Related Policies: General(3)",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": 2.0,
+    "Unit": null,
+    "RawText": "National Government Expenditures and Welfare Programs(2)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": null,
+    "Value": 2.0,
+    "Unit": null,
+    "RawText": "National Government Expenditures and Welfare Programs(2)",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": 1.0,
+    "Unit": null,
+    "RawText": "Comparative advantage; International trade(1)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": 2.0,
+    "Unit": null,
+    "RawText": "Debts, External(2)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": 1.0,
+    "Unit": null,
+    "RawText": "Government securities(1)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": 1.0,
+    "Unit": null,
+    "RawText": "International finance(1)",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": 1.0,
+    "Unit": null,
+    "RawText": "Government business enterprises(1)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": 1.0,
+    "Unit": null,
+    "RawText": "International relation(1)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": 12.0,
+    "Unit": null,
+    "RawText": "International economics(12)",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "Inflation (Consumer Price Index)",
+    "Year": null,
+    "Value": 2.0,
+    "Unit": null,
+    "RawText": "Civil service & public sector(2)",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2019,
+    "Value": null,
+    "Unit": null,
+    "RawText": "International Monetary Fund. Middle East and Central Asia Dept.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2019,
+    "Value": null,
+    "Unit": null,
+    "RawText": "International Monetary Fund",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2018,
+    "Value": null,
+    "Unit": null,
+    "RawText": "International Monetary Fund",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2017,
+    "Value": null,
+    "Unit": null,
+    "RawText": "International Monetary Fund. Middle East and Central Asia Dept.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2017,
+    "Value": null,
+    "Unit": null,
+    "RawText": "International Monetary Fund",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2017,
+    "Value": null,
+    "Unit": null,
+    "RawText": "The population of the Middle East and North Africa is one of the fastest growing in the world, but jobs have not grown as fast as the region’s workforce. This paper addresses questions such as\"Can current GDP growth generate more employment, or will higher GDP growth be required?\"and \"Will the current pattern of job creation-with much of the region’s workforce employed by the public sector-need to change?\"",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2017,
+    "Value": null,
+    "Unit": null,
+    "RawText": "The population of the Middle East and North Africa is one of the fastest growing in the world, but jobs have not grown as fast as the region’s workforce. This paper addresses questions such as\"Can current GDP growth generate more employment, or will higher GDP growth be required?\"and \"Will the current pattern of job creation-with much of the region’s workforce employed by the public sector-need to change?\"",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2017,
+    "Value": null,
+    "Unit": null,
+    "RawText": "This book brings together recent IMF research on how the Middle East and North African countries are grappling with various macroeconomic challenges. It rigorously analyzes policy alternatives for a range of relevant topics, including the implications of changing demographic trends for growth and unemployment, determinants of inflation, financial-sector reform and Islamic banking, fiscal sustainability in oil-dependent economies, exchange rate and trade arrangements, and impediments to foreign direct investment. The book’s overall theme-self-sustaining and faster growth can be achieved through comprehensive structural reforms and closer collaboration between the region’s policymakers and the international community.",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2017,
+    "Value": null,
+    "Unit": null,
+    "RawText": "BOOK;exchange rate;market;SDR zone;EU imports;EU association agreement;core deficit;GCC country;Exchange rates;Tariffs;Exports;Real exchange rates;Imports;Middle East;North Africa;Maghreb;East Asia;Western Hemisphere",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2017,
+    "Value": 1.0,
+    "Unit": null,
+    "RawText": "In the Summer of 1998, the Executive Board discussed a set of three papers prepared by the staff that focused on the likey impact of EMU on selected non-EU countries. In recognition of the contribution these papers could make to the literature and discussion of EMU, the Board requested that this collection of papers be published. This Occasional Paper presents the three papers in one volume Chapter 1 provides an analysis of the likely impact of EMU on three regions: Central and Eastern Europe, the Mediterranean Basin, and the African CFA zone. Chapter 2 focuses on the trade and financial effects of EMU on selected transition and Mediterranean countries. And Chapter 3 considers the possible implications of EMU for the Middle East and North Africa region.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2017,
+    "Value": null,
+    "Unit": null,
+    "RawText": "OP;MENA country;euro;CEE country;euro area;U.S. dollar;EU country;long-term debt;EU market;Exports;Currencies;Credit ratings;Stock markets;Europe;Central and Eastern Europe;Maghreb;Eastern Europe;Global",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2017,
+    "Value": null,
+    "Unit": null,
+    "RawText": "BOOK;government;country;economic reform;The Fund;structural adjustment;privatization policy;reform program;land value;per capita income;Social assistance spending;Privatization;Employment;Eastern Europe;Middle East;East Asia;Asia and Pacific;Global",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2025,
+    "Value": null,
+    "Unit": null,
+    "RawText": "International Monetary Fund Copyright © 2010-2025. All Rights Reserved.",
+    "Confidence": 100
+  }
+]

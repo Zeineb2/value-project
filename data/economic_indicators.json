@@ -1,0 +1,106 @@
+[
+    {
+        "Canonical Name": "Gross Domestic Product (GDP) at market prices",
+        "Aliases": [
+            "PIB",
+            "Produit Intérieur Brut",
+            "GDP",
+            "PIB au prix du marché",
+            "Compte de la nation",
+            "Croissance économique",
+            "Taux de croissance économique"
+        ],
+        "Unit": "Millions Dinars (MD)",
+        "Time Scope": "2018–2025"
+    },
+    {
+        "Canonical Name": "Net Factor Income from Abroad",
+        "Aliases": [
+            "Revenus nets de l’étranger",
+            "Revenus des facteurs reçus de l’extérieur",
+            "Net income from abroad"
+        ],
+        "Unit": "Millions Dinars (MD)",
+        "Time Scope": "2018–2025"
+    },
+    {
+        "Canonical Name": "National Income",
+        "Aliases": [
+            "Revenu national",
+            "National income",
+            "RN"
+        ],
+        "Unit": "MD",
+        "Time Scope": "2018–2025"
+    },
+    {
+        "Canonical Name": "Net Current Transfers from Abroad",
+        "Aliases": [
+            "Autres transferts courants extérieurs nets",
+            "Transferts nets de l’extérieur"
+        ],
+        "Unit": "MD",
+        "Time Scope": "2018–2025"
+    },
+    {
+        "Canonical Name": "Gross National Disposable Income",
+        "Aliases": [
+            "Revenu National Disponible Brut",
+            "RNDB",
+            "Gross national income available"
+        ],
+        "Unit": "MD",
+        "Time Scope": "2018–2025"
+    },
+    {
+        "Canonical Name": "Net National Income",
+        "Aliases": [
+            "Revenu National Net",
+            "RNN"
+        ],
+        "Unit": "MD",
+        "Time Scope": "2018–2025"
+    },
+    {
+        "Canonical Name": "Final Consumption",
+        "Aliases": [
+            "Consommation finale",
+            "Dépenses de consommation finale"
+        ],
+        "Unit": "MD",
+        "Time Scope": "2018–2025"
+    },
+    {
+        "Canonical Name": "Inflation (Consumer Price Index)",
+        "Aliases": [
+            "Indice des prix à la consommation (IPC)",
+            "CPI",
+            "Consumer Price Index",
+            "IPC (base 2015)",
+            "TAUX D'INFLATION",
+            "Taux d'inflation",
+            "Indice des Prix à la Consommation familiale"
+        ],
+        "Unit": "Index (2015 = 100)",
+        "Time Scope": "2018–2025"
+    },
+    {
+        "Canonical Name": "Gross National Saving",
+        "Aliases": [
+            "Épargne nationale brute",
+            "National saving",
+            "GNS"
+        ],
+        "Unit": "MD or % of GDP",
+        "Time Scope": "2018–2025"
+    },
+    {
+        "Canonical Name": "Gross Disposable Income of Households",
+        "Aliases": [
+            "Revenu disponible brut des ménages",
+            "Household Disposable Income"
+        ],
+        "Unit": "MD",
+        "Time Scope": "2018–2025"
+    }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "Indicator": "Inflation (Consumer Price Index)",
+    "Year": 2015,
+    "Value": 100.0,
+    "Unit": null,
+    "RawText": "Household Consumer price index per month level - CPI (2015 = 100)",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Inflation (Consumer Price Index)",
+    "Year": 2015,
+    "Value": 100.0,
+    "Unit": null,
+    "RawText": "Household Consumer price index per year level - CPI (2015 = 100)",
+    "Confidence": 100
+  }
+]

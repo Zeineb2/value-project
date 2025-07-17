@@ -1,0 +1,1007 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    
+        
+        
+            <script defer="defer" type="text/javascript" src="https://rum.hlx.page/.rum/@adobe/helix-rum-js@%5E2/dist/rum-standalone.js" data-routing="env=prod,tier=publish,ams=Adobe"></script>
+<link rel="preconnect" href="https://assets.adobedtm.com/" crossorigin="">
+<link rel="preconnect" href="https://s7d1.scene7.com/" crossorigin="">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link rel="preconnect" href="https://data360api.worldbank.org/" crossorigin="">
+<link rel="preconnect" href="https://extdataportal.worldbank.org/" crossorigin="">
+
+        
+    
+    
+ 	
+	
+    <meta name="template" content="country-detail">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+
+    
+    
+   <meta name="robots" content="index, follow">
+   
+      <meta property="og:type" content="website">
+   
+   
+      <meta property="og:site_name" content="World Bank Data360">
+   
+   
+   
+   
+      <meta property="og:url" content="https://data360.worldbank.org/en/economy/TUN">
+   
+    
+      <meta property="og:image" content="https://s7d1.scene7.com/is/image/wbcollab/social-share-1?qlt=90&amp;resMode=sharp2&amp;fmt=webp">
+   
+
+   <!-- Twitter metadata -->
+   
+      <meta name="twitter:card" content="summary">
+   
+   
+      <meta name="twitter:site" content="WorldBank">
+   
+   
+      <meta name="twitter:creator" content="WorldBank">
+   
+   
+   
+   
+      <meta name="twitter:image" content="https://s7d1.scene7.com/is/image/wbcollab/social-share-1?qlt=90&amp;resMode=sharp2&amp;fmt=webp">
+   
+
+    
+<meta name="keywords" content="">
+
+<link rel="canonical" href="https://data360.worldbank.org/en/economy/TUN">
+
+
+    
+    
+    
+<link rel="stylesheet" href="/etc.clientlibs/datatopics/clientlibs/clientlib-base.css" type="text/css">
+
+
+
+
+
+    
+<link rel="stylesheet" href="/etc.clientlibs/datatopics/clientlibs/clientlib-site-publish.css" type="text/css">
+
+
+
+ <link rel="shortcut icon" href="/content/dam/wbr-redesign/logos/wbg-favicon.png" type="image/png">
+    
+    
+    
+
+    
+
+    
+    <script src="/etc.clientlibs/datatopics/clientlibs/clientlib-vendor/jquery.js"></script>
+<script src="/etc.clientlibs/datatopics/clientlibs/clientlib-vendor/popper.js"></script>
+<script src="/etc.clientlibs/datatopics/clientlibs/clientlib-vendor/bootstrap.js"></script>
+
+
+    
+    <link rel="stylesheet" href="/etc.clientlibs/datatopics/clientlibs/clientlib-site-author-data360.css" type="text/css">
+
+
+    
+    
+
+    
+    
+    
+
+    
+
+    
+<script>
+    var wbgData = wbgData || {};
+    var pageName = ":data360:en:economy";
+    var title = document.title.replace(/\|.*/, "").trim();
+    var regex = /indicator|countries|regions|topics/;
+    var subsectionP3 = regex.test(pageName) ? title : "";
+
+    wbgData.page = {
+        pageInfo: {
+            pageName: ":data360:en:economy",
+            pageCategory: "content page",
+            pageUid: "32be514e-7e6c-4141-beee-b222acf00fdd",
+            pageFirstPub: "",
+            pageLastMod: "06-09-2025",
+            author: "",
+            topicTag: "",
+            subtopicTag: "",
+            contentType: "country page",
+            channel: "dec data360 ext",
+            webpackage: ""
+        },
+        sectionInfo: {
+            siteSection: "data360",
+            subsectionP2: "Economy",
+            subsectionP3: subsectionP3,
+            subsectionP4: "",
+            subsectionP5: "",
+        }
+    }
+    wbgData.site = {
+        siteInfo: {
+            siteLanguage: "en",
+            siteCountry: "",
+            siteEnv: "prod",
+            siteType: "data360",
+            siteRegion: "",
+            userIpaddressType: "10.47.0.33",
+        },
+        techInfo: {
+            cmsType: "AEM",
+            bussVPUnit: "DEC",
+            bussUnit: "DECDG",
+            bussUserGroup: "external",
+            bussAgency: "IBRD",
+        },
+    }
+
+</script>
+
+<script>
+
+    // Check if the 'usertype' cookie exists
+    var userTypeCookie = getCookie("usertype");
+
+    // If the cookie exists and has a value, set the user type from the cookie
+    if (userTypeCookie) {
+        wbgData.userType = userTypeCookie;
+
+        // Assuming _satellite is globally available for tracking
+        _satellite.track("dynamicdata");
+        console.log("after track");
+    } else {
+        // If the cookie doesn't exist, make an HTTP call to determine the user type
+        var xhr = new XMLHttpRequest();
+        xhr.open("GET", "https://wwwstg.worldbank.org/wbg/aem/service/meetings/checkinternal", true);
+        xhr.timeout = 1000;
+
+        xhr.onreadystatechange = function() {
+            if (xhr.readyState === XMLHttpRequest.DONE) {
+                if (xhr.status === 200) {
+                    var response = xhr.responseText;
+                    wbgData.userType = "internal";
+
+                    var currentDate = new Date();
+                    currentDate.setFullYear(currentDate.getFullYear() + 50); // 50 years from now
+                    var expires = currentDate.toUTCString();
+
+                    // Set the 'usertype' cookie
+                    document.cookie = "usertype=internal; expires=" + expires + "; path=/";
+
+                    // Assuming _satellite is globally available for tracking
+                    _satellite.track("dynamicdata");
+                } else if (xhr.status === 400) {
+                    // Handle 400 response
+                    document.cookie = "usertype=external; expires=" + expires + "; path=/";
+
+                    // Assuming _satellite is globally available for tracking
+                    _satellite.track("dynamicdata");
+                } else {
+                    // Handle other response statuses
+                    document.cookie = "usertype=external; expires=" + expires + "; path=/";
+
+                    // Assuming _satellite is globally available for tracking
+                    _satellite.track("dynamicdata");
+                }
+            }
+        };
+
+        xhr.ontimeout = function() {
+            // Handle timeout
+        };
+
+        xhr.onerror = function() {
+            // Handle error
+        };
+
+        xhr.send();
+    }
+
+    // Function to get cookie value by name
+    function getCookie(name) {
+        var cookies = document.cookie.split(';');
+        for (var i = 0; i < cookies.length; i++) {
+            var cookie = cookies[i].trim();
+            if (cookie.startsWith(name + '=')) {
+                return cookie.substring(name.length + 1);
+            }
+        }
+        return null;
+    }
+
+
+</script>
+<script src="https://assets.adobedtm.com/223f6e2cf7c9/3eb6c9b72a93/launch-7bc0cdc67098.min.js" async=""></script>
+
+<script>
+
+    function getCookie(name) {
+        var match = document.cookie.match(new RegExp('(^| )' + name + '=([^;]+)'));
+        if (match) return match[2];
+        return null;
+    }
+
+
+    var dataplayground = false;
+
+    if(getCookie('dataplayground') == 'true'){
+
+        dataplayground =true;
+    }
+
+    targetPageParams = function() {
+        return {
+            "dataplayground": dataplayground
+        };
+    };
+
+</script>
+    
+
+
+<script charset="utf-8" data-webpack="data360-data:chunk-3488" src="/etc.clientlibs/datasites-spa/clientlibs/clientlib-data360-data/resources/static/js/3488.79c25b4a.chunk.js"></script><script charset="utf-8" data-webpack="data360-data:chunk-5001" src="/etc.clientlibs/datasites-spa/clientlibs/clientlib-data360-data/resources/static/js/5001.9e6db61b.chunk.js"></script><script charset="utf-8" data-webpack="data360-data:chunk-2382" src="/etc.clientlibs/datasites-spa/clientlibs/clientlib-data360-data/resources/static/js/2382.de4a7660.chunk.js"></script><script charset="utf-8" data-webpack="data360-data:chunk-5316" src="/etc.clientlibs/datasites-spa/clientlibs/clientlib-data360-data/resources/static/js/5316.6a8ee0c5.chunk.js"></script><script charset="utf-8" data-webpack="data360-data:chunk-4549" src="/etc.clientlibs/datasites-spa/clientlibs/clientlib-data360-data/resources/static/js/4549.fa6ed6bf.chunk.js"></script><script charset="utf-8" data-webpack="data360-data:chunk-5358" src="/etc.clientlibs/datasites-spa/clientlibs/clientlib-data360-data/resources/static/js/5358.df6ab8b2.chunk.js"></script><script charset="utf-8" data-webpack="data360-data:chunk-1606" src="/etc.clientlibs/datasites-spa/clientlibs/clientlib-data360-data/resources/static/js/1606.52c3574a.chunk.js"></script><script charset="utf-8" data-webpack="data360-data:chunk-9258" src="/etc.clientlibs/datasites-spa/clientlibs/clientlib-data360-data/resources/static/js/9258.00d4ef18.chunk.js"></script><script charset="utf-8" data-webpack="data360-data:chunk-7489" src="/etc.clientlibs/datasites-spa/clientlibs/clientlib-data360-data/resources/static/js/7489.4776c6c8.chunk.js"></script><script charset="utf-8" data-webpack="data360-data:chunk-3322" src="/etc.clientlibs/datasites-spa/clientlibs/clientlib-data360-data/resources/static/js/3322.c392ebdd.chunk.js"></script><script charset="utf-8" data-webpack="data360-data:chunk-197" src="/etc.clientlibs/datasites-spa/clientlibs/clientlib-data360-data/resources/static/js/197.e1c02817.chunk.js"></script><script charset="utf-8" data-webpack="data360-data:chunk-2806" src="/etc.clientlibs/datasites-spa/clientlibs/clientlib-data360-data/resources/static/js/2806.bff64bad.chunk.js"></script><script src="https://assets.adobedtm.com/223f6e2cf7c9/3eb6c9b72a93/d7b052282e61/EXd03e8106d1f243db980e918be6e67c79-libraryCode_source.min.js" async=""></script><script src="https://az416426.vo.msecnd.net/scripts/a/ai.0.js"></script></head>
+    <body class="page-static page basicpage" id="page-static-51234b200e" data-cmp-link-accessibility-enabled="" data-cmp-link-accessibility-text="opens in a new tab">
+        
+        
+        
+            
+
+
+
+
+            
+<div class="root container responsivegrid">
+
+    
+    <div id="container-56fd4c4f6f" class="cmp-container">
+        
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <header class="experiencefragment lp__navbar lp__navbar_default aem-GridColumn aem-GridColumn--default--12">
+<div id="experiencefragment-41866fa708" class="cmp-experiencefragment cmp-experiencefragment--static-header">
+
+
+    
+    <div id="container-81ad5dd3ee" class="cmp-container" role="header">
+        
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="container responsivegrid full-row-gray-components-8 aem-GridColumn aem-GridColumn--default--12">
+
+    
+    <div id="container-ab647c5b24" class="cmp-container">
+        
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="container responsivegrid touchui-container aem-GridColumn aem-GridColumn--default--12">
+
+    
+    <div id="container-4232cbad72" class="cmp-container">
+        
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="text tui_text_sm aem-GridColumn aem-GridColumn--default--12">
+<div id="text-aaf12f383a" class="cmp-text">
+    <p style="text-align: center;"><b>We're in Beta!&nbsp;</b>Help us improve by sharing your&nbsp;<a href="https://forms.office.com/pages/responsepage.aspx?id=wP6iMWsmZ0y1bieW2PWcNtzgE_JnswRPpVb_Jlx7R1xUQThKVzJNN01SMkU1TDBaN0UzVDQwMUVIMi4u&amp;route=shorturl">feedback</a></p>
+
+</div>
+
+    
+
+</div>
+
+    
+</div>
+
+    </div>
+
+    
+</div>
+
+    
+</div>
+
+    </div>
+
+    
+</div>
+<div class="container responsivegrid aem-GridColumn aem-GridColumn--default--12">
+
+    
+    <div id="container-fa1d06e7c6" class="cmp-container">
+        
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="container responsivegrid touchui-container aem-GridColumn aem-GridColumn--default--12">
+
+    
+    <div id="container-30a610b695" class="cmp-container">
+        
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="headerlogosection aem-GridColumn aem-GridColumn--default--12">
+	
+    
+
+	<a tabindex="0" id="skip-to-main-content" class="visually-hidden focusable" href="#main">Skip to Main Content</a>
+	<div class="lp__navbar_header">
+		<a href="https://www.worldbank.org/en/home" class="lp__navbar_brand hidden-xs" aria-current="page"><img title="World Bank logo" alt="World Bank logo" src="/content/dam/sites/data/data360/img/logo/Logo.svg" loading="eager" class="img-responsive"> </a>
+		<a class="lp__navbar_brand hidden-lg hidden-md hidden-sm" href="https://www.worldbank.org/en/home" aria-current="page">
+			<img alt="The World Bank logo" class="img-responsive" src="/content/dam/datatopics/globe.svg" loading="eager" title="The World Bank logo">
+		</a>
+		<div class="lp__navbar_text"><a href="https://data.worldbank.org">Data 360</a></div>
+	</div><!-- End Logo Section -->
+    
+	<div class="tui__search_wrapper tui__primary_search hidden-sm hidden-xs" id="global-search-section-configure" indicatorpageredirectionurl="/en/indicator" countrypageredirectionurl="/en/economy" searchlistingpageurl="/en/search" datasetpageredirectionurl="/en/dataset" countryapiendpoint="https://extdataportal.worldbank.org/api/data360/metadata/country" codelistapiendpoint="https://extdataportal.worldbank.org/api/data360/metadata/codelist" searchapiurl="https://data360api.worldbank.org/data360/searchv2" searchapikey="62c796020c084133bbbf95447c0d7b9f">
+		<form class="tui__input_group" name="searchbox" action="" onsubmit="" method="post">
+			<input type="search" placeholder="Search" class="search-input-field" name="qterm" id="search-Keyword" aria-label="Keyword examples" autocomplete="off">
+			<button id="wbData-clear" class="wbData-clear close-btn" type="reset" value="Reset" aria-label="delete search term" style="display: none;"><span class="sr-only">search</span></button>
+			<button type="submit" title="Search" class="tui__submit_icon"><span class="sr-only" aria-hidden="true">Search button</span></button>
+			<input type="hidden" name="lang_exact" value="English">
+		</form>
+	</div>
+
+<button type="button" class="lp__navbar_toggle collapsed" data-toggle="collapse" data-target="#bpp-collapsedContent" aria-expanded="false" aria-controls="menuItems" aria-label="menu">
+</button></div>
+
+    
+</div>
+
+    </div>
+
+    
+</div>
+
+    
+</div>
+
+    </div>
+
+    
+</div>
+<div class="container responsivegrid bg__blue aem-GridColumn aem-GridColumn--default--12">
+
+    
+    <div id="container-0135f5638d" class="cmp-container">
+        
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="container responsivegrid touchui-container lp__navbar_sticky aem-GridColumn aem-GridColumn--default--12">
+
+    
+    <div id="container-d4573a0419" class="cmp-container">
+        
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="headernavigation aem-GridColumn aem-GridColumn--default--12">
+   
+    
+
+
+   
+      <div class="lp__navbar_collapse collapse" id="bpp-collapsedContent" data-api-url="https://data360files.worldbank.org/data360-data/hierarchy/HCL_TOPICS_D360.json">
+         <nav>
+            <div class="tui__search_wrapper tui__primary_search hidden-lg hidden-md">
+               <form class="tui__input_group" name="searchbox" action="" onsubmit="" method="post">
+                  <input type="search" placeholder="Search" class="search-input-field" name="qterm" id="m-search-Keyword" aria-label="Keyword examples" autocomplete="off">
+                  <button id="wbData-clear" class="wbData-clear close-btn" type="reset" value="Reset" aria-label="delete search term" style="display: none;">
+                  <span class="sr-only">search</span>
+                  </button>
+                  <button type="submit" title="Search" class="tui__submit_icon">
+                  <span class="sr-only" aria-hidden="true">Search button</span>
+                  </button>
+                  <input type="hidden" name="lang_exact" value="English">
+               </form>
+            </div>
+            
+               
+               
+                  <ul class="lp__navbar_nav">
+                     <li class="lp__navbar_list collapsible">
+                        
+                        
+                           <a class="lp__navbar_listitem " href="/en/home">Home</a>
+                        
+                     </li>
+                  </ul>
+               
+            
+               
+               
+                  <ul class="lp__navbar_nav">
+                     <li class="lp__navbar_list collapsible">
+                        
+                        
+                           <a class="lp__navbar_listitem active" href="/en/economies">Economies</a>
+                        
+                     </li>
+                  </ul>
+               
+            
+               
+                    
+                  <ul class="menubar-navigation lp__navbar_nav" role="menubar">
+                     <li role="none" class="lp__navbar_list collapsible">
+                        
+                           <a class="lp__navbar_listitem " aria-haspopup="true" aria-expanded="false" role="menuitem">Themes</a>
+                           <ul role="menu" class="tui__megamenu_dropdown">
+                              <li class="tui__megamenu_list" role="none">
+                                 <a class="tui__megamenu_item" data-title="People" href="/en/theme/people" role="menuitem" aria-haspopup="true" aria-expanded="false">People</a>
+                                 <ul role="menu" class="tui__submenu" aria-label="People">
+                                    <li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/theme/people">View Theme Profile</a></li>
+                                     <div class="topic-menu-placeholder" data-title="People"><li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/people/education">Education</a></li><li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/people/gender">Gender</a></li><li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/people/health-nutrition--population">Health, Nutrition &amp; Population</a></li><li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/people/social-protection">Social Protection</a></li></div>
+                                    <!--<sly data-sly-list.topicmenu="">
+                                       <li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href=""></a></li>
+                                    </sly>-->
+                                 </ul>
+                              </li>
+                           
+                              <li class="tui__megamenu_list" role="none">
+                                 <a class="tui__megamenu_item" data-title="Prosperity" href="/en/theme/prosperity" role="menuitem" aria-haspopup="true" aria-expanded="false">Prosperity</a>
+                                 <ul role="menu" class="tui__submenu" aria-label="Prosperity">
+                                    <li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/theme/prosperity">View Theme Profile</a></li>
+                                     <div class="topic-menu-placeholder" data-title="Prosperity"><li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/prosperity/economic-policy">Economic Policy</a></li><li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/prosperity/finance">Finance</a></li><li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/prosperity/institutions">Institutions</a></li><li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/prosperity/poverty">Poverty</a></li><li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/prosperity/trade-investment-and-competitiveness">Trade, Investment and Competitiveness</a></li></div>
+                                    <!--<sly data-sly-list.topicmenu="">
+                                       <li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href=""></a></li>
+                                    </sly>-->
+                                 </ul>
+                              </li>
+                           
+                              <li class="tui__megamenu_list" role="none">
+                                 <a class="tui__megamenu_item" data-title="Planet" href="/en/theme/planet" role="menuitem" aria-haspopup="true" aria-expanded="false">Planet</a>
+                                 <ul role="menu" class="tui__submenu" aria-label="Planet">
+                                    <li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/theme/planet">View Theme Profile</a></li>
+                                     <div class="topic-menu-placeholder" data-title="Planet"><li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/planet/agriculture-and-food">Agriculture and Food</a></li><li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/planet/climate-change">Climate Change</a></li><li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/planet/environment">Environment</a></li><li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/planet/social-sustainability">Social Sustainability</a></li><li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/planet/water">Water</a></li></div>
+                                    <!--<sly data-sly-list.topicmenu="">
+                                       <li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href=""></a></li>
+                                    </sly>-->
+                                 </ul>
+                              </li>
+                           
+                              <li class="tui__megamenu_list" role="none">
+                                 <a class="tui__megamenu_item" data-title="Infrastructure" href="/en/theme/infrastructure" role="menuitem" aria-haspopup="true" aria-expanded="false">Infrastructure</a>
+                                 <ul role="menu" class="tui__submenu" aria-label="Infrastructure">
+                                    <li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/theme/infrastructure">View Theme Profile</a></li>
+                                     <div class="topic-menu-placeholder" data-title="Infrastructure"><li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/infrastructure/energy--extractives">Energy &amp; Extractives</a></li><li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/infrastructure/global-infrastructure-finance">Global Infrastructure Finance</a></li><li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/infrastructure/transport">Transport</a></li><li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/infrastructure/urban-resilience-and-land">Urban, Resilience and Land</a></li></div>
+                                    <!--<sly data-sly-list.topicmenu="">
+                                       <li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href=""></a></li>
+                                    </sly>-->
+                                 </ul>
+                              </li>
+                           
+                              <li class="tui__megamenu_list" role="none">
+                                 <a class="tui__megamenu_item" data-title="Digital" href="/en/theme/digital" role="menuitem" aria-haspopup="true" aria-expanded="false">Digital</a>
+                                 <ul role="menu" class="tui__submenu" aria-label="Digital">
+                                    <li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/theme/digital">View Theme Profile</a></li>
+                                     <div class="topic-menu-placeholder" data-title="Digital"><li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/digital/connectivity">Connectivity</a></li><li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/digital/data-infrastructure">Data Infrastructure</a></li><li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/digital/cybersecurity">Cybersecurity</a></li><li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/digital/digital-industry-and-jobs">Digital Industry and Jobs</a></li><li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href="/en/digital/digital-services">Digital Services</a></li></div>
+                                    <!--<sly data-sly-list.topicmenu="">
+                                       <li class="tui__megamenu_sublist" role="none"><a class="tui__megamenu_subitem" role="menuitem" href=""></a></li>
+                                    </sly>-->
+                                 </ul>
+                              </li>
+                           </ul>
+                        
+                        
+                     </li>
+                  </ul>
+               
+               
+            
+               
+               
+                  <ul class="lp__navbar_nav">
+                     <li class="lp__navbar_list collapsible">
+                        
+                        
+                           <a class="lp__navbar_listitem " href="/en/search">Data &amp; Resources</a>
+                        
+                     </li>
+                  </ul>
+               
+            
+               
+               
+                  <ul class="lp__navbar_nav">
+                     <li class="lp__navbar_list collapsible">
+                        
+                           <a class="lp__navbar_listitem hover " role="button" aria-expanded="false">Analytics</a>
+                           <ul class="submenu">
+                              <li>
+                                 <a href="/en/analytics/country-analytics">Economy Analytics</a>
+                              </li>
+                           
+                              <li>
+                                 <a href="/en/analytics/global-reports">Global Reports</a>
+                              </li>
+                           
+                              <li>
+                                 <a href="/en/analytics/economy-factsheets">Economy Factsheets</a>
+                              </li>
+                           </ul>
+                        
+                        
+                     </li>
+                  </ul>
+               
+            
+               
+               
+                  <ul class="lp__navbar_nav">
+                     <li class="lp__navbar_list collapsible">
+                        
+                        
+                           <a class="lp__navbar_listitem " href="/en/custom-page">Custom Report</a>
+                        
+                     </li>
+                  </ul>
+               
+            
+               
+               
+                  <ul class="lp__navbar_nav">
+                     <li class="lp__navbar_list collapsible">
+                        
+                        
+                           <a class="lp__navbar_listitem " href="/en/api">API</a>
+                        
+                     </li>
+                  </ul>
+               
+            
+               
+               
+                  <ul class="lp__navbar_nav">
+                     <li class="lp__navbar_list collapsible">
+                        
+                        
+                           <a class="lp__navbar_listitem " href="/en/about">About</a>
+                        
+                     </li>
+                  </ul>
+               
+            
+         </nav>
+         <link rel="stylesheet" href="/etc.clientlibs/datatopics/components/genderdata/headernavigation/clientlibs/site.css" type="text/css">
+<script src="/etc.clientlibs/clientlibs/granite/jquery.js"></script>
+<script src="/etc.clientlibs/datatopics/components/genderdata/headernavigation/clientlibs/site.js"></script>
+<div class="login-button wbg-login">
+    <button id="login-button" aria-expanded="false" role="button" data-toggle="modal" data-target="#loginModal"><span><img alt="login" src="/content/dam/sites/data/data360/img/circle-user.png"></span>Login</button>
+</div>
+
+      </div>
+   
+</div>
+
+    
+</div>
+
+    </div>
+
+    
+</div>
+
+    
+</div>
+
+    </div>
+
+    
+</div>
+
+    
+</div>
+
+    </div>
+
+    
+</div>
+
+    
+</header>
+<div class="container responsivegrid aem-GridColumn aem-GridColumn--default--12">
+
+    
+    
+    
+    <div id="main" class="cmp-container" role="main">
+        
+        <div class="container responsivegrid full-row-gray-components-0 tui_banner_data360">
+
+    
+    <div id="container-c7f615e01e" class="cmp-container">
+        
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="datatopicsreactappapi parbase aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+    <link rel="stylesheet" href="/etc.clientlibs/datasites-spa/clientlibs/clientlib-data360-data.css" type="text/css">
+
+    
+
+
+
+<script>
+
+   var componentId = 'countryProfile';
+    var datatopicsJson = {};
+    datatopicsJson = {"brandSlug":"World Bank Data360","apiKeyValue":"62c796020c084133bbbf95447c0d7b9f","projectURL":"https://projects.worldbank.org/en/projects-operations/project-detail","pageTitle":"Economy","searchURLPublish":"/en/search","countryAllJsonURL":"https://wwwstg.worldbank.org/content/dam/sites/data/humancapital/api/country-all.json","searchURLAuthor":"/content/data/sites/data360/en/search","gdpDatasetId":"WB_WDI","hideMetaTitleDescription":"true","mode":"publish","gdpIndicatorID":"WB_WDI_NY_GDP_PCAP_CD","publishDatasetLink":"/en/dataset","topicRedirectURLPublish":"/en","populationDatasetId":"WB_WDI","selector":"TUN","endpointList":[{"apiEndpoint":"https://data360api.worldbank.org/data360/searchv2","endpointLabel":"metadata"},{"apiEndpoint":"https://extdataportal.worldbank.org/api/data360/metadata/codelist","endpointLabel":"codelist"},{"apiEndpoint":"https://extdataportal.worldbank.org/api/data360/metadata/country","endpointLabel":"grouping"},{"apiEndpoint":"https://extdataportal.worldbank.org/api/data360/metadata/disaggregation","endpointLabel":"disaggregation"},{"apiEndpoint":"https://extdataportal.worldbank.org/api/data360/data/indicator","endpointLabel":"data"},{"apiEndpoint":"https://data360files.worldbank.org/data360-data/hierarchy/HCL_TOPICS_D360.json","endpointLabel":"hierarchy"},{"apiEndpoint":"https://data360apiqa.worldbank.org/data360/indicator/datasets","endpointLabel":"datasets"},{"apiEndpoint":"https://extdataportal.worldbank.org/api/project/search/v3/projects","endpointLabel":"featuredprojects"}],"themeProfileURLPublish":"/en/theme","countryAnalyticsProfileURLAuthor":"/content/data/sites/data360/en/analytics/country-analytics/country-analytics-detail","countryAnalyticsProfileURLPublish":"/en/analytics/country-analytics","indicatorProfileURLPublish":"/en/indicator","indicatorProfileURLAuthor":"/content/data/sites/data360/en/indicator","apiKeyName":"Ocp-Apim-Subscription-Key","authorDatasetLink":"/content/data/sites/data360/en/dataset","dataSourceRedirectURLPublish":"/content/dam/sites/data/data360","dataSourceRedirectURLAuthor":"/content/dam/sites/data/data360","themeProfileURLAuthor":"/content/data/sites/data360/en/theme","breadcrumbLinks":[{"link":"/en/home","label":"Home","target":"_self"},{"link":"/en/economies","label":"Economies","target":"_self"}],"populationIndicatorId":"WB_WDI_SP_POP_TOTL","name":"countryProfile","noDataImageURL":"/content/dam/sites/data/data360/img/Search-icon-for-nodata.svg","topicRedirectURLAuthor":"/content/data/sites/data360/en","headerTitle":"Economy"};
+    //console.log(datatopicsJson);
+     var finalObject = finalObject || {};
+    if(datatopicsJson){
+        finalObject['datatopics.'+componentId] = datatopicsJson;
+        //console.log(finalObject);
+    }else {
+        console.error("formattedJsonString is undefined");
+    }
+
+</script>
+
+
+<div id="reactapp" class="root-selector" feature-name="countryProfile" root-name="reactapp"><div>Loading...</div></div>
+
+
+    <script src="/etc.clientlibs/datasites-spa/clientlibs/clientlib-data360-data.js"></script>
+     
+
+</div>
+
+    
+</div>
+
+    </div>
+
+    
+</div>
+
+        
+    </div>
+
+</div>
+<footer class="experiencefragment aem-GridColumn aem-GridColumn--default--12">
+<div id="experiencefragment-ba3f8a38ac" class="cmp-experiencefragment cmp-experiencefragment--static-footer">
+
+
+    
+    <div id="container-028652fae9" class="cmp-container">
+        
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="footer aem-GridColumn aem-GridColumn--default--12">
+
+    
+
+
+<div class="full-row-footer-components">
+    <div class="touchui-container">
+		<div class="aem-Grid">
+        <div class=" lp__footer_top aem-GridColumn--desktop--5 aem-GridColumn--default--5 aem-GridColumn--tablet--12 aem-GridColumn--phone--12">
+            <div class="lp__footer_menuitem">
+                <div class="aem-GridColumn--default--6 aem-GridColumn--desktop--6  aem-GridColumn--tablet--6 aem-GridColumn--phone--6 aem-GridColumn--xs--6">
+                    <ul>
+                        <li>
+                        	<a href="https://www.worldbank.org/en/about" target="_self">About</a>
+                        </li>
+<li>
+                        	<a href="https://data.worldbank.org/" target="_self">Data</a>
+                        </li>
+<li>
+                        	<a href="https://www.worldbank.org/en/research" target="_self">Research and Publications</a>
+                        </li>
+<li>
+                        	<a href="https://olc.worldbank.org/" target="_self">Learning</a>
+                        </li>
+
+                    </ul>
+                </div>
+                <div class="aem-GridColumn--default--6 aem-GridColumn--desktop--6  aem-GridColumn--tablet--6 aem-GridColumn--phone--6 aem-GridColumn--xs--6">
+                    <ul>
+                        <li>
+                        	<a href="https://www.worldbank.org/en/news" target="_self">News</a>
+                        </li>
+<li>
+                        	<a href="https://projects.worldbank.org/?lang=en" target="_self">Projects and Operations</a>
+                        </li>
+<li>
+                        	<a href="https://www.worldbank.org/en/where-we-work" target="_self">Economies</a>
+                        </li>
+<li>
+                        	<a href="https://www.worldbank.org/en/topic" target="_self">Topics</a>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <!-- End left column footer menu section -->
+        <div class="aem-GridColumn--desktop--7 aem-GridColumn--default--6 aem-GridColumn--tablet--12 aem-GridColumn--phone--12 footer_flex">
+            <hr class="visible-sm visible-xs visible-xxs">
+            <div class="aem-GridColumn--desktop--6  aem-GridColumn--default--6 aem-GridColumn--tablet--12 aem-GridColumn--phone--12">
+                <div class="lp__social_icon">
+                    <div class="h6" aria-hidden="true">FOLLOW US</div>
+                    <ul>
+                        <li>
+                            <a href="https://www.facebook.com/worldbank" target="_self" class="lp__socialimg" data-customlink="sm:footer" data-text="World Bank Facebook page">
+                           		<img src="/content/dam/worldbanklive/images/logo/fb.svg" loading="lazy" alt="World Bank Facebook page" class="img-responsive">
+                           	</a>
+                        </li>
+<li>
+                            <a href="https://www.twitter.com/worldbank" target="_self" class="lp__socialimg" data-customlink="sm:footer" data-text="World Bank x.com page">
+                           		<img src="/content/dam/worldbanklive/images/logo/twitter.svg" loading="lazy" alt="World Bank x.com page" class="img-responsive">
+                           	</a>
+                        </li>
+<li>
+                            <a href="https://www.linkedin.com/company/the-world-bank" target="_self" class="lp__socialimg" data-customlink="sm:footer" data-text="World Bank linkedln page">
+                           		<img src="/content/dam/worldbanklive/images/logo/linkedln.svg" loading="lazy" alt="World Bank linkedln page" class="img-responsive">
+                           	</a>
+                        </li>
+<li>
+                            <a href="https://instagram.com/worldbank/" target="_self" class="lp__socialimg" data-customlink="sm:footer" data-text="World Bank instagram page">
+                           		<img src="/content/dam/worldbanklive/images/logo/instagram.svg" loading="lazy" alt="World Bank instagram page" class="img-responsive">
+                           	</a>
+                        </li>
+<li>
+                            <a href="https://www.youtube.com/user/WorldBank" target="_self" class="lp__socialimg" data-customlink="sm:footer" data-text="World Bank youtube page">
+                           		<img src="/content/dam/worldbanklive/images/logo/youtube.svg" loading="lazy" alt="World Bank youtube page" class="img-responsive">
+                           	</a>
+                        </li>
+<li>
+                            <a href="https://www.flickr.com/photos/worldbank" target="_self" class="lp__socialimg" data-customlink="sm:footer" data-text="World Bank flickr page">
+                           		<img src="/content/dam/worldbanklive/images/logo/flickr.svg" loading="lazy" alt="World Bank flickr page" class="img-responsive">
+                           	</a>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+            <div class="aem-GridColumn--desktop--6  aem-GridColumn--default--6 aem-GridColumn--tablet--12 aem-GridColumn--phone--12 ">
+                <div class="lp__footer_newsletter">
+                    <div class="lp__footersearch_section">
+                        <div class="h6">NEWSLETTER</div>
+                        <a href="https://www.worldbank.org/en/newsletter-subscription?worldbankgroup=true&amp;email=&amp;subscribe.x=11&amp;subscribe.y=20" target="_self" class="lp__btn lp__newsletter_btn lp__solid_lightblue_btn lp__cta_btn" data-form="world bank group newsletters::newsletter">SUBSCRIBE HERE</a>
+                    </div>
+                </div>
+                <!-- Begin Language toggler -->
+                <div class="lp__dropdown lp-footer-lang-dropdown">
+                    <span class="lang-lable" id="sr-footertitle">This Site in:</span>
+                    <div class="lp-lang-toggler dropdown">
+                        <button type="button" class="lang-filter-label dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" id="lang-title" aria-labelledby="sr-footertitle lang-title">English</button>
+                        <ul class="dropdown-menu lp__dropdown_menu lp__secondary_dropdown_menu" aria-labelledby="sr-footertitle">
+                            <li lang="es">
+                            	<a class="dropdown-item" href="https://www.bancomundial.org" target="_self">Español</a>
+                            </li>
+<li lang="fr">
+                            	<a class="dropdown-item" href="https://www.banquemondiale.org" target="_self">Français</a>
+                            </li>
+<li lang="ar">
+                            	<a class="dropdown-item" href="https://www.albankaldawli.org" target="_self">عربي</a>
+                            </li>
+<li lang="ru">
+                            	<a class="dropdown-item" href="https://www.vsemirnyjbank.org" target="_self">Русский</a>
+                            </li>
+<li lang="zh">
+                            	<a class="dropdown-item" href="https://www.shihang.org" target="_self">中文</a>
+                            </li>
+
+                            <li>
+                            	<a class="dropdown-item" href="https://www.worldbank.org/en/language-resources" target="_self">View All</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- End Language toggler -->
+            </div>
+        </div>
+        <!-- End right column footer follow and newsletter section -->
+        <div class="aem-GridColumn--default--12 aem-GridColumn--desktop--12 aem-GridColumn--tablet--12  aem-GridColumn--phone--12">
+            <div class="lp__footer_bottom">
+                <div class="aem-GridColumn--desktop--7  aem-GridColumn--default--7 aem-GridColumn--tablet--7 aem-GridColumn--phone--12">
+                    <div class="lp__listinline">
+                        <ul>
+                            <li class="disclaimer">
+                            	<a href="https://www.worldbank.org/en/about/legal" target="_self">Legal</a>
+                            </li>
+<li class="disclaimer">
+                            	<a href="https://www.worldbank.org/en/about/legal/privacy-notice" target="_self">Privacy Notice</a>
+                            </li>
+<li class="disclaimer">
+                            	<a href="https://www.worldbank.org/en/who-we-are/site-accessibility" target="_self">Site Accessibility</a>
+                            </li>
+<li class="disclaimer">
+                            	<a href="https://www.worldbank.org/en/access-to-information" target="_self">Access to Information</a>
+                            </li>
+<li class="disclaimer">
+                            	<a href="https://www.worldbank.org/en/about/careers" target="_self">Jobs</a>
+                            </li>
+<li class="disclaimer">
+                            	<a href="https://www.worldbank.org/en/about/contacts" target="_self">Contact</a>
+                            </li>
+
+                        </ul>
+                    </div>
+                </div>
+                <!-- End disclaimer-->
+                <div class="aem-GridColumn--desktop--5  aem-GridColumn--default--5 aem-GridColumn--tablet--5 aem-GridColumn--phone--12">
+                    <div class="lp__footer_fraud">
+                        <ul>
+                            <li>
+                            	<a href="https://www.worldbank.org/en/about/legal/scams" target="_self">SCAM ALERT</a>
+                            </li>
+<li>
+                            	<a href="https://wbgcmsprod.microsoftcrmportals.com/en-US/anonymous-users/int-fraud-management/create-new-complaint/" target="_self">File a Complaint</a>
+                            </li>
+
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <!-- End disclaimer and copy right -->
+        </div>
+    </div>
+</div>
+</div>
+
+<div class="full-row-footer-black-components">
+    <div class="touchui-container">
+	<div class="aem-Grid">
+        <div class="lp__footer_bottom_left aem-GridColumn--desktop--6  aem-GridColumn--default--6 aem-GridColumn--tablet--12 aem-GridColumn--phone--12">
+            <div class="">
+                <ul>
+                    <li>
+                        <a href="https://www.worldbank.org/en/home" target="_self">
+                           	<img src="/content/dam/worldbanklive/images/logo/logo-wbg-footer-en.svg" loading="lazy" class="footer-logo" title="World Bank Group logo" alt="World Bank Group logo">
+                        </a>
+                    </li>
+                    <li>
+                       	<a class="lp__wbgpartnership" href="https://www.worldbank.org/en/who-we-are/ibrd" target="_self">IBRD</a>
+                    </li>
+<li>
+                       	<a class="lp__wbgpartnership" href="http://www.worldbank.org/ida" target="_self">IDA</a>
+                    </li>
+<li>
+                       	<a class="lp__wbgpartnership" href="https://www.ifc.org/" target="_self">IFC</a>
+                    </li>
+<li>
+                       	<a class="lp__wbgpartnership" href="https://www.miga.org/" target="_self">MIGA</a>
+                    </li>
+<li>
+                       	<a class="lp__wbgpartnership" href="https://icsid.worldbank.org/" target="_self">ICSID</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+        <!-- End logo and Wbg partnership -->
+        <div class="lp__copyright aem-GridColumn--desktop--6  aem-GridColumn--default--6 aem-GridColumn--tablet--12 aem-GridColumn--phone--12">
+            <div class="">
+                © 2025 The World Bank Group, All Rights Reserved.
+            </div>
+        </div>
+        <!-- End dropdown and fraud  -->
+</div>
+    </div>
+</div>
+
+</div>
+
+    
+</div>
+
+    </div>
+
+    
+</div>
+
+    
+</footer>
+
+    
+</div>
+
+    </div>
+
+    
+</div>
+
+
+
+<script type="text/javascript">
+    var appInsights=window.appInsights||function(a){
+        function b(a){c[a]=function(){var b=arguments;c.queue.push(function(){c[a].apply(c,b)})}}var c={config:a},d=document,e=window;setTimeout(function(){var b=d.createElement("script");b.src=a.url||"https://az416426.vo.msecnd.net/scripts/a/ai.0.js",d.getElementsByTagName("script")[0].parentNode.appendChild(b)});try{c.cookie=d.cookie}catch(a){}c.queue=[];for(var f=["Event","Exception","Metric","PageView","Trace","Dependency"];f.length;)b("track"+f.pop());if(b("setAuthenticatedUserContext"),b("clearAuthenticatedUserContext"),b("startTrackEvent"),b("stopTrackEvent"),b("startTrackPage"),b("stopTrackPage"),b("flush"),!a.disableExceptionTracking){f="onerror",b("_"+f);var g=e[f];e[f]=function(a,b,d,e,h){var i=g&&g(a,b,d,e,h);return!0!==i&&c["_"+f](a,b,d,e,h),i}}return c
+    }({
+        instrumentationKey:"2ddee9f8-57ef-4c0e-8810-a2f743116654"
+    });
+
+    window.appInsights=appInsights,appInsights.queue&&0===appInsights.queue.length&&appInsights.trackPageView();
+</script>
+
+
+
+
+
+
+
+    <div class="feedbackbutton parbase section">
+        <div class="floating-bars">
+            <button type="button" class="feedback-btn" onclick="window.open('https://forms.office.com/pages/responsepage.aspx?id=wP6iMWsmZ0y1bieW2PWcNtzgE_JnswRPpVb_Jlx7R1xUQThKVzJNN01SMkU1TDBaN0UzVDQwMUVIMi4u&amp;route=shorturl', '_blank')" id="feedbut1">
+                Feedback Survey
+            </button>
+        </div>
+
+    </div>
+
+
+
+            
+    
+    <script src="/etc.clientlibs/datatopics/clientlibs/clientlib-site-author-data360.js"></script>
+
+
+    
+    
+    
+<script src="/etc.clientlibs/core/wcm/components/commons/site/clientlibs/container.js"></script>
+<script src="/etc.clientlibs/core/wcm/components/commons/site/clientlibs/utils.js"></script>
+<script src="/etc.clientlibs/core/wcm/components/commons/site/clientlibs/imageDynamicMedia.js"></script>
+<script src="/etc.clientlibs/clientlibs/granite/jquery/granite/csrf.js"></script>
+<script src="/etc.clientlibs/datatopics/clientlibs/clientlib-base.js"></script>
+
+
+
+
+    
+
+    
+
+    
+    
+
+        
+    
+
+</body></html>

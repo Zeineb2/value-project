@@ -1,0 +1,129 @@
+HumanCapitalProject-October2020
+Tunisia
+HumanCapitalIndex2020
+ThisbriefprovidesanupdatetotheHumanCapitalIndex(HCI).Firstlaunchedin2018,theHCImeasurestheamountofhumancapitalthatachild
+borntodaycanexpecttoattainbyage18.Itconveystheproductivityofthenextgenerationofworkerscomparedtoabenchmarkofcompleteeducation
+andfullhealth. Worldwideachildbornin2020canexpect,onaverage,tobe56percentasproductiveasshecouldbewhenshegrowsup. Alldata
+representthestatusofcountriespre-COVID-19.
+THEHUMANCAPITALINDEX
+HumanCapitalIndex. AchildborninTunisiatodaywillbe52percentasproductivewhenshegrowsupasshecouldbeifsheenjoyedcomplete
+educationandfullhealth. ThisislowerthantheaverageforMiddleEast&NorthAfricaregionbuthigherthantheaverageforLowermiddleincome
+countries. Between2010and2020,theHCIvalueforTunisiadecreasedfrom0.53to0.52. Figure1showshowtheHCIandeachofthecomponents
+evolvedovertime.
+• ProbabilityofSurvivaltoAge5.98outof100childrenborninTunisia
+survivetoage5. Figure 1. HCI and Components
+• ExpectedYearsofSchool.InTunisia,achildwhostartsschoolatage4
+Human Capital Index
+canexpecttocomplete10.6yearsofschoolbyher18thbirthday.
+• HarmonizedTestScores.StudentsinTunisiascore384onascalewhere
+.2 .4 .6 .8 1
+625representsadvancedattainmentand300representsminimumat-
+tainment.
+Probability of Survival to Age 5
+• Learning-adjustedYearsofSchool.Factoringinwhatchildrenactually
+learn,expectedyearsofschoolisonly6.5years.
+.85 .9 .95 1
+• AdultSurvivalRate.AcrossTunisia,91percentof15-yearoldswillsur-
+viveuntilage60.Thisstatisticisaproxyfortherangeofhealthrisksthat
+Expected Years of School
+achildborntodaywouldexperienceasanadultundercurrentcondi-
+tions.
+4 6 8 10 12 14
+• HealthyGrowth(NotStuntedRate). 92 out of 100 children are not
+stunted. 8outof100childrenarestunted,andsoareatriskofcogni-
+Harmonized Test Scores
+tiveandphysicallimitationsthatcanlastalifetime.
+DIFFERENCESINHCIACROSSGENDERANDSOCIO-ECONOMICGROUPS 300 400 500 625
+InTunisia,theHCIforgirlsishigherthanforboys. Table1showsgender
+disaggregationforeachoftheHCIcomponents. Learning-adjusted Years of School
+In Tunisia, there are not sufficient data to disaggregate HCI by socio-
+economicgroups. 2 4 6 8 10 12 14
+Adult Survival Rate
+Table1.HCIbyGenderandSocio-economicGroup
+.5 .6 .7 .8 .9 1
+Component Boys Girls Overall
+Fraction of Children Under 5 Not Stunted
+HCI 0.50 0.54 0.52
+SurvivaltoAge5 0.98 0.98 0.98
+ExpectedYearsofSchool 10.0 11.2 10.6 .4 .6 .8 1
+HarmonizedTestScores 381 386 384
+Learning-adjustedYearsofSchool 6.1 6.9 6.5 Note:
+AdultSurvivalRate 0.89 0.93 0.91 - Large circle represents Tunisia in 2020
+NotStuntedRate 0.92 0.91 0.92 - Diamond represents Tunisia in 2010
+- Small circles represent other countries
+HCIRatio(richest/poorest20percent) - - Lines and color of circles indicate quartiles of the distribution
+FormoreonsocioeconomicdisaggregatedHCI,pleasevisit
+https://www.worldbank.org/en/publication/human-capital/brief/
+insights-from-disaggregating-the-human-capital-index
+PROTECT AND INVEST in people
+HumanCapitalProject-October2020
+Despiterecentprogress,countriesintheMiddleEast&NorthAfricacoulddomuchmoretoimprovethestateofhumancapital,itsutilization,and
+genderequality.Thisrequiresadequate,efficient,andeffectivepublicinvestmenttoimprovehealthandeducationoutcomes,increaseemploymentof
+womenandyouthtobetterutilizeexistinghumancapital,andstrengthensocialprotectionsystemstohelpallpeoplereachtheirfullpotential.
+DOMESTICRESOURCEUTILIZATIONANDMOBILIZATION • RoadTrafficDeaths. InTunisia, forevery100,000people, 23people
+(2016)dieduetoroadtrafficinjury.Thisishigherthanboththeaverage
+• HealthSpending.Tunisiaspends4.2percent(2017)ofitsGDPinpub-
+foritsregion(17)andtheaverageforitsincomegroup(20).
+licspendingonhealth. Thisishigherthanboththeregionalaverage
+(3.4%)andtheaverageforitsincomegroup(2.8%). 18percent(2015)
+• InternetConnectivity. InTunisia,67percent(2019)ofthepopulation
+ofthepopulationincurscatastrophichealthexpendituremeasuredas
+usestheinternet.Thisislowerthantheaverageforitsregion(72%)but
+out-of-pocketspendingexceeding10%ofhouseholdconsumptionor
+higherthantheaverageforitsincomegroup(34%).
+income.
+• EducationSpending. Tunisiaspends6.6percent(2015)ofitsGDPin
+governmenteducationspending. Thisishigherthanboththeregional
+average(4.4%)andtheaverageforitsincomegroup(4.5%). Figure 2. Complementary Indicators
+• SocialAssistanceSpending. Tunisiaspends0.6percent(2015)ofits Percent Not in Learning Poverty
+GDPonsocialassistance. Thisislowerthanboththeregionalaverage
+(1.4%)andtheaverageforitsincomegroup(1.4%).
+0 20 40 60 80 100
+• GovernmentRevenue. GeneralgovernmentrevenueinTunisiais22.6
+percent (2016) of GDP. This is lower than both the regional average
+Percent of Adults Who Are Not Hypertensive
+(30.2%)andtheaverageforitsincomegroup(27.3%).
+COMPLEMENTARYINDICATORS
+50 60 70 80 90 100
+• LearningPoverty.InTunisia,65percent(2011)of10-year-oldscannot
+readandunderstandasimpletextbytheendofprimaryschool.Thisis Percent of Adults Who Are Not Diabetic
+higherthanboththeaverageforitsregion(48%)andtheaverageforits
+incomegroup(59%).
+50 60 70 80 90 100
+• Pre-primaryGrossEnrollment. InTunisia,thegrossenrollmentratio
+inpre-primaryeducationis45percent(2016). Thisislowerthanboth
+theaverageforitsregion(46%)andtheaverageforitsincomegroup Percent of Adults Not Currently Smoking
+(49%).
+• NCDDeaths. InTunisia,theprobabilityofdyingbetweenages30and 50 60 70 80 90 100
+70fromcardiovasculardisease,cancer,diabetes,orchronicrespiratory
+diseasesis16percent(2016).Thisislowerthanboththeaverageforits
+Social Safety Net Coverage in the Poorest Quintile
+region(17%)andtheaverageforitsincomegroup(21%).
+• Hypertension. InTunisia,23percent(2015)ofthepopulationage18
+andolderhashypertension.Thisishigherthanboththeaverageforits 0 20 40 60 80 100
+region(20%)andtheaverageforitsincomegroup(22%).
+Youth Employment Rate
+• Diabetes.InTunisia,9percent(2019)ofthepopulationages20-79has
+type1ortype2diabetes. Thisislowerthantheaverageforitsregion
+(11%)buthigherthantheaverageforitsincomegroup(8%).
+40 60 80 100
+• Smoking. InTunisia,33percent(2016)ofthepopulationage15and
+olderarecurrentsmokers. Thisishigherthanboththeaverageforits Note:
+region(21%)andtheaverageforitsincomegroup(19%). - Large circle represents Tunisia
+- Small circles represent other countries
+• SocialSafetyNetCoverage. InTunisia,20percent(2010)ofthepoor- - Lines and color of circles indicate quartiles of the distribution
+estquintileiscoveredbysocialsafetynets. Thisislowerthanboththe
+averageforitsregion(45%)andtheaverageforitsincomegroup(39%).
+• Human Capital Utilization. In Tunisia, 44 percent (2015) of the
+working-agepopulationisemployed. Thisislowerthanboththeav-
+This brief is based on the most recent data available from the Human
+erageforitsregion(51%)andtheaverageforitsincomegroup(54%).
+Capital Project, World Development Indicators, Atlas of Social Protec-
+• FemaleLaborForceParticipation. InTunisia,thefemalelaborforce tionIndicatorsofResilienceandEquity(ASPIRE),UNESCOInstitutefor
+participationrateis24percent(2019).Thisislowerthanboththeaver- Statistics, WHOGlobalHealthObservatoryandGlobalHealthExpendi-
+ageforitsregion(31%)andtheaverageforitsincomegroup(50%). tureDatabase,IMFWorldEconomicOutlook,selectednationalsources
+andWorldBankstaffestimates.
+• YouthUnemploymentRate. In Tunisia, the unemployment rate for
+youthages15-24is36percent(2019).Thisishigherthanboththeaver- Formoreinformationonthedefinitionofindicatorsanddatasources,
+ageforitsregion(22%)andtheaverageforitsincomegroup(15%). pleasevisit:www.worldbank.org/humancapital
+PROTECT AND INVEST in people

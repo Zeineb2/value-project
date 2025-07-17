@@ -1,0 +1,18 @@
+[
+  {
+    "Indicator": "National Income",
+    "Year": 2024,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Touristic foreign exchange earnings",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2024,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Touristic foreign exchange earnings",
+    "Confidence": 80.0
+  }
+]

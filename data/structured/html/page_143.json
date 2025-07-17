@@ -1,0 +1,50 @@
+[
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": null,
+    "Value": 5.5,
+    "Unit": "%",
+    "RawText": "We use Synthetic Control Methodology to estimate the output loss in Tunisia as a result of the “Arab Spring.” Our results suggest that the loss was 5.5 percent, 5.1 percent, and 6.4 percent of GDP in 2011, 2012, and 2013 respectively. These findings are robust to a series of tests, including placebo tests, and are consistent with those from an Autoregressive Distributed Lag Model of Tunisia’s economic growth. Moreover, we find that investment was the main channel through which the economy was adversely impacted by the Arab Spring.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2019,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Journal Articles",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2019,
+    "Value": 130.0,
+    "Unit": "million",
+    "RawText": "This book seeks to achieve a balance,\n            describing challenges that are being faced as well as\n            developments that are underway. It seeks a balance in terms\n            of the voices heard, including not just voices of the North\n            commenting on the South, but voices from the South, and in\n            concert with the North. It seeks to provide the voices of\n            specialists and generalists, of those from international and\n            local organizations, from academia and the field. It seeks a\n            diversity of views and values. Such diversity and complexity\n            are the reality of Sub-Saharan Africa (SSA) today. The major\n            focus of this book is on SSA from the Sahel south.\n            Approximately 130 million children between birth and age 6\n            live in SSA. Every year 27 million children are born, and\n            every year 4.7 million children under age 5 die. Rates of\n            birth and of child deaths are consistently higher in SSA\n            than in any other part of the world; the under-5 mortality\n            rate of 163 per 1,000 is twice that of the rest of the\n            developing world and 30 times that of industrialized\n            countries (UNICEF 2006). Of the children who are born, 65\n            percent will experience poverty, 14 million will be orphans\n            affected by HIV/AIDS directly and within their families and\n            one-third will experience exclusion because of their gender\n            or ethnicity.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2025,
+    "Value": 2.7,
+    "Unit": "%",
+    "RawText": "Global growth is expected to hold steady at 2.7 percent in 2025-26. However, the global economy appears to be settling at a low growth rate that will be insufficient to foster sustained economic development—with the possibility of further headwinds from heightened policy  uncertainty and adverse trade policy shifts, geopolitical tensions, persistent inflation, and climate-related natural disasters. Against this backdrop, emerging market and developing economies are set to enter the second quarter of the twenty-first century with per capita incomes on a trajectory that implies substantially slower catch-up toward advanced-economy living standards than they previously experienced. Without course corrections, most low-income countries are unlikely to graduate to middle-income status by the middle of the century. Policy action at both global and national levels is needed to foster a more favorable external environment, enhance macroeconomic stability, reduce structural constraints, address the effects of climate change, and thus accelerate long-term growth and development.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2017,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Why are carefully designed, sensible policies too often not adopted or implemented? When they are, why do they often fail to generate development outcomes such as security, growth, and equity? And why do some bad policies endure? This book addresses these fundamental questions, which are at the heart of development.\n\nPolicy making and policy implementation do not occur in a vacuum. Rather, they take place in complex political and social settings, in which individuals and groups with unequal power interact within changing rules as they pursue conflicting interests. The process of these interactions is what this Report calls governance, and the space in which these interactions take place, the policy arena. The capacity of actors to commit and their willingness to cooperate and coordinate to achieve socially desirable goals are what matter for effectiveness. However, who bargains, who is excluded, and what barriers block entry to the policy arena determine the selection and implementation of policies and, consequently, their impact on development outcomes. Exclusion, capture, and clientelism are manifestations of power asymmetries that lead to failures to achieve security, growth, and equity.\n\nThe distribution of power in society is partly determined by history. Yet, there is room for positive change. This Report reveals that governance can mitigate, even overcome, power asymmetries to bring about more effective policy interventions that achieve sustainable improvements in security, growth, and equity. This happens by shifting the incentives of those with power, reshaping their preferences in favor of good outcomes, and taking into account the interests of previously excluded participants. These changes can come about through bargains among elites and greater citizen engagement, as well as by international actors supporting rules that strengthen coalitions for reform.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2025,
+    "Value": null,
+    "Unit": null,
+    "RawText": "The global economy is facing another substantial headwind, emanating largely from an increase in trade tensions and heightened global policy uncertainty. For emerging market and developing economies (EMDEs), the ability to boost job creation and reduce extreme poverty has declined. Key downside risks include a further escalation of trade barriers and continued policy uncertainty. These challenges are exacerbated by subdued foreign direct investment into EMDEs. Global cooperation is needed to restore a more stable international trade environment and scale up support for vulnerable countries grappling with conflict, debt burdens, and climate change. Domestic policy action is also critical to contain inflation risks and strengthen fiscal resilience. To accelerate job creation and long-term growth, structural reforms must focus on raising institutional quality, attracting private investment, and strengthening human capital and labor markets. Countries in fragile and conflict situations face daunting development challenges that will require tailored domestic policy reforms and well-coordinated multilateral support.",
+    "Confidence": 100
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "Indicator": "National Income",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "This poverty map report has been produced by the National Office of Statistics of Tunisia, in collaboration with the World Bank. The poverty indicators presented in this report were calculated on the basis of data from the General Census of Population and Housing (RGPH) of 2014 and the National Survey on Budget, Consumption and Living Standards of households (ENBCNV 2015). The calculation methodology, developed by C. Elbers, J. Lanjouw and P. Lanjouw (ELL 2000), makes it possible to estimate poverty and inequalities linked to consumption at fairly fine levels of disaggregation, by combining information from censuses and surveys on household consumption.",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Households and living conditions",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2020,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Other Editions",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2020,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Related publications",
+    "Confidence": 80.0
+  }
+]

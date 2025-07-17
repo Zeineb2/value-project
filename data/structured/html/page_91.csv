@@ -1,0 +1,6 @@
+Indicator,Year,Value,Unit,RawText,Confidence
+Gross National Saving,,12.0,,National Accounts Estimates of Main Aggregates (12),80.0
+Gross National Saving,,16.0,,National Accounts Official Country Data (16),80.0
+Gross Domestic Product (GDP) at market prices,2015.0,,,GDP by Type of Expenditure at current prices - National currency,100.0
+Gross National Saving,2015.0,,,GNI at current prices - US dollars,80.0
+National Income,2015.0,,,Short-term debt (% of total external debt),100.0

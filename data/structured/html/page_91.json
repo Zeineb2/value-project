@@ -1,0 +1,42 @@
+[
+  {
+    "Indicator": "Gross National Saving",
+    "Year": null,
+    "Value": 12.0,
+    "Unit": null,
+    "RawText": "National Accounts Estimates of Main Aggregates (12)",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": null,
+    "Value": 16.0,
+    "Unit": null,
+    "RawText": "National Accounts Official Country Data (16)",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "GDP by Type of Expenditure at current prices - National currency",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "GNI at current prices - US dollars",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2015,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Short-term debt (% of total external debt)",
+    "Confidence": 100
+  }
+]

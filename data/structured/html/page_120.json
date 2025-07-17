@@ -1,0 +1,26 @@
+[
+  {
+    "Indicator": "National Income",
+    "Year": 2024,
+    "Value": null,
+    "Unit": null,
+    "RawText": "You can\nalso download thecurrent classification by income in XLSX formatand thehistorical classification by income in XLSX format.",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2024,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Northern Mariana Islands",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2024,
+    "Value": null,
+    "Unit": null,
+    "RawText": "New and returning users maysign in",
+    "Confidence": 100
+  }
+]

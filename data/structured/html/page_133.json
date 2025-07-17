@@ -1,0 +1,34 @@
+[
+  {
+    "Indicator": "National Income",
+    "Year": 2021,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Report of the national survey on international migration Tunisia-HIMS",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2021,
+    "Value": null,
+    "Unit": null,
+    "RawText": "about Report of the national survey on international migration Tunisia-HIMS",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2021,
+    "Value": null,
+    "Unit": null,
+    "RawText": "This report published by the National Institute of Statistics (INS), in collaboration with the National Migration Observatory (ONM), presents the main results of the first survey on international migration undertaken in Tunisia. It provides an inventory of migratory phenomena, from the point of view of Tunisian territory, at the time of the survey between July-2020 and March-2021.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2020,
+    "Value": null,
+    "Unit": null,
+    "RawText": "This annual publication presents the principal statistics compiled from the Tunisian Business Register : Number of entreprises, entries, exits, still-borns by activity, localisation, size, legal form and year.",
+    "Confidence": 100
+  }
+]

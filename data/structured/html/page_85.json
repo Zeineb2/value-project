@@ -1,0 +1,18 @@
+[
+  {
+    "Indicator": "National Income",
+    "Year": null,
+    "Value": 200.0,
+    "Unit": null,
+    "RawText": "The National Accounts Main Aggregates database is the product of a global cooperation effort between UNSD, international statistical agencies, and the national statistical services of more than 200 countries and territories. It has been prepared in response to a request by the Statistical Commission during its first session in 1947, and is in agreement with the resolution 48/223 C of the UN General Assembly, which mandates the Committee on Contributions to prepare the Scale of Assessment for UN Member States on the basis of the most recent reliable and verifiable available data on national accounts of as many countries and areas as possible, and that these data be published and disseminated regularly.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": null,
+    "Value": 200.0,
+    "Unit": null,
+    "RawText": "The National Accounts Main Aggregates database is the product of a global cooperation effort between UNSD, international statistical agencies, and the national statistical services of more than 200 countries and territories. It has been prepared in response to a request by the Statistical Commission during its first session in 1947, and is in agreement with the resolution 48/223 C of the UN General Assembly, which mandates the Committee on Contributions to prepare the Scale of Assessment for UN Member States on the basis of the most recent reliable and verifiable available data on national accounts of as many countries and areas as possible, and that these data be published and disseminated regularly.",
+    "Confidence": 80.0
+  }
+]

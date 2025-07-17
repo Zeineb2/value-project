@@ -1,0 +1,50 @@
+[
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2024,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Gross Domestic Product (GDP), fourth quarter 2024",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2024,
+    "Value": 4.0,
+    "Unit": "%",
+    "RawText": "Preliminary estimates of the quarterly national accounts show that Real Gross Domestic Product GDP, seasonally adjusted, increased at an annual rate of2.4% during the fourth quarter of the year 2024 (October to December 2024).",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2024,
+    "Value": 0.9,
+    "Unit": "%",
+    "RawText": "Quarter to quarter (i.e., compared to the third quarter of 2024), real GDP increased by 0.9%, after also 0.8% growth recorded in the previous quarter.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2024,
+    "Value": 66.0,
+    "Unit": "%",
+    "RawText": "Gross Domestic Product (GDP), fourth quarter 2024467.66 KB",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2024,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Other Editions",
+    "Confidence": 80.0
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2024,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Related publications",
+    "Confidence": 80.0
+  }
+]

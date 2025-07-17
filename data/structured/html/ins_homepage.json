@@ -1,0 +1,50 @@
+[
+  {
+    "Indicator": "Final Consumption",
+    "Year": 2025,
+    "Value": 5.0,
+    "Unit": null,
+    "RawText": "05-06-2025|Indices des Prix à la Consommation familiale, IPCIndice des prix à la consommation, Mai 2025Au mois de mai 2025, le taux d’inflation a atteint 5,4% et l'inflation sous-jacente le taux de 5,5%.",
+    "Confidence": 84.21052631578947
+  },
+  {
+    "Indicator": "Inflation (Consumer Price Index)",
+    "Year": 2025,
+    "Value": 5.0,
+    "Unit": null,
+    "RawText": "05-06-2025|Indices des Prix à la Consommation familiale, IPCIndice des prix à la consommation, Mai 2025Au mois de mai 2025, le taux d’inflation a atteint 5,4% et l'inflation sous-jacente le taux de 5,5%.",
+    "Confidence": 89.74358974358975
+  },
+  {
+    "Indicator": "Final Consumption",
+    "Year": 2025,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Indices des Prix à la Consommation familiale, IPC",
+    "Confidence": 84.21052631578947
+  },
+  {
+    "Indicator": "Inflation (Consumer Price Index)",
+    "Year": 2025,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Indices des Prix à la Consommation familiale, IPC",
+    "Confidence": 91.89189189189189
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2025,
+    "Value": 15.0,
+    "Unit": "%",
+    "RawText": "15-05-2025|Compte de la nationLa croissance économique au premier trimestre 2025Une croissance au taux de 1.6% sur un an au cours du premier trimestre de l'année 2025.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2025,
+    "Value": null,
+    "Unit": null,
+    "RawText": "Compte de la nation",
+    "Confidence": 100
+  }
+]

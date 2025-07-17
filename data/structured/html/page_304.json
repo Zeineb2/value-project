@@ -1,0 +1,34 @@
+[
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2019,
+    "Value": 1.0,
+    "Unit": "%",
+    "RawText": "In the third quarter of 2019, real GDP grew by 1.0 % compared to the same quarter of 2018 and 0.2 % compared to the second quarter of 2019. In the first nine months of 2019, GDP grew by 1.1%.​​​​​​​​​​​​​​",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2019,
+    "Value": 0.8,
+    "Unit": "%",
+    "RawText": "In the fourth quarter of 2019, real GDP increased by 0.8% compared to the same quarter of 2018 and by 0.1% compared to the third quarter of 2019. In 2019, GDP increased by 1.0% after +2.7% in 2018.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross Domestic Product (GDP) at market prices",
+    "Year": 2020,
+    "Value": 1.7,
+    "Unit": "%",
+    "RawText": "In the first quarter of 2020, real GDP decreased by 1.7% compared to the same quarter of 2019 and by 2.0% compared to the fourth quarter of 2019.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "Gross National Saving",
+    "Year": 2020,
+    "Value": null,
+    "Unit": null,
+    "RawText": "National accounts",
+    "Confidence": 80.0
+  }
+]

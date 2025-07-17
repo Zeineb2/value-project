@@ -1,0 +1,18 @@
+[
+  {
+    "Indicator": "National Income",
+    "Year": 2020,
+    "Value": null,
+    "Unit": null,
+    "RawText": "This annual publication presents the principal statistics compiled from the Tunisian Business Register : Number of entreprises, entries, exits, still-borns by activity, localisation, size, legal form and year.",
+    "Confidence": 100
+  },
+  {
+    "Indicator": "National Income",
+    "Year": 2016,
+    "Value": null,
+    "Unit": null,
+    "RawText": "This annual publication presents the principal statistics compiled from the Tunisian Business Register : Number of entreprises, entries, exits, still-borns by activity, localisation, size, legal form and year.",
+    "Confidence": 100
+  }
+]
